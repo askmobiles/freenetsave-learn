@@ -482,3 +482,18 @@ body.inside .hero.v2.pic{min-height:120px;align-items:center;background-position
 .tgrid button>i.sm{font-size:15px}
 .tgrid button>i.xs{font-size:12px;letter-spacing:-.02em}
 .cats.big button>i.xs{font-size:12px}
+
+/* progress + next up (29 Nov 2026) */
+#nextUp{margin:4px 0 16px;padding:14px 16px;border-radius:16px;background:#f0fdf4;box-shadow:inset 0 0 0 1px #bbf7d0}
+#nextUp .nu-bar{height:10px;border-radius:99px;background:#dcfce7;overflow:hidden}
+#nextUp .nu-bar i{display:block;height:100%;background:#16a34a;border-radius:99px}
+#nextUp .nu-t{margin:8px 0 0;font-size:15px}
+#nextUp .nu-s{margin:6px 0 0;font-size:12.5px;color:var(--muted)}
+#nextUp .nu-b{margin-top:10px;border:0;border-radius:12px;background:#16a34a;color:#fff;font-weight:700;font-size:16px;padding:12px 16px;min-height:44px;cursor:pointer;text-align:left}
+#nextUp .nu-b:hover{background:#15803d}
+.tgrid button.isdone{box-shadow:inset 0 0 0 2px #86efac}
+#catH .cefr{display:inline-block;margin-left:10px;padding:3px 10px;border-radius:99px;background:#eef4ff;color:#1d4ed8;font-size:13px;font-weight:700;vertical-align:middle}
+#nextUp .nu-row{display:flex;flex-wrap:wrap;gap:10px}
+#nextUp a.nu-b{display:inline-block;text-decoration:none}
+#nextUp .nu-o{background:#1d4ed8}
+#nextUp .nu-o:hover{background:#1e40af}
