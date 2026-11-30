@@ -139,7 +139,7 @@ function buildSheet(fresh){var k=+$("sn").value;if(fresh||!sheetQs.length)sheetQ
 function rawTopics(){screen("pick");render();}
 function toTopics(){var st=null;try{st=history.state;}catch(e){}if(!onPick&&st&&st.fnsAct){history.back();return;}rawTopics();}
 window.addEventListener("popstate",function(){if(!onPick)rawTopics();});
-(function(){var box=$("grades");Object.keys(G).forEach(function(g){var b=document.createElement("button");b.type="button";b.textContent=g;b.dataset.g=g;b.setAttribute("aria-label","Grade "+g);b.setAttribute("aria-pressed","false");b.onclick=function(){grade=+g;band=null;render();};box.appendChild(b);});})();
+(function(){var box=$("grades");Object.keys(G).forEach(function(g){var b=document.createElement("button");b.type="button";b.textContent=g;b.dataset.g=g;b.setAttribute("aria-label","Grade "+g);b.setAttribute("aria-pressed","false");b.onclick=function(){grade=+g;band=null;try{localStorage.setItem("fns-grade",String(g));}catch(e){}render();};box.appendChild(b);});})();
 $("find").addEventListener("input",render);
 $("modes").addEventListener("click",function(e){var b=e.target.closest("button");if(b)setMode(b.dataset.m);});
 $("plen").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;N=+b.dataset.n;[].forEach.call($("plen").querySelectorAll("button"),function(x){x.setAttribute("aria-pressed",String(x===b));});});
@@ -149,5 +149,5 @@ $("again").onclick=function(){if(mode==="challenge")startCh();else startPractice
 $("lmore").onclick=examples;$("lprac").onclick=startPractice;$("lsheet").onclick=openSheet;
 $("sn").onchange=function(){buildSheet(true);};$("skey").onchange=function(){buildSheet(false);};$("snew").onclick=function(){buildSheet(true);};$("sprint").onclick=function(){window.print();};
 document.addEventListener("keydown",function(e){if(!$("play").classList.contains("on")||locked)return;var k="1234abcd".indexOf(e.key.toLowerCase());if(k>-1){var b=$("opts").children[k%4];if(b)b.click();}});
-var m=location.hash.match(/^#g(\d+)$/);if(m&&G[+m[1]])grade=+m[1];setMode("practice");
+var m=location.hash.match(/^#g(\d+)$/);if(m&&G[+m[1]])grade=+m[1];else{try{var sg=+localStorage.getItem("fns-grade");if(sg&&G[sg])grade=sg;}catch(e){}}setMode("practice");
 })();
