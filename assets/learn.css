@@ -477,3 +477,8 @@ body.inside .hero.v2.pic{min-height:120px;align-items:center;background-position
 @media (min-width:1241px){html body .fh.fh.fh .fh-menu .fh-lang,html body .hd.hd.hd .sn-lang{margin:0 0 0 4px!important;padding:0!important;display:block!important}html body .fh.fh.fh .fns-lang,html body .hd.hd.hd .fns-lang{margin:0!important}html body .fh.fh.fh .fh-cta a,html body .hd.hd.hd .sn-cta a{margin:0 0 0 6px!important}}
 
 #pclr{min-height:40px;padding:8px 14px;margin-top:6px;font-size:15px;cursor:pointer}
+
+/* word icons fit their tile (29 Nov 2026) */
+.tgrid button>i.sm{font-size:15px}
+.tgrid button>i.xs{font-size:12px;letter-spacing:-.02em}
+.cats.big button>i.xs{font-size:12px}
