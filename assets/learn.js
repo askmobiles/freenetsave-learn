@@ -82,7 +82,7 @@ function render(){var q=$("find").value.trim().toLowerCase();$("grades").style.d
   cards(inB,false);
   $("mix").style.display=mode==="learn"?"none":"";$("mix").textContent="Mixed review: all of Grade "+grade;$("mix").onclick=function(){sel={pool:inG,label:"Grade "+grade+" · Mix of everything",list:[],pos:-1};go();};
   try{history.replaceState(null,"","#g"+grade);}catch(e){}}
-var MD={learn:"See how it works, step by step, with examples.",practice:"Tap the right answer. Each one is explained.",challenge:"60 seconds on the clock. How many can you get?",sheet:"A printable page of questions with an answer key."};
+var MD={learn:"Pick a topic to open its full lesson: explanation, examples, practice and a test.",practice:"Tap the right answer. Each one is explained.",challenge:"60 seconds on the clock. How many can you get?",sheet:"A printable page of questions with an answer key."};
 function setMode(m){mode=m;[].forEach.call($("modes").children,function(b){b.setAttribute("aria-pressed",String(b.dataset.m===m));});$("mdesc").textContent=MD[m];$("plen").style.display=m==="practice"?"":"none";render();}
 function go(){if(mode==="learn"&&sel.pool.length===1)openLearn();else if(mode==="sheet")openSheet();else if(mode==="challenge")startCh();else startPractice();}
 var onPick=true;function histStep(name){var p=name==="pick";try{if(!p&&onPick)history.pushState({fnsAct:1},"",location.href);}catch(e){}onPick=p;}

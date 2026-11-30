@@ -27,9 +27,9 @@
 <section class="panel" id="pick">
 <div class="nav1"><p class="lab" id="pickLab" style="margin:0">Pick a grade</p><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M20 20l-4-4"/></svg><input id="find" type="search" placeholder="Find a topic, like plurals" aria-label="Find a topic"></label></div>
 <div class="grades" id="grades" role="group" aria-label="Grades" style="margin-top:14px"></div>
-<nav class="gradelinks" aria-label="English lessons by grade" style="margin:12px 0 0;font-size:15.5px;line-height:1.9"><b>English lessons by grade:</b> <a href="/english/grade-1/">Grade 1</a> · <a href="/english/grade-2/">Grade 2</a> · <a href="/english/grade-3/">Grade 3</a> · <a href="/english/grade-4/">Grade 4</a> · <a href="/english/grade-5/">Grade 5</a> · <a href="/english/grade-6/">Grade 6</a> · <a href="/english/grade-7/">Grade 7</a> · <a href="/english/grade-8/">Grade 8</a> · <a href="/english/grade-9/">Grade 9</a> · <a href="/english/grade-10/">Grade 10</a> · <a href="/english/grade-11/">Grade 11</a> · <a href="/english/grade-12/">Grade 12</a></nav>
+
 <p class="lab" id="mLab">Choose how</p>
-<div class="modes" id="modes" role="group" aria-labelledby="mLab"><button type="button" data-m="learn" aria-pressed="false">Learn</button><button type="button" data-m="practice" aria-pressed="true">Practice</button><button type="button" data-m="challenge" aria-pressed="false">Fun challenge</button><button type="button" data-m="sheet" aria-pressed="false">Worksheet</button></div>
+<div class="modes" id="modes" role="group" aria-labelledby="mLab"><button type="button" data-m="learn" aria-pressed="false">Lesson</button><button type="button" data-m="practice" aria-pressed="true">Practice</button><button type="button" data-m="challenge" aria-pressed="false">Fun challenge</button><button type="button" data-m="sheet" aria-pressed="false">Worksheet</button></div>
 <p class="mdesc" id="mdesc"></p>
 <div class="plen" id="plen" role="group" aria-label="Questions in a round"><span>Questions in a round</span><button type="button" data-n="10" aria-pressed="true">10</button><button type="button" data-n="20" aria-pressed="false">20</button></div>
 <p class="lab">Pick a topic</p>
@@ -63,11 +63,12 @@
 <article class="sheet" id="sheet"></article>
 </section>
 <p class="note">Questions are shuffled every time. Everything runs on your device, so nothing you tap leaves it.</p>
+<nav class="gradelinks" aria-label="English lessons by grade" style="margin:22px 0 0;padding-top:14px;border-top:1px solid #e2e8f0;font-size:15.5px;line-height:1.9"><b>English lessons by grade:</b> <a href="/english/grade-1/">Grade 1</a> · <a href="/english/grade-2/">Grade 2</a> · <a href="/english/grade-3/">Grade 3</a> · <a href="/english/grade-4/">Grade 4</a> · <a href="/english/grade-5/">Grade 5</a> · <a href="/english/grade-6/">Grade 6</a> · <a href="/english/grade-7/">Grade 7</a> · <a href="/english/grade-8/">Grade 8</a> · <a href="/english/grade-9/">Grade 9</a> · <a href="/english/grade-10/">Grade 10</a> · <a href="/english/grade-11/">Grade 11</a> · <a href="/english/grade-12/">Grade 12</a></nav>
 </main>
 <footer class="ft"><div class="ft-in"><div><a href="https://freenetsave.com/">freenetsave.com</a><a href="https://freenetsave.com/about/">About</a><a href="https://freenetsave.com/privacy-policy/">Privacy</a><a href="https://freenetsave.com/contact/">Contact</a></div><span>© 2026 freenetsave.com</span></div></footer>
 <script src="topics.js?v=18"></script>
 <script src="lessons-map.js?v=122"></script>
-<script src="../assets/learn.js?v=18"></script>
+<script src="../assets/learn.js?v=19"></script>
 <script src="/sitenav.js?v=11"></script>
 <script src="/pwa.js?v=1" defer></script>
 <script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
