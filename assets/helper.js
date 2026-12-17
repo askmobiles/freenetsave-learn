@@ -31,7 +31,7 @@ function talk(src,fallback,show,isLong){stop();busy=true;bubble(show||fallback,t
   if(longA){pl.hidden=false;au.ontimeupdate=upd;au.onloadedmetadata=function(){var p=pos[src];if(p&&p>2&&p<au.duration-2){au.currentTime=p;bubble((show||fallback)+" (carrying on where you stopped)",true);}upd();};au.onpause=au.onplay=upd;upd();}
   var p=au.play();if(p&&p.catch)p.catch(function(){au=null;tts();});}
 function walk(cb){box.classList.add("walk");box.style.transform="translateX(-"+Math.min(120,Math.max(40,innerWidth*.08))+"px)";setTimeout(function(){box.classList.remove("walk");box.style.transform="";cb&&cb();},900);}
-function say(id,fallback,show){var k=cur,src=k?A+k+"/"+id+".mp3":null;if(src&&au&&curSrc===src){bub.hidden=false;if(pl)pl.hidden=false;toggle();return;}walk(function(){talk(src,fallback,show,true);});}
+function say(id,fallback,show){var k=cur,src=k?(/^french\//.test(id)?"https://audio.freenetsave.com/":A)+k+"/"+id+".mp3":null;if(src&&au&&curSrc===src){bub.hidden=false;if(pl)pl.hidden=false;toggle();return;}walk(function(){talk(src,fallback,show,true);});}
 function pick(first){var st=g(),sel=st.h||"tiko",ov=el("div");ov.id="fnsHs";ov.setAttribute("role","dialog");ov.setAttribute("aria-label","Choose your helper");
   var bx=el("div","box",'<h2>Choose your helper</h2><p>Your helper reads the lesson to you and cheers you on. Tap one to hear it.</p>'),gr=el("div","gr");
   Object.keys(H).forEach(function(k){var b=el("button",k===sel?"on":"",svg(k)+"<b>"+H[k].n+"</b><span>"+H[k].d+"</span>");b.type="button";b.onclick=function(){sel=k;[].forEach.call(gr.children,function(x){x.classList.remove("on");});b.classList.add("on");stop();au=new Audio(A+k+"/hello.mp3");au.play().catch(function(){});};gr.appendChild(b);});
