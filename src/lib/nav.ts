@@ -47,7 +47,7 @@ function gradeRow(subj: string, g: number) {
 
 export function applyNav(dir: string, html: string) {
   // shared look for the new navigation
-  html = html.replace('</head>', '<link rel="stylesheet" href="/nav.css?v=2">\n</head>');
+  html = html.replace('</head>', '<link rel="stylesheet" href="/nav.css?v=3">\n</head>');
   // the practice app moved from /english/ to /english/practice/
   html = html.replace(/href="\/(english|science|french|geography|history)\/#(g\d+)"/g, 'href="/$1/practice/#$2"');
   html = html.replace(/href="https:\/\/learn\.freenetsave\.com\/(english|science|french|geography|history)\/#(g\d+)"/g, 'href="https://learn.freenetsave.com/$1/practice/#$2"');
