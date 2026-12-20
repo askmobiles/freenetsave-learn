@@ -16,7 +16,7 @@ export function allPages() {
 // Worldwide school-year labels: only on Math-style subjects that are the same around the world.
 // English and Science get them; French, Geography and History stay Canada only.
 const WORLD_SUBJECTS = ['english', 'science'];
-const WORLD_SCRIPT = '<script src="/world.js?v=2" defer></script>\n';
+const WORLD_SCRIPT = '<script src="/world.js?v=3" defer></script>\n';
 function addWorld(dir: string, html: string): string {
   const m = dir.match(/^([a-z]+)\/grade-(\d+)(\/|$)/);
   if (!m || !WORLD_SUBJECTS.includes(m[1])) return html;
