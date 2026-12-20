@@ -5,6 +5,7 @@ import header from '../partials/header.html?raw';
 import headerB from '../partials/header-b.html?raw';
 import footer from '../partials/footer.html?raw';
 import { sameLevelText, shortTitleBit, worldLine } from './world';
+import { applyNav } from './nav';
 const files = import.meta.glob('../content/pages/**/page.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 const parts: Record<string, string> = { top, header, 'header-b': headerB, footer };
 export function allPages() {
@@ -16,7 +17,7 @@ export function allPages() {
 // Worldwide school-year labels: only on Math-style subjects that are the same around the world.
 // English and Science get them; French, Geography and History stay Canada only.
 const WORLD_SUBJECTS = ['english', 'science'];
-const WORLD_SCRIPT = '<script src="/world.js?v=3" defer></script>\n';
+const WORLD_SCRIPT = '<script src="/world.js?v=5" defer></script>\n';
 function addWorld(dir: string, html: string): string {
   const m = dir.match(/^([a-z]+)\/grade-(\d+)(\/|$)/);
   if (!m || !WORLD_SUBJECTS.includes(m[1])) return html;
@@ -31,5 +32,5 @@ function addWorld(dir: string, html: string): string {
 }
 export function buildPage(dir: string): string {
   const raw = files[`../content/pages/${dir}/page.html`];
-  return addWorld(dir, raw).replace(/<!--FNS:([a-z-]+)-->/g, (m, name) => (name in parts ? parts[name] : m));
+  return applyNav(dir, addWorld(dir, raw).replace(/<!--FNS:([a-z-]+)-->/g, (m, name) => (name in parts ? parts[name] : m)));
 }

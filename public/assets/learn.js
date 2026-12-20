@@ -60,7 +60,7 @@ function rside(){if(!$("rside")||!cur||!cur.it)return;var t=cur.it.t,ls=t.l||[];
 var H0=$("heroH")?$("heroH").textContent:"";
 /* banner pictures in assets/banners: <subject>.jpg (Grades 1 to 5) and <subject>-older.jpg (Grades 6 to 12); younger.jpg and older.jpg are used when a subject has none */
 var BN={},bnSet=function(){};
-(function(){var h=$("hero");if(!h)return;function load(k,f){var u="../assets/banners/"+f+".jpg?v=1",im=new Image();im.onload=function(){BN[k]=u;bnSet();};im.src=u;}
+(function(){var h=$("hero");if(!h)return;function load(k,f){var u="/assets/banners/"+f+".jpg?v=1",im=new Image();im.onload=function(){BN[k]=u;bnSet();};im.src=u;}
   bnSet=function(){var u=grade>=6?(BN.subOld||BN.old||BN.sub||BN.young):(BN.sub||BN.young||BN.old);if(!u)return;h.style.backgroundImage="url("+u+")";h.classList.add("pic");};
   var sj=String(D.subject).toLowerCase();load("young","younger");load("old","older");load("sub",sj);load("subOld",sj+"-older");})();
 /* progress: kept only in this browser, on this device, until the person clears it */
