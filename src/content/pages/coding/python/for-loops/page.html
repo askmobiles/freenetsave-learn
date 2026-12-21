@@ -1,0 +1,51 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 9: for loops and range() (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Repeat a set number of times, or for each item. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/for-loops/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 9: for loops and range()", "description": "Learn Python step by step: Repeat a set number of times, or for each item. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/for-loops/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 9</p>
+<h1>Python Lesson 9: for loops and range()</h1>
+<p class="lede">Repeat a set number of times, or for each item. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>for</code> repeats once for each item: <code>for i in range(5):</code> runs 5 times.</li><li><code>range(5)</code> gives 0, 1, 2, 3, 4 (it starts at 0 and stops <b>before</b> 5).</li><li><code>range(1, 6)</code> gives 1 to 5. <code>range(0, 10, 2)</code> counts by 2: 0, 2, 4, 6, 8.</li><li>You can loop over letters too: <code>for letter in "fox":</code></li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>range(5)</span><button data-try>Try this ✏️</button></div><pre class="cx-code">for i in range(5):
+    print(i)</pre><pre class="cx-out">0
+1
+2
+3
+4</pre></div><div class="cx"><div class="cx-h"><span>Times table</span><button data-try>Try this ✏️</button></div><pre class="cx-code">for n in range(1, 4):
+    print(n, &quot;x 7 =&quot;, n * 7)</pre><pre class="cx-out">1 x 7 = 7
+2 x 7 = 14
+3 x 7 = 21</pre></div><div class="cx"><div class="cx-h"><span>Letters</span><button data-try>Try this ✏️</button></div><pre class="cx-code">for letter in &quot;fox&quot;:
+    print(letter.upper())</pre><pre class="cx-out">F
+O
+X</pre></div><div class="cx"><div class="cx-h"><span>Add 1 to 10</span><button data-try>Try this ✏️</button></div><pre class="cx-code">total = 0
+for n in range(1, 11):
+    total = total + n
+print(total)</pre><pre class="cx-out">55</pre></div><p>Use <code>for</code> when you know how many times. Use <code>while</code> when you don't.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="for i in range(3):
+    print(&quot;Hip hip hooray!&quot;)"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-lines="4" data-line1="Hello" data-line4="Hello" data-code-re="for" data-code-hint="Use a for loop."><h3>1. Four hellos <i class="e">Easy</i></h3><p>Use a <code>for</code> loop to print <code>Hello</code> 4 times.</p><p class="cc-hint"><code>for i in range(4):</code></p><div class="cbox" data-start=""></div></div><div class="cc" id="c2" data-lines="10" data-line1="2" data-line10="20" data-code-re="range" data-code-hint="Use range()."><h3>2. Even numbers <i class="m">Medium</i></h3><p>Print the even numbers from 2 to 20, one per line.</p><p class="cc-hint"><code>range(2, 21, 2)</code></p><div class="cbox" data-start=""></div></div><div class="cc" id="c3" data-lines="10" data-line1="9 x 1 = 9" data-line10="9 x 10 = 90" data-code-re="for" data-code-hint="Use a for loop."><h3>3. 9 times table <i class="h">Hard</i></h3><p>Print the 9 times table from 1 to 10 like this: <code>9 x 1 = 9</code> … <code>9 x 10 = 90</code>.</p><p class="cc-hint"><code>for n in range(1, 11):</code> and <code>print("9 x", n, "=", 9 * n)</code></p><div class="cbox" data-start=""></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does <code>range(3)</code> give?</p><div class="qo"><button>1, 2, 3</button><button data-ok>0, 1, 2</button><button>0, 1, 2, 3</button></div><p class="qz-fb" hidden>It starts at 0 and stops before 3.</p></div><div class="qz"><p>2. What does <code>range(2, 5)</code> give?</p><div class="qo"><button data-ok>2, 3, 4</button><button>2, 3, 4, 5</button><button>3, 4, 5</button></div><p class="qz-fb" hidden>It stops before 5.</p></div><div class="qz"><p>3. <code>for letter in "hi":</code> runs how many times?</p><div class="qo"><button>1</button><button data-ok>2</button><button>3</button></div><p class="qz-fb" hidden>Once for h and once for i.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/while-loops/">← 8. while loops</a><a href="/coding/python/lists/">10. Lists →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

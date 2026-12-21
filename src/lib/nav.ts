@@ -28,6 +28,13 @@ export function searchIndex() {
       for (const l of lessonsOf(subj, g)) out.push({ t: l.title, u: l.url, s: `${SUBJECT_NAME[subj]} · Grade ${g}`, k: subj });
     }
   }
+  // coding lessons (by course, not by grade)
+  for (const [course, cname] of [['basics', 'Coding basics'], ['python', 'Python']]) {
+    const s = page(`coding/${course}`);
+    if (!s) continue;
+    const re = new RegExp(`<a href="(/coding/${course}/[^"/]+/)"><span class="num">[^<]*</span><span><b>([^<]+)</b>`, 'g');
+    for (const x of s.matchAll(re)) out.push({ t: strip(x[2]), u: x[1], s: `Coding · ${cname}`, k: 'coding' });
+  }
   return out;
 }
 

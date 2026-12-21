@@ -1,0 +1,4 @@
+Pyodide (Python in the browser), version 314.0.8, unchanged.
+Copyright (c) Pyodide contributors. Mozilla Public License 2.0.
+Source: https://github.com/pyodide/pyodide
+Python is (c) Python Software Foundation, PSF License.

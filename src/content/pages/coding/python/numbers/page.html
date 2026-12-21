@@ -1,0 +1,44 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 5: Numbers and math (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Whole numbers, decimals, remainders and rounding. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/numbers/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 5: Numbers and math", "description": "Learn Python step by step: Whole numbers, decimals, remainders and rounding. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/numbers/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 5</p>
+<h1>Python Lesson 5: Numbers and math</h1>
+<p class="lede">Whole numbers, decimals, remainders and rounding. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>Whole numbers (like <code>7</code>) are <b>int</b>. Numbers with a point (like <code>2.5</code>) are <b>float</b>.</li><li><code>//</code> divides and drops the decimal: <code>17 // 5</code> is <code>3</code>. <code>%</code> gives the <b>remainder</b>: <code>17 % 5</code> is <code>2</code>.</li><li><code>**</code> means power: <code>2 ** 3</code> is <code>8</code> (2 × 2 × 2).</li><li><code>round(x, 2)</code> rounds to 2 decimal places. <code>float("2.5")</code> turns text into a decimal number.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>Divide, remainder, power</span><button data-try>Try this ✏️</button></div><pre class="cx-code">print(17 // 5)
+print(17 % 5)
+print(2 ** 3)</pre><pre class="cx-out">3
+2
+8</pre></div><div class="cx"><div class="cx-h"><span>Sales tax (13%)</span><button data-try>Try this ✏️</button></div><pre class="cx-code">price = 19.99
+tax = price * 0.13
+print(round(tax, 2))</pre><pre class="cx-out">2.6</pre></div><div class="cx"><div class="cx-h"><span>Minutes to hours</span><button data-try>Try this ✏️</button></div><pre class="cx-code">minutes = 135
+print(minutes // 60, &quot;hours and&quot;, minutes % 60, &quot;minutes&quot;)</pre><pre class="cx-out">2 hours and 15 minutes</pre></div><p><code>%</code> is great for checking even numbers: if <code>n % 2</code> is 0, n is even.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="print(10 / 3)
+print(round(10 / 3, 2))"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-out="1024" data-code-re="\*\*" data-code-not="(^|[^0-9.])1024([^0-9.]|$)" data-code-hint="Use ** for power."><h3>1. Power <i class="e">Easy</i></h3><p>Let Python work out <b>2 to the power of 10</b> and print it.</p><p class="cc-hint"><code>print(2 ** 10)</code></p><div class="cbox" data-start=""></div></div><div class="cc" id="c2" data-lines="2" data-line1="14" data-line2="2" data-code-re="(?=[\s\S]*//)(?=[\s\S]*%)" data-code-hint="Use // for each kid&#x27;s share and % for the left-overs."><h3>2. Sharing candies <i class="m">Medium</i></h3><p>100 candies are shared by 7 kids. Print how many each kid gets on line 1, and how many are left over on line 2.</p><p class="cc-hint"><code>print(100 // 7)</code> and <code>print(100 % 7)</code></p><div class="cbox" data-start=""></div></div><div class="cc" id="c3" data-out="15.17" data-code-re="round\(" data-code-not="15\.17" data-code-hint="Use round(..., 2)."><h3>3. Split the bill <i class="h">Hard</i></h3><p>A bill of <code>45.50</code> is split by 3 people. Print each share rounded to 2 decimals.</p><p class="cc-hint"><code>print(round(45.50 / 3, 2))</code></p><div class="cbox" data-start=""></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What is <code>7 // 2</code>?</p><div class="qo"><button>3.5</button><button data-ok>3</button><button>1</button></div><p class="qz-fb" hidden>// drops the decimal.</p></div><div class="qz"><p>2. What is <code>7 % 2</code>?</p><div class="qo"><button data-ok>1</button><button>3</button><button>0</button></div><p class="qz-fb" hidden>7 ÷ 2 is 3 with 1 left over.</p></div><div class="qz"><p>3. What is <code>3 ** 2</code>?</p><div class="qo"><button>6</button><button data-ok>9</button><button>5</button></div><p class="qz-fb" hidden>3 × 3 = 9.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/input/">← 4. Asking questions with input()</a><a href="/coding/python/if-else/">6. Decisions with if and else →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

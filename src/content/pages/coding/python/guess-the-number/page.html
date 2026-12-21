@@ -1,0 +1,74 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 12: Project: Guess the number (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Put it all together and make a real game. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/guess-the-number/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 12: Project: Guess the number", "description": "Learn Python step by step: Put it all together and make a real game. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/guess-the-number/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 12</p>
+<h1>Python Lesson 12: Project: Guess the number</h1>
+<p class="lede">Put it all together and make a real game. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>import random</code> lets Python pick random numbers. <code>random.randint(1, 10)</code> picks a whole number from 1 to 10.</li><li>The game uses everything so far: <b>variables</b>, <b>input()</b>, <b>int()</b>, a <b>while</b> loop and <b>if / elif / else</b>.</li><li>Plan: pick a secret number, ask for guesses until it's right, and say Too low or Too high after each guess.</li><li>On this page, type all your guesses in the Input box, one per line.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>A random dice</span><button data-try>Try this ✏️</button></div><pre class="cx-code">import random
+print(random.randint(1, 6))</pre><pre class="cx-out">(a random number from 1 to 6, like 4)</pre></div><div class="cx" data-input="5
+9
+7"><div class="cx-h"><span>The game (secret is 7 here, so you can see it)</span><button data-try>Try this ✏️</button></div><pre class="cx-code">secret = 7
+tries = 0
+guess = 0
+while guess != secret:
+    guess = int(input(&quot;Your guess: &quot;))
+    tries = tries + 1
+    if guess &lt; secret:
+        print(&quot;Too low&quot;)
+    elif guess &gt; secret:
+        print(&quot;Too high&quot;)
+print(&quot;Correct! You took&quot;, tries, &quot;tries.&quot;)</pre><pre class="cx-out">Your guess: 5
+Too low
+Your guess: 9
+Too high
+Your guess: 7
+Correct! You took 3 tries.</pre><p class="cx-in">Answers typed: <code>5, 9, 7</code></p></div><p>Change <code>secret = 7</code> to <code>secret = random.randint(1, 10)</code> for a real game.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="import random
+secret = random.randint(1, 10)
+guess = 0
+while guess != secret:
+    guess = int(input(&quot;Guess 1 to 10: &quot;))
+    if guess &lt; secret:
+        print(&quot;Too low&quot;)
+    elif guess &gt; secret:
+        print(&quot;Too high&quot;)
+print(&quot;You got it! It was&quot;, secret)" data-input="1
+2
+3
+4
+5
+6
+7
+8
+9
+10"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-out-re="^[1-6]$" data-code-re="randint\(\s*1\s*,\s*6\s*\)" data-code-hint="Use random.randint(1, 6)."><h3>1. Roll a dice <i class="e">Easy</i></h3><p>Print a random number from 1 to 6.</p><p class="cc-hint"><code>import random</code> then <code>print(random.randint(1, 6))</code></p><div class="cbox" data-start=""></div></div><div class="cc" id="c2" data-out-re="^(Heads|Tails)$" data-code-re="random" data-code-hint="Use the random module."><h3>2. Flip a coin <i class="m">Medium</i></h3><p>Print <code>Heads</code> or <code>Tails</code> at random.</p><p class="cc-hint"><code>random.choice(["Heads", "Tails"])</code></p><div class="cbox" data-start=""></div></div><div class="cc" id="c3" data-has="Too low||Too high||Correct" data-code-re="(?=[\s\S]*while)(?=[\s\S]*input\()(?=[\s\S]*elif)" data-code-hint="Use while, input() and elif."><h3>3. Your own game <i class="h">Hard</i></h3><p>Write the guessing game yourself with <code>secret = 7</code>. It must say <code>Too low</code>, <code>Too high</code> and <code>Correct</code>. (Input box: 3, 9, 7)</p><p class="cc-hint">Copy the plan from the example: while loop, input, if / elif.</p><div class="cbox" data-start="" data-input="3
+9
+7"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Can <code>random.randint(1, 10)</code> give 10?</p><div class="qo"><button data-ok>Yes</button><button>No</button></div><p class="qz-fb" hidden>randint includes both ends.</p></div><div class="qz"><p>2. Why use <code>int(input())</code> in the game?</p><div class="qo"><button data-ok>To make the guess a number</button><button>To make it faster</button><button>No reason</button></div><p class="qz-fb" hidden>We compare numbers, so the text answer must become a number.</p></div><div class="qz"><p>3. What does <code>import random</code> do?</p><div class="qo"><button>Makes a random program</button><button data-ok>Lets you use Python's random tools</button><button>Nothing</button></div><p class="qz-fb" hidden>import brings in extra tools.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/functions/">← 11. Functions</a><a href="/coding/">More coding courses →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

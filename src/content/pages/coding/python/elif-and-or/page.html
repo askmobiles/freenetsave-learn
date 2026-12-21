@@ -1,0 +1,60 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 7: More choices: elif, and, or (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Check many choices and combine questions. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/elif-and-or/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 7: More choices: elif, and, or", "description": "Learn Python step by step: Check many choices and combine questions. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/elif-and-or/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 7</p>
+<h1>Python Lesson 7: More choices: elif, and, or</h1>
+<p class="lede">Check many choices and combine questions. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>elif</code> (else if) adds more choices. Python checks them <b>in order</b> and runs only the <b>first</b> one that is True.</li><li><code>and</code>: both questions must be True. <code>or</code>: at least one must be True.</li><li><code>not</code> flips True and False.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>Letter grade</span><button data-try>Try this ✏️</button></div><pre class="cx-code">grade = 82
+if grade &gt;= 90:
+    print(&quot;A&quot;)
+elif grade &gt;= 80:
+    print(&quot;B&quot;)
+elif grade &gt;= 70:
+    print(&quot;C&quot;)
+else:
+    print(&quot;Keep practising&quot;)</pre><pre class="cx-out">B</pre></div><div class="cx"><div class="cx-h"><span>and</span><button data-try>Try this ✏️</button></div><pre class="cx-code">age = 10
+height = 140
+if age &gt;= 8 and height &gt;= 130:
+    print(&quot;You can ride!&quot;)</pre><pre class="cx-out">You can ride!</pre></div><div class="cx"><div class="cx-h"><span>or</span><button data-try>Try this ✏️</button></div><pre class="cx-code">day = &quot;Saturday&quot;
+if day == &quot;Saturday&quot; or day == &quot;Sunday&quot;:
+    print(&quot;Weekend!&quot;)
+else:
+    print(&quot;School day&quot;)</pre><pre class="cx-out">Weekend!</pre></div><p>Order matters: put the biggest check first, like 90 before 80.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="temp = 5
+if temp &lt; 0:
+    print(&quot;Freezing&quot;)
+elif temp &lt; 15:
+    print(&quot;Cold&quot;)
+else:
+    print(&quot;Warm&quot;)"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-out="Zero" data-code-re="elif" data-code-hint="Use if, elif and else."><h3>1. Plus, minus or zero <i class="e">Easy</i></h3><p>With <code>n = 0</code>, print <code>Positive</code>, <code>Negative</code> or <code>Zero</code>.</p><p class="cc-hint"><code>if n > 0:</code> … <code>elif n < 0:</code> … <code>else:</code></p><div class="cbox" data-start="n = 0
+"></div></div><div class="cc" id="c2" data-out="Small fine" data-code-re="elif" data-code-hint="Use elif for the second check."><h3>2. Speeding ticket <i class="m">Medium</i></h3><p>With <code>speed = 75</code>: over 80 prints <code>Big fine</code>, over 60 prints <code>Small fine</code>, else <code>OK</code>.</p><p class="cc-hint">Check 80 first, then 60.</p><div class="cbox" data-start="speed = 75
+"></div></div><div class="cc" id="c3" data-out="Leap year" data-code-re="(?=[\s\S]*\band\b)(?=[\s\S]*\bor\b)" data-code-hint="Use both and and or."><h3>3. Leap year <i class="h">Hard</i></h3><p>A year is a leap year if it divides by 4 and not by 100, <b>or</b> if it divides by 400. With <code>year = 2024</code>, print <code>Leap year</code> or <code>Not a leap year</code>.</p><p class="cc-hint"><code>if (year % 4 == 0 and year % 100 != 0) or year % 400 == 0:</code></p><div class="cbox" data-start="year = 2024
+"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. If two elif checks are both True, which runs?</p><div class="qo"><button>Both</button><button data-ok>Only the first one</button><button>Only the last one</button></div><p class="qz-fb" hidden>Python stops at the first True check.</p></div><div class="qz"><p>2. <code>True and False</code> is…</p><div class="qo"><button>True</button><button data-ok>False</button></div><p class="qz-fb" hidden>and needs both to be True.</p></div><div class="qz"><p>3. <code>True or False</code> is…</p><div class="qo"><button data-ok>True</button><button>False</button></div><p class="qz-fb" hidden>or needs only one True.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/if-else/">← 6. Decisions with if and else</a><a href="/coding/python/while-loops/">8. while loops →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

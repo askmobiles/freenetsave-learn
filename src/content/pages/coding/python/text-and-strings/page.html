@@ -1,0 +1,48 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 3: Text (strings) (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Join text, use f-strings, change case and count letters. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/text-and-strings/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 3: Text (strings)", "description": "Learn Python step by step: Join text, use f-strings, change case and count letters. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/text-and-strings/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 3</p>
+<h1>Python Lesson 3: Text (strings)</h1>
+<p class="lede">Join text, use f-strings, change case and count letters. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>Text in quotes is a <b>string</b>. You can join strings with <code>+</code>: <code>"Hi " + name</code>.</li><li>An <b>f-string</b> puts variables right inside text: <code>f"Hi {name}!"</code>. Put <code>f</code> before the quote and the variable in <code>{ }</code>.</li><li><code>len(word)</code> counts the letters. <code>word.upper()</code> makes CAPITALS, <code>word.lower()</code> makes small letters.</li><li>To join a number to text with <code>+</code>, turn it into text first: <code>"Age: " + str(12)</code>. f-strings do this for you.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>Join with +</span><button data-try>Try this ✏️</button></div><pre class="cx-code">first = &quot;Ada&quot;
+print(&quot;Hello, &quot; + first + &quot;!&quot;)</pre><pre class="cx-out">Hello, Ada!</pre></div><div class="cx"><div class="cx-h"><span>f-strings</span><button data-try>Try this ✏️</button></div><pre class="cx-code">name = &quot;Sam&quot;
+age = 12
+print(f&quot;{name} is {age} years old.&quot;)</pre><pre class="cx-out">Sam is 12 years old.</pre></div><div class="cx"><div class="cx-h"><span>Count and capitals</span><button data-try>Try this ✏️</button></div><pre class="cx-code">word = &quot;freenetsave&quot;
+print(len(word))
+print(word.upper())</pre><pre class="cx-out">11
+FREENETSAVE</pre></div><div class="cx"><div class="cx-h"><span>Math inside an f-string</span><button data-try>Try this ✏️</button></div><pre class="cx-code">price = 4
+print(f&quot;Two drinks cost ${price * 2}&quot;)</pre><pre class="cx-out">Two drinks cost $8</pre></div><p>Spaces count as letters too: <code>len("hi you")</code> is 6.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="name = &quot;Alex&quot;
+print(f&quot;Welcome, {name}!&quot;)"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-out="I like pizza" data-code-not="I like pizza" data-not-hint="Use the food variable instead of typing pizza."><h3>1. Favourite food <i class="e">Easy</i></h3><p><code>food</code> stores "pizza". Use the variable to print <code>I like pizza</code>.</p><p class="cc-hint"><code>print("I like " + food)</code> or <code>print(f"I like {food}")</code></p><div class="cbox" data-start="food = &quot;pizza&quot;
+"></div></div><div class="cc" id="c2" data-out="Lee will be 11 next year." data-code-re="age\s*\+\s*1" data-code-hint="Let Python work out age + 1."><h3>2. Next birthday <i class="m">Medium</i></h3><p>With <code>name = "Lee"</code> and <code>age = 10</code>, print <code>Lee will be 11 next year.</code> Let Python add 1.</p><p class="cc-hint">Use an f-string: <code>f"{name} will be {age + 1} next year."</code></p><div class="cbox" data-start="name = &quot;Lee&quot;
+age = 10
+"></div></div><div class="cc" id="c3" data-out="PYTHON 6" data-code-re="(?=[\s\S]*upper\(\))(?=[\s\S]*len\()" data-code-not="PYTHON|(^|[^0-9.])6([^0-9.]|$)" data-code-hint="Use word.upper() and len(word)." data-not-hint="Don&#x27;t type PYTHON or 6 yourself."><h3>3. Big and long <i class="h">Hard</i></h3><p>With <code>word = "Python"</code>, use <b>one</b> print to show the word in capitals and its length: <code>PYTHON 6</code>.</p><p class="cc-hint"><code>print(word.upper(), len(word))</code></p><div class="cbox" data-start="word = &quot;Python&quot;
+"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does <code>"Hi " + "Bo"</code> make?</p><div class="qo"><button data-ok>Hi Bo</button><button>HiBo</button><button>An error</button></div><p class="qz-fb" hidden>The space is inside "Hi ", so the result is Hi Bo.</p></div><div class="qz"><p>2. What is <code>len("cat")</code>?</p><div class="qo"><button>1</button><button data-ok>3</button><button>cat</button></div><p class="qz-fb" hidden>len counts letters: c, a, t.</p></div><div class="qz"><p>3. What does <code>print(f"{2 + 3}")</code> show?</p><div class="qo"><button>2 + 3</button><button data-ok>5</button><button>{2 + 3}</button></div><p class="qz-fb" hidden>Inside { } Python works out the math.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/variables/">← 2. Variables</a><a href="/coding/python/input/">4. Asking questions with input() →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

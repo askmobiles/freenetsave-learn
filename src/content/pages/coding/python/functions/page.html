@@ -1,0 +1,54 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 11: Functions (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Make your own commands and use them again. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/functions/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 11: Functions", "description": "Learn Python step by step: Make your own commands and use them again. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/functions/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 11</p>
+<h1>Python Lesson 11: Functions</h1>
+<p class="lede">Make your own commands and use them again. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A <b>function</b> is your own command. Make it with <code>def</code>, a name, brackets and a colon.</li><li>The lines inside are pushed in with 4 spaces. They run only when you <b>call</b> the function: <code>greet()</code>.</li><li>Give a function information with <b>parameters</b>: <code>def greet(name):</code></li><li><code>return</code> sends an answer back, so you can print it or store it.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>Make and call</span><button data-try>Try this ✏️</button></div><pre class="cx-code">def greet():
+    print(&quot;Hello there!&quot;)
+
+greet()
+greet()</pre><pre class="cx-out">Hello there!
+Hello there!</pre></div><div class="cx"><div class="cx-h"><span>With a parameter</span><button data-try>Try this ✏️</button></div><pre class="cx-code">def greet(name):
+    print(&quot;Hi,&quot;, name)
+
+greet(&quot;Ana&quot;)
+greet(&quot;Raj&quot;)</pre><pre class="cx-out">Hi, Ana
+Hi, Raj</pre></div><div class="cx"><div class="cx-h"><span>return an answer</span><button data-try>Try this ✏️</button></div><pre class="cx-code">def area(w, h):
+    return w * h
+
+print(area(3, 4))
+print(area(10, 2))</pre><pre class="cx-out">12
+20</pre></div><p>Functions save typing: write the code once, use it many times.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="def cheer(team):
+    print(&quot;Go&quot;, team, &quot;go!&quot;)
+
+cheer(&quot;Team Fox&quot;)"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-lines="2" data-line1="Hi!" data-line2="Hi!" data-code-re="def\s+say_hi\s*\(" data-code-hint="Make it with def say_hi():"><h3>1. Say hi twice <i class="e">Easy</i></h3><p>Make a function <code>say_hi()</code> that prints <code>Hi!</code>, then call it twice.</p><p class="cc-hint"><code>def say_hi():</code>, then <code>say_hi()</code> two times.</p><div class="cbox" data-start=""></div></div><div class="cc" id="c2" data-out="81" data-code-re="(?=[\s\S]*def\s+square)(?=[\s\S]*return)" data-code-not="(^|[^0-9.])81([^0-9.]|$)" data-code-hint="Use def square(n): and return."><h3>2. Square a number <i class="m">Medium</i></h3><p>Make <code>square(n)</code> that <b>returns</b> n × n, then print <code>square(9)</code>.</p><p class="cc-hint"><code>return n * n</code></p><div class="cbox" data-start=""></div></div><div class="cc" id="c3" data-out="212.0" data-code-re="(?=[\s\S]*def\s+c_to_f)(?=[\s\S]*return)" data-code-not="212" data-code-hint="Use def c_to_f(c): and return."><h3>3. Celsius to Fahrenheit <i class="h">Hard</i></h3><p>Make <code>c_to_f(c)</code> that returns <code>c * 9 / 5 + 32</code>, then print <code>c_to_f(100)</code>.</p><p class="cc-hint">Use <code>return</code> inside the function.</p><div class="cbox" data-start=""></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which word makes a function?</p><div class="qo"><button>fun</button><button data-ok>def</button><button>make</button></div><p class="qz-fb" hidden>def is short for define.</p></div><div class="qz"><p>2. What does <code>return</code> do?</p><div class="qo"><button>Prints</button><button data-ok>Sends an answer back</button><button>Stops Python</button></div><p class="qz-fb" hidden>return gives the answer back to where the function was called.</p></div><div class="qz"><p>3. How do you run a function called <code>jump</code>?</p><div class="qo"><button>jump</button><button data-ok>jump()</button><button>def jump</button></div><p class="qz-fb" hidden>Use the name with brackets.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/lists/">← 10. Lists</a><a href="/coding/python/guess-the-number/">12. Project: Guess the number →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

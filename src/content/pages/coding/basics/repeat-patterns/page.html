@@ -1,0 +1,40 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding for Kids Lesson 4: Repeat a pattern (free fox maze game) | freenetsave</title>
+<meta name="description" content="Free coding lesson for kids, no typing: Find the pattern and repeat a group of blocks. Tap blocks to guide the fox through 3 mazes, then see the same program in Python.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/basics/repeat-patterns/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding basics 4: Repeat a pattern", "description": "Free coding lesson for kids, no typing: Find the pattern and repeat a group of blocks. Tap blocks to guide the fox through 3 mazes, then see the same program in Python.", "url": "https://learn.freenetsave.com/coding/basics/repeat-patterns/", "learningResourceType": "Lesson", "educationalLevel": "Beginner (ages 6 and up)", "about": "Computer programming", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/basics/">Coding basics</a> › Lesson 4</p>
+<h1>Coding basics 4: Repeat a pattern</h1>
+<p class="lede">Find the pattern and repeat a group of blocks. No typing needed: tap the blocks, press Run and watch the fox.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#play">2 Play</a><a href="#python">3 In Python</a><a href="#quiz">4 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A loop can repeat <b>more than one block</b>. Put several blocks between Repeat and End.</li><li>Look for a <b>pattern</b>: steps that happen again and again, like stairs: forward, turn, forward, turn.</li><li>Finding patterns is a big part of thinking like a programmer.</li></ul></section>
+<section class="code-sec" id="play"><h2>Play</h2><p>Help the 🦊 fox reach the 🥕 carrot. Collect every ⭐ on the way. Walls 🧱 block the path.</p><div class="mz" data-title="Level 1: Stairs" data-map="#######|#####G#|####..#|###..##|##..###|#F.####|#######" data-dir="E" data-blocks="fwd,left,right,repeat" data-max="7"></div><div class="mz" data-title="Level 2: Stars on the stairs" data-map="#######|#F*####|##.*###|###.*##|####.G#|#######" data-dir="E" data-blocks="fwd,left,right,repeat" data-max="6"></div><div class="mz" data-title="Level 3: Around the block" data-map="#######|#.....#|#.###.#|#.###.#|#.###.#|#F###G#|#######" data-dir="N" data-blocks="fwd,left,right,repeat" data-max="5"></div></section>
+<section class="code-sec" id="python"><h2>The same idea in Python</h2><p>Real programmers type words instead of tapping blocks. The blocks you used look like this in Python:</p><div class="cx"><pre class="cx-code">for i in range(4):
+    move_forward()
+    turn_left()
+    move_forward()
+    turn_right()</pre></div><p>Open <b>See this program in Python</b> under any maze to see <i>your</i> program as Python code.</p></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Forward, turn, forward, turn… is a…</p><div class="qo"><button data-ok>pattern</button><button>bug</button><button>carrot</button></div><p class="qz-fb" hidden>Steps that repeat make a pattern.</p></div><div class="qz"><p>2. Can a loop repeat more than one block?</p><div class="qo"><button data-ok>Yes</button><button>No</button></div><p class="qz-fb" hidden>Put all the blocks you want between Repeat and End.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/basics/repeat-loops/">← 3. Repeat (loops)</a><a href="/coding/basics/fix-the-bug/">5. Fix the bug →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/coding/maze.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

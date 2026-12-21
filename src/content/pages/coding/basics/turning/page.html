@@ -1,0 +1,38 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding for Kids Lesson 2: Turning left and right (free fox maze game) | freenetsave</title>
+<meta name="description" content="Free coding lesson for kids, no typing: Turn the fox to go around corners. Tap blocks to guide the fox through 3 mazes, then see the same program in Python.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/basics/turning/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding basics 2: Turning left and right", "description": "Free coding lesson for kids, no typing: Turn the fox to go around corners. Tap blocks to guide the fox through 3 mazes, then see the same program in Python.", "url": "https://learn.freenetsave.com/coding/basics/turning/", "learningResourceType": "Lesson", "educationalLevel": "Beginner (ages 6 and up)", "about": "Computer programming", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/basics/">Coding basics</a> › Lesson 2</p>
+<h1>Coding basics 2: Turning left and right</h1>
+<p class="lede">Turn the fox to go around corners. No typing needed: tap the blocks, press Run and watch the fox.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#play">2 Play</a><a href="#python">3 In Python</a><a href="#quiz">4 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>The little arrow next to the fox shows <b>which way it faces</b>.</li><li><b>↩️ Turn left</b> and <b>↪️ Turn right</b> turn the fox where it stands. It doesn't move, it just faces a new way.</li><li>Left and right are from the <b>fox's</b> point of view, not yours. Pretend you are the fox!</li></ul></section>
+<section class="code-sec" id="play"><h2>Play</h2><p>Help the 🦊 fox reach the 🥕 carrot. Collect every ⭐ on the way. Walls 🧱 block the path.</p><div class="mz" data-title="Level 1: Round the corner" data-map="######|#F..##|###.##|###G##|######" data-dir="E" data-blocks="fwd,left,right" data-max="5"></div><div class="mz" data-title="Level 2: Up and over" data-map="#######|###.G##|###.###|#F..###|#######" data-dir="E" data-blocks="fwd,left,right" data-max="7"></div><div class="mz" data-title="Level 3: Zig zag" data-map="#######|#F.####|##.####|##..*G#|#######" data-dir="E" data-blocks="fwd,left,right" data-max="8"></div></section>
+<section class="code-sec" id="python"><h2>The same idea in Python</h2><p>Real programmers type words instead of tapping blocks. The blocks you used look like this in Python:</p><div class="cx"><pre class="cx-code">move_forward()
+turn_right()
+move_forward()</pre></div><p>Open <b>See this program in Python</b> under any maze to see <i>your</i> program as Python code.</p></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Does turning move the fox to a new square?</p><div class="qo"><button>Yes</button><button data-ok>No, it only changes the way it faces</button></div><p class="qz-fb" hidden>Turning changes direction only.</p></div><div class="qz"><p>2. The fox faces right. It turns left. Which way does it face now?</p><div class="qo"><button data-ok>Up</button><button>Down</button><button>Left</button></div><p class="qz-fb" hidden>From facing right, a left turn faces up.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/basics/steps-in-order/">← 1. Steps in order</a><a href="/coding/basics/repeat-loops/">3. Repeat (loops) →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/coding/maze.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

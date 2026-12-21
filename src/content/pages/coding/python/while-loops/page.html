@@ -1,0 +1,59 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 8: while loops (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Repeat code while something is true. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/while-loops/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 8: while loops", "description": "Learn Python step by step: Repeat code while something is true. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/while-loops/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 8</p>
+<h1>Python Lesson 8: while loops</h1>
+<p class="lede">Repeat code while something is true. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>while</code> repeats the lines under it <b>while</b> the question is True.</li><li>Change something inside the loop, or it never ends: <code>count = count + 1</code>.</li><li><code>break</code> stops the loop straight away.</li><li>If a loop never ends here, the page stops it after 10 seconds. Nothing breaks.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>Count to 5</span><button data-try>Try this ✏️</button></div><pre class="cx-code">count = 1
+while count &lt;= 5:
+    print(count)
+    count = count + 1</pre><pre class="cx-out">1
+2
+3
+4
+5</pre></div><div class="cx"><div class="cx-h"><span>Countdown</span><button data-try>Try this ✏️</button></div><pre class="cx-code">n = 10
+while n &gt; 0:
+    print(n)
+    n = n - 3
+print(&quot;Lift off!&quot;)</pre><pre class="cx-out">10
+7
+4
+1
+Lift off!</pre></div><div class="cx"><div class="cx-h"><span>Add 1 to 100</span><button data-try>Try this ✏️</button></div><pre class="cx-code">total = 0
+num = 1
+while num &lt;= 100:
+    total = total + num
+    num = num + 1
+print(total)</pre><pre class="cx-out">5050</pre></div><p><code>count += 1</code> is a short way to write <code>count = count + 1</code>.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="x = 2
+while x &lt; 100:
+    print(x)
+    x = x * 2"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-lines="10" data-line1="1" data-line10="10" data-code-re="while" data-code-hint="Use a while loop."><h3>1. One to ten <i class="e">Easy</i></h3><p>Use a <code>while</code> loop to print the numbers 1 to 10, one per line.</p><p class="cc-hint">Start <code>n = 1</code>, loop <code>while n <= 10:</code>, add 1 each time.</p><div class="cbox" data-start=""></div></div><div class="cc" id="c2" data-lines="6" data-line1="5" data-line5="1" data-line6="Go!" data-code-re="while" data-code-hint="Use a while loop."><h3>2. Countdown <i class="m">Medium</i></h3><p>Print 5, 4, 3, 2, 1 (one per line), then <code>Go!</code>.</p><p class="cc-hint">Start at 5, take away 1 each time, print Go! after the loop.</p><div class="cbox" data-start=""></div></div><div class="cc" id="c3" data-out="10" data-code-re="while" data-code-not="(^|[^0-9.])10([^0-9.]|$)" data-code-hint="Use a while loop." data-not-hint="Let the loop count the days."><h3>3. Doubling money <i class="h">Hard</i></h3><p>You start with $1 and it doubles every day. Use a loop to find how many days until you have <b>more than $1000</b>. Print the number of days.</p><p class="cc-hint"><code>money = 1</code>, <code>days = 0</code>, <code>while money <= 1000:</code> double money and add 1 to days.</p><div class="cbox" data-start=""></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What happens if the variable never changes inside <code>while</code>?</p><div class="qo"><button>It runs once</button><button data-ok>It never ends</button><button>Python fixes it</button></div><p class="qz-fb" hidden>The question stays True, so it loops forever.</p></div><div class="qz"><p>2. <code>x = 0</code>, <code>while x &lt; 3:</code> print and add 1. How many lines?</p><div class="qo"><button>2</button><button data-ok>3</button><button>4</button></div><p class="qz-fb" hidden>It prints 0, 1 and 2.</p></div><div class="qz"><p>3. What does <code>break</code> do?</p><div class="qo"><button data-ok>Stops the loop</button><button>Breaks Python</button><button>Skips a line</button></div><p class="qz-fb" hidden>break leaves the loop straight away.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/elif-and-or/">← 7. More choices: elif, and, or</a><a href="/coding/python/for-loops/">9. for loops and range() →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

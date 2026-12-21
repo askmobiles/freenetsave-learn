@@ -1,0 +1,53 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 6: Decisions with if and else (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Make your program choose what to do. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/if-else/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 6: Decisions with if and else", "description": "Learn Python step by step: Make your program choose what to do. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/if-else/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 6</p>
+<h1>Python Lesson 6: Decisions with if and else</h1>
+<p class="lede">Make your program choose what to do. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>if</code> asks a question that is True or False. If it's True, the lines under it run.</li><li>End the <code>if</code> line with a <b>colon</b> <code>:</code> and push the next lines in with <b>4 spaces</b>. That's how Python knows which lines belong to the if.</li><li><code>else:</code> runs when the question is False.</li><li>Comparisons: <code>==</code> equal, <code>!=</code> not equal, <code>&gt;</code> more than, <code>&lt;</code> less than, <code>&gt;=</code>, <code>&lt;=</code>.</li><li>Remember: <code>=</code> stores a value, <code>==</code> compares two values.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>Weather</span><button data-try>Try this ✏️</button></div><pre class="cx-code">temp = 25
+if temp &gt; 20:
+    print(&quot;Shorts weather!&quot;)
+else:
+    print(&quot;Wear a jacket.&quot;)</pre><pre class="cx-out">Shorts weather!</pre></div><div class="cx"><div class="cx-h"><span>Teen or not</span><button data-try>Try this ✏️</button></div><pre class="cx-code">age = 12
+if age &gt;= 13:
+    print(&quot;Teen&quot;)
+else:
+    print(&quot;Not a teen yet&quot;)</pre><pre class="cx-out">Not a teen yet</pre></div><div class="cx"><div class="cx-h"><span>Check an answer</span><button data-try>Try this ✏️</button></div><pre class="cx-code">answer = &quot;yes&quot;
+if answer == &quot;yes&quot;:
+    print(&quot;Great!&quot;)
+print(&quot;This line always runs.&quot;)</pre><pre class="cx-out">Great!
+This line always runs.</pre></div><p>Use the Tab key (or 4 spaces) to push lines in. On a phone, type 4 spaces.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="score = 75
+if score &gt;= 50:
+    print(&quot;You passed!&quot;)
+else:
+    print(&quot;Try again.&quot;)"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-out="Even" data-code-re="(?=[\s\S]*if[\s\S]*else)(?=[\s\S]*%)" data-code-hint="Use if, else and % 2."><h3>1. Even or odd <i class="e">Easy</i></h3><p>With <code>number = 8</code>, print <code>Even</code> if it divides by 2, otherwise <code>Odd</code>.</p><p class="cc-hint"><code>if number % 2 == 0:</code></p><div class="cbox" data-start="number = 8
+"></div></div><div class="cc" id="c2" data-has="You can drive" data-code-re="(?=[\s\S]*input\()(?=[\s\S]*if[\s\S]*else)" data-code-hint="Ask with input() and use if / else."><h3>2. Can I drive? <i class="m">Medium</i></h3><p>Ask for an age. If it is 16 or more, print <code>You can drive</code>, otherwise <code>Not yet</code>. (Input box: 17)</p><p class="cc-hint"><code>age = int(input("Age? "))</code> then <code>if age >= 16:</code></p><div class="cbox" data-start="" data-input="17"></div></div><div class="cc" id="c3" data-has="Welcome" data-code-re="(?=[\s\S]*input\()(?=[\s\S]*==)(?=[\s\S]*else)" data-code-hint="Compare with == and add an else."><h3>3. Password <i class="h">Hard</i></h3><p>Ask for a password. If it is <code>fox123</code>, print <code>Welcome</code>, otherwise <code>Wrong password</code>. (Input box: fox123)</p><p class="cc-hint"><code>if password == "fox123":</code></p><div class="cbox" data-start="" data-input="fox123"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which one compares two values?</p><div class="qo"><button>=</button><button data-ok>==</button><button>:</button></div><p class="qz-fb" hidden>== compares, = stores.</p></div><div class="qz"><p>2. Why are lines under <code>if</code> pushed in with spaces?</p><div class="qo"><button>To look nice</button><button data-ok>To show they belong to the if</button><button>No reason</button></div><p class="qz-fb" hidden>Python uses the spaces to know which lines are inside the if.</p></div><div class="qz"><p>3. Is <code>5 &gt; 3</code> True or False?</p><div class="qo"><button data-ok>True</button><button>False</button></div><p class="qz-fb" hidden>5 is more than 3.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/numbers/">← 5. Numbers and math</a><a href="/coding/python/elif-and-or/">7. More choices: elif, and, or →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

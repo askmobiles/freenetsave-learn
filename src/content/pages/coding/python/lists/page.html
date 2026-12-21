@@ -1,0 +1,54 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 10: Lists (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Keep many values in one variable. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/lists/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 10: Lists", "description": "Learn Python step by step: Keep many values in one variable. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/lists/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 10</p>
+<h1>Python Lesson 10: Lists</h1>
+<p class="lede">Keep many values in one variable. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A <b>list</b> keeps many values in order: <code>fruits = ["apple", "banana", "cherry"]</code></li><li>Get one item by its place number. <b>Counting starts at 0</b>: <code>fruits[0]</code> is "apple".</li><li><code>fruits.append("mango")</code> adds to the end. <code>len(fruits)</code> counts the items.</li><li>Helpful tools: <code>sum()</code>, <code>max()</code>, <code>min()</code> and <code>sorted()</code>.</li><li>Loop over a list with <code>for item in fruits:</code></li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>First item and length</span><button data-try>Try this ✏️</button></div><pre class="cx-code">fruits = [&quot;apple&quot;, &quot;banana&quot;, &quot;cherry&quot;]
+print(fruits[0])
+print(len(fruits))</pre><pre class="cx-out">apple
+3</pre></div><div class="cx"><div class="cx-h"><span>Add to a list</span><button data-try>Try this ✏️</button></div><pre class="cx-code">fruits = [&quot;apple&quot;]
+fruits.append(&quot;mango&quot;)
+print(fruits)</pre><pre class="cx-out">[&#x27;apple&#x27;, &#x27;mango&#x27;]</pre></div><div class="cx"><div class="cx-h"><span>Highest and average</span><button data-try>Try this ✏️</button></div><pre class="cx-code">scores = [72, 95, 88]
+print(max(scores))
+print(sum(scores) / len(scores))</pre><pre class="cx-out">95
+85.0</pre></div><div class="cx"><div class="cx-h"><span>Loop over a list</span><button data-try>Try this ✏️</button></div><pre class="cx-code">pets = [&quot;cat&quot;, &quot;dog&quot;, &quot;fish&quot;]
+for pet in pets:
+    print(&quot;I have a&quot;, pet)</pre><pre class="cx-out">I have a cat
+I have a dog
+I have a fish</pre></div><p><code>fruits[-1]</code> gives the last item.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="colours = [&quot;red&quot;, &quot;green&quot;, &quot;blue&quot;]
+colours.append(&quot;yellow&quot;)
+for c in colours:
+    print(c)"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-out="Ben" data-code-re="friends\[\s*1\s*\]" data-code-hint="Use friends[1]."><h3>1. Second friend <i class="e">Easy</i></h3><p>Print the <b>second</b> name in the list.</p><p class="cc-hint">The second item is at place 1: <code>friends[1]</code></p><div class="cbox" data-start="friends = [&quot;Ana&quot;, &quot;Ben&quot;, &quot;Cleo&quot;]
+"></div></div><div class="cc" id="c2" data-lines="2" data-line1="92" data-line2="67" data-code-re="(?=[\s\S]*max\()(?=[\s\S]*min\()" data-code-not="print\(\s*(92|67)\s*\)" data-code-hint="Use max() and min()."><h3>2. Best and worst mark <i class="m">Medium</i></h3><p>Print the highest mark on line 1 and the lowest on line 2.</p><p class="cc-hint"><code>max(marks)</code> and <code>min(marks)</code></p><div class="cbox" data-start="marks = [80, 92, 67, 74]
+"></div></div><div class="cc" id="c3" data-lines="3" data-line1="1. milk" data-line3="3. bread" data-code-re="(?=[\s\S]*append)(?=[\s\S]*for)" data-code-hint="Use append() and a for loop."><h3>3. Shopping list <i class="h">Hard</i></h3><p>Start with an empty list, <code>append</code> milk, eggs and bread, then print each with a number: <code>1. milk</code>, <code>2. eggs</code>, <code>3. bread</code>.</p><p class="cc-hint">Keep a counter <code>n = 1</code> in a for loop, and print <code>f"{n}. {item}"</code></p><div class="cbox" data-start="shopping = []
+"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What place number is the first item?</p><div class="qo"><button>1</button><button data-ok>0</button><button>-1</button></div><p class="qz-fb" hidden>Lists count from 0.</p></div><div class="qz"><p>2. What is <code>len([4, 5, 6])</code>?</p><div class="qo"><button data-ok>3</button><button>6</button><button>15</button></div><p class="qz-fb" hidden>There are 3 items.</p></div><div class="qz"><p>3. Where does <code>append()</code> add an item?</p><div class="qo"><button>At the start</button><button data-ok>At the end</button><button>In the middle</button></div><p class="qz-fb" hidden>append adds to the end.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/for-loops/">← 9. for loops and range()</a><a href="/coding/python/functions/">11. Functions →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

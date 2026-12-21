@@ -1,0 +1,38 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding for Kids Lesson 5: Fix the bug (free fox maze game) | freenetsave</title>
+<meta name="description" content="Free coding lesson for kids, no typing: Find and fix the mistake in a program. Tap blocks to guide the fox through 3 mazes, then see the same program in Python.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/basics/fix-the-bug/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding basics 5: Fix the bug", "description": "Free coding lesson for kids, no typing: Find and fix the mistake in a program. Tap blocks to guide the fox through 3 mazes, then see the same program in Python.", "url": "https://learn.freenetsave.com/coding/basics/fix-the-bug/", "learningResourceType": "Lesson", "educationalLevel": "Beginner (ages 6 and up)", "about": "Computer programming", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/basics/">Coding basics</a> › Lesson 5</p>
+<h1>Coding basics 5: Fix the bug</h1>
+<p class="lede">Find and fix the mistake in a program. No typing needed: tap the blocks, press Run and watch the fox.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#play">2 Play</a><a href="#python">3 In Python</a><a href="#quiz">4 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A mistake in a program is called a <b>bug</b>. Fixing it is called <b>debugging</b>.</li><li>Each level already has a program, but something is wrong. Press Run and <b>watch where the fox goes wrong</b>.</li><li>Tap a wrong block to remove it, then add the right one at the end, or press Clear and build it again.</li><li>Every programmer makes bugs. Good programmers find them by testing again and again.</li></ul></section>
+<section class="code-sec" id="play"><h2>Play</h2><p>Help the 🦊 fox reach the 🥕 carrot. Collect every ⭐ on the way. Walls 🧱 block the path.</p><div class="mz" data-title="Level 1: One step too many" data-map="#######|#F...G#|#######" data-dir="E" data-blocks="fwd,left,right" data-max="4" data-start="fffff"></div><div class="mz" data-title="Level 2: Wrong turn" data-map="######|#F..##|###.##|###G##|######" data-dir="E" data-blocks="fwd,left,right" data-max="5" data-start="fflff"></div><div class="mz" data-title="Level 3: Loop bug" data-map="##########|#F......G#|##########" data-dir="E" data-blocks="fwd,repeat" data-max="3" data-start="r9(f)"></div></section>
+<section class="code-sec" id="python"><h2>The same idea in Python</h2><p>Real programmers type words instead of tapping blocks. The blocks you used look like this in Python:</p><div class="cx"><pre class="cx-code"># The bug: one move_forward() too many
+for i in range(7):   # was range(9)
+    move_forward()</pre></div><p>Open <b>See this program in Python</b> under any maze to see <i>your</i> program as Python code.</p></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. A mistake in a program is called a…</p><div class="qo"><button data-ok>bug</button><button>loop</button><button>star</button></div><p class="qz-fb" hidden>Bugs are mistakes. Debugging means fixing them.</p></div><div class="qz"><p>2. What is the best way to find a bug?</p><div class="qo"><button data-ok>Run it and watch what happens</button><button>Give up</button><button>Add more blocks</button></div><p class="qz-fb" hidden>Test the program and watch where it goes wrong.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/basics/repeat-patterns/">← 4. Repeat a pattern</a><a href="/coding/basics/if-wall/">6. If there is a wall →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/coding/maze.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

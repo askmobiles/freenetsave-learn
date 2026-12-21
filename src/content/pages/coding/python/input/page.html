@@ -1,0 +1,47 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 4: Asking questions with input() (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Ask the user a question and use the answer. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/input/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 4: Asking questions with input()", "description": "Learn Python step by step: Ask the user a question and use the answer. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/input/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 4</p>
+<h1>Python Lesson 4: Asking questions with input()</h1>
+<p class="lede">Ask the user a question and use the answer. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>input("question")</code> shows a question and waits for an answer: <code>name = input("What is your name? ")</code></li><li>The answer is stored in the variable, ready to use.</li><li><code>input()</code> always gives <b>text</b>. To do math with it, turn it into a number: <code>age = int(input("Age? "))</code></li><li><b>On this page:</b> type the answers in the <b>Input</b> box under the code (one answer per line), then press Run.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx" data-input="Mira"><div class="cx-h"><span>Ask a name</span><button data-try>Try this ✏️</button></div><pre class="cx-code">name = input(&quot;What is your name? &quot;)
+print(&quot;Nice to meet you,&quot;, name)</pre><pre class="cx-out">What is your name? Mira
+Nice to meet you, Mira</pre><p class="cx-in">Answers typed: <code>Mira</code></p></div><div class="cx" data-input="11"><div class="cx-h"><span>Ask a number</span><button data-try>Try this ✏️</button></div><pre class="cx-code">age = int(input(&quot;How old are you? &quot;))
+print(&quot;Next year you will be&quot;, age + 1)</pre><pre class="cx-out">How old are you? 11
+Next year you will be 12</pre><p class="cx-in">Answers typed: <code>11</code></p></div><div class="cx" data-input="4
+5"><div class="cx-h"><span>Two questions</span><button data-try>Try this ✏️</button></div><pre class="cx-code">a = int(input(&quot;First number: &quot;))
+b = int(input(&quot;Second number: &quot;))
+print(&quot;Sum:&quot;, a + b)</pre><pre class="cx-out">First number: 4
+Second number: 5
+Sum: 9</pre><p class="cx-in">Answers typed: <code>4, 5</code></p></div><p>Without <code>int()</code>, <code>"4" + "5"</code> would join the text and give <code>45</code>, not 9.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="color = input(&quot;Favourite colour? &quot;)
+print(color, &quot;is a great colour!&quot;)" data-input="blue"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-has="Hello, Sam!" data-code-re="input\(" data-code-not="Hello, Sam" data-not-hint="Use the answer from input() instead of typing Sam."><h3>1. Say hello <i class="e">Easy</i></h3><p>Ask for a name with <code>input()</code>, then print <code>Hello, Sam!</code> using the answer. (The input box already has Sam.)</p><p class="cc-hint"><code>name = input("Name? ")</code>, then <code>print(f"Hello, {name}!")</code></p><div class="cbox" data-start="" data-input="Sam"></div></div><div class="cc" id="c2" data-has="14" data-code-re="int\(\s*input" data-code-not="(^|[^0-9.])14([^0-9.]|$)" data-code-hint="Turn the answer into a number with int(input(...))." data-not-hint="Don&#x27;t type 14 yourself."><h3>2. Double it <i class="m">Medium</i></h3><p>Ask for a number, then print double that number. (The input box has 7, so it should print 14.)</p><p class="cc-hint"><code>n = int(input("Number? "))</code>, then <code>print(n * 2)</code></p><div class="cbox" data-start="" data-input="7"></div></div><div class="cc" id="c3" data-has="Area: 24" data-code-re="input\([\s\S]*input\(" data-code-not="(^|[^0-9.])24([^0-9.]|$)" data-code-hint="Ask two questions with input()." data-not-hint="Don&#x27;t type 24. Multiply the two answers."><h3>3. Room area <i class="h">Hard</i></h3><p>Ask for the length, then the width, and print <code>Area: 24</code>. (The input box has 6 and 4.)</p><p class="cc-hint">Two <code>int(input(...))</code> lines, then <code>print("Area:", length * width)</code></p><div class="cbox" data-start="" data-input="6
+4"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does <code>input()</code> give you?</p><div class="qo"><button>A number</button><button data-ok>Text</button><button>Nothing</button></div><p class="qz-fb" hidden>input() always gives text. Use int() for whole numbers.</p></div><div class="qz"><p>2. What does <code>int("5")</code> give?</p><div class="qo"><button>The text "5"</button><button data-ok>The number 5</button><button>An error</button></div><p class="qz-fb" hidden>int() turns text into a whole number.</p></div><div class="qz"><p>3. Where do you type answers on this page?</p><div class="qo"><button>In the code</button><button data-ok>In the Input box</button><button>In the Output box</button></div><p class="qz-fb" hidden>Type one answer per line in the Input box, then press Run.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/text-and-strings/">← 3. Text (strings)</a><a href="/coding/python/numbers/">5. Numbers and math →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Python Lesson 2: Variables (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn Python step by step: Store values in named boxes and use them again. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/python/variables/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Python Lesson 2: Variables", "description": "Learn Python step by step: Store values in named boxes and use them again. Free lesson with examples you can run on the page, 3 challenges that check your code, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/python/variables/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (Python)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/python/">Python</a> › Lesson 2</p>
+<h1>Python Lesson 2: Variables</h1>
+<p class="lede">Store values in named boxes and use them again. Type the code right here on the page and press Run.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A <b>variable</b> is a named box that stores a value: <code>name = "Mira"</code> puts "Mira" in a box called <code>name</code>.</li><li>Use the name to get the value back: <code>print(name)</code> shows <code>Mira</code> (no quotes around the variable name).</li><li>In Python, <code>=</code> means <b>store</b>, not "equals". The right side is worked out first, then stored on the left.</li><li>You can change a variable: <code>score = score + 5</code> adds 5 to the old score.</li><li>Good names: no spaces (use <code>my_score</code>), don't start with a number, and capitals matter (<code>Age</code> and <code>age</code> are different boxes).</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each program and what it shows. Press <b>Try this</b> to put it in the code box below and run it yourself.</p><div class="cx"><div class="cx-h"><span>Store and show</span><button data-try>Try this ✏️</button></div><pre class="cx-code">name = &quot;Mira&quot;
+age = 11
+print(name)
+print(age)</pre><pre class="cx-out">Mira
+11</pre></div><div class="cx"><div class="cx-h"><span>Change a variable</span><button data-try>Try this ✏️</button></div><pre class="cx-code">score = 10
+score = score + 5
+print(&quot;Score:&quot;, score)</pre><pre class="cx-out">Score: 15</pre></div><div class="cx"><div class="cx-h"><span>Use variables in math</span><button data-try>Try this ✏️</button></div><pre class="cx-code">apples = 3
+oranges = 4
+total = apples + oranges
+print(&quot;Fruit:&quot;, total)</pre><pre class="cx-out">Fruit: 7</pre></div><p>Variables make programs easy to change: change <code>apples = 3</code> to <code>apples = 30</code> and the total updates by itself.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code, then press <b>▶ Run</b>. You can't break anything, so try ideas. On a computer, <b>Ctrl + Enter</b> runs the code too.</p><div class="cbox" data-start="city = &quot;Toronto&quot;
+print(&quot;I live in&quot;, city)"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press Run, and we will check it for you.</p><div class="cc" id="c1" data-out="dog" data-code-re="(?=[\s\S]*pet\s*=\s*[&quot;&#x27;]dog[&quot;&#x27;])(?=[\s\S]*print\(\s*pet\s*\))" data-code-hint="Store &quot;dog&quot; in pet, then print(pet) without quotes."><h3>1. Your pet <i class="e">Easy</i></h3><p>Make a variable called <code>pet</code> that stores <code>"dog"</code>, then print the variable.</p><p class="cc-hint">Two lines: <code>pet = "dog"</code>, then <code>print(pet)</code> with no quotes around pet.</p><div class="cbox" data-start=""></div></div><div class="cc" id="c2" data-out="Area: 40" data-code-re="(?=[\s\S]*area\s*=\s*width\s*\*\s*height|area\s*=\s*height\s*\*\s*width)" data-code-not="(^|[^0-9.])40([^0-9.]|$)" data-code-hint="Work out area = width * height." data-not-hint="Don&#x27;t type 40. Let Python work it out."><h3>2. Area of a rectangle <i class="m">Medium</i></h3><p>Make <code>width = 8</code> and <code>height = 5</code>. Make <code>area</code> from them, then print <code>Area: 40</code>.</p><p class="cc-hint"><code>area = width * height</code>, then <code>print("Area:", area)</code></p><div class="cbox" data-start="width = 8
+height = 5
+"></div></div><div class="cc" id="c3" data-out="68" data-code-re="(?=[\s\S]*coins\s*=\s*coins\s*-\s*12)(?=[\s\S]*coins\s*=\s*coins\s*\+\s*30)" data-code-not="(^|[^0-9.])68([^0-9.]|$)" data-code-hint="Change coins with coins = coins - 12 and coins = coins + 30."><h3>3. Coin game <i class="h">Hard</i></h3><p>You start with <code>coins = 50</code>. Spend 12, then earn 30, by changing <code>coins</code> each time. Then print coins.</p><p class="cc-hint"><code>coins = coins - 12</code>, then <code>coins = coins + 30</code>, then <code>print(coins)</code>.</p><div class="cbox" data-start="coins = 50
+"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does <code>x = 5</code> do?</p><div class="qo"><button>Checks if x is 5</button><button data-ok>Stores 5 in a box called x</button><button>Prints 5</button></div><p class="qz-fb" hidden><code>=</code> stores a value.</p></div><div class="qz"><p>2. Which variable name is allowed?</p><div class="qo"><button>my score</button><button>2score</button><button data-ok>my_score</button></div><p class="qz-fb" hidden>No spaces and don't start with a number.</p></div><div class="qz"><p>3. <code>a = 3</code>, then <code>a = a + 1</code>. What is a now?</p><div class="qo"><button>3</button><button data-ok>4</button><button>a + 1</button></div><p class="qz-fb" hidden>Python works out a + 1 = 4 and stores it back in a.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/python/print-and-math/">← 1. print() and math</a><a href="/coding/python/text-and-strings/">3. Text (strings) →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/code.js?v=3" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>
