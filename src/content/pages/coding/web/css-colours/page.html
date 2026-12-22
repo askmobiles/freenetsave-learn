@@ -1,0 +1,56 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>HTML &amp; CSS Lesson 5: CSS colours (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn HTML and CSS step by step: Use CSS to change text and background colours. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/web/css-colours/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=4">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "HTML & CSS Lesson 5: CSS colours", "description": "Learn HTML and CSS step by step: Use CSS to change text and background colours. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/web/css-colours/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Web design (HTML and CSS)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/web/">HTML &amp; CSS</a> › Lesson 5</p>
+<h1>HTML &amp; CSS Lesson 5: CSS colours</h1>
+<p class="lede">Use CSS to change text and background colours. Type the code right here and see your web page change.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><b>HTML</b> says what things are. <b>CSS</b> says how they look.</li><li>Put CSS in a <code>&lt;style&gt;</code> tag at the top of your page.</li><li>A CSS <b>rule</b> has a <b>selector</b> (what to style), then <b>properties</b> in <code>{ }</code>: <code>h1 { color: red; }</code></li><li><code>color</code> changes the text colour. <code>background-color</code> changes the colour behind it.</li><li>Use colour names like <code>red</code>, <code>teal</code>, <code>gold</code>, or codes like <code>#ff8800</code>. Each property ends with <code>;</code>.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each piece of code and the page it makes. Press <b>Try this</b> to put it in the code box below.</p><div class="cx wx"><div class="cx-h"><span>A red heading</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  h1 { color: red; }
+&lt;/style&gt;
+&lt;h1&gt;Red title&lt;/h1&gt;
+&lt;p&gt;This text stays black.&lt;/p&gt;</pre></div><div class="cx wx"><div class="cx-h"><span>Background colours</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  body { background-color: lightyellow; }
+  p { background-color: teal; color: white; }
+&lt;/style&gt;
+&lt;h1&gt;Sunny page&lt;/h1&gt;
+&lt;p&gt;White words on teal.&lt;/p&gt;</pre></div><div class="cx wx"><div class="cx-h"><span>Colour codes</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  h1 { color: #ff8800; }
+  h2 { color: #2563eb; }
+&lt;/style&gt;
+&lt;h1&gt;Orange #ff8800&lt;/h1&gt;
+&lt;h2&gt;Blue #2563eb&lt;/h2&gt;</pre></div><p><code>body</code> means the whole page, so <code>body { background-color: ... }</code> colours everything.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and watch your page change. You can't break anything, so try ideas.</p><div class="wbox" data-start="&lt;style&gt;
+  h1 { color: purple; }
+&lt;/style&gt;
+&lt;h1&gt;My colourful page&lt;/h1&gt;
+&lt;p&gt;Change the colours!&lt;/p&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Show my page</b>, and we will check it for you.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Add an &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt; heading.&quot;, &quot;s&quot;: &quot;h1&quot;}, {&quot;h&quot;: &quot;Make the &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt; text red with &lt;code&gt;color: red;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;h1&quot;, &quot;css&quot;: {&quot;color&quot;: &quot;rgb(255, 0, 0)&quot;}}]"><h3>1. Red heading <i class="e">Easy</i></h3><p>Make an <code>&lt;h1&gt;</code> heading and make its text <b>red</b>.</p><p class="cc-hint"><code>&lt;style&gt; h1 { color: red; } &lt;/style&gt;</code></p><div class="wbox" data-start="&lt;h1&gt;My page&lt;/h1&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Give the body a background-color in your &lt;code&gt;&amp;lt;style&amp;gt;&lt;/code&gt;.&quot;, &quot;s&quot;: &quot;body&quot;, &quot;css&quot;: {&quot;background-color&quot;: &quot;!rgba(0, 0, 0, 0)&quot;}}]"><h3>2. Colour the page <i class="m">Medium</i></h3><p>Give the whole page (the <code>body</code>) a background colour. Pick any colour you like.</p><p class="cc-hint"><code>body { background-color: lightblue; }</code></p><div class="wbox" data-start="&lt;h1&gt;My page&lt;/h1&gt;
+&lt;p&gt;Hello!&lt;/p&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make the paragraph text white: &lt;code&gt;color: white;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;p&quot;, &quot;n&quot;: 2, &quot;css&quot;: {&quot;color&quot;: &quot;rgb(255, 255, 255)&quot;}}, {&quot;h&quot;: &quot;Make the paragraph background blue: &lt;code&gt;background-color: blue;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;p&quot;, &quot;n&quot;: 2, &quot;css&quot;: {&quot;background-color&quot;: &quot;rgb(0, 0, 255)|rgb(0, 0, 128)&quot;}}]"><h3>3. White on blue <i class="h">Hard</i></h3><p>Make every paragraph have <b>white</b> text on a <b>blue</b> background.</p><p class="cc-hint">One rule for <code>p</code> with both <code>color</code> and <code>background-color</code>.</p><div class="wbox" data-start="&lt;p&gt;First paragraph&lt;/p&gt;
+&lt;p&gt;Second paragraph&lt;/p&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which property changes the text colour?</p><div class="qo"><button>background-color</button><button data-ok>color</button><button>text-colour</button></div><p class="qz-fb" hidden><code>color</code> is for the text. Note the US spelling in CSS.</p></div><div class="qz"><p>2. Where does CSS go in these lessons?</p><div class="qo"><button data-ok>Inside &amp;lt;style&amp;gt;</button><button>Inside &amp;lt;p&amp;gt;</button><button>Inside &amp;lt;h1&amp;gt;</button></div><p class="qz-fb" hidden>Put your CSS rules inside a <code>&lt;style&gt;</code> tag.</p></div><div class="qz"><p>3. What is <code>h1</code> in <code>h1 { color: red; }</code>?</p><div class="qo"><button>The property</button><button data-ok>The selector</button><button>The value</button></div><p class="qz-fb" hidden>The selector says what to style. <code>color</code> is the property and <code>red</code> is the value.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/web/links-and-images/">← 4. Links and pictures</a><a href="/coding/web/fonts-and-text/">6. Fonts and text size →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/web.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

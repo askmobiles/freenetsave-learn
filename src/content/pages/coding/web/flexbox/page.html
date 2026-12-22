@@ -1,0 +1,72 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>HTML &amp; CSS Lesson 9: Side by side with flexbox (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn HTML and CSS step by step: Put boxes in a row and space them out. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/web/flexbox/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=4">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "HTML & CSS Lesson 9: Side by side with flexbox", "description": "Learn HTML and CSS step by step: Put boxes in a row and space them out. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/web/flexbox/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Web design (HTML and CSS)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/web/">HTML &amp; CSS</a> › Lesson 9</p>
+<h1>HTML &amp; CSS Lesson 9: Side by side with flexbox</h1>
+<p class="lede">Put boxes in a row and space them out. Type the code right here and see your web page change.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>Boxes like <code>&lt;div&gt;</code> normally sit one under another. <b>Flexbox</b> puts them side by side.</li><li>Put the boxes inside a parent box and give the parent <code>display: flex;</code></li><li><code>gap: 10px;</code> adds space between the boxes.</li><li><code>justify-content: center;</code> moves the boxes to the middle. Try <code>space-between</code> too.</li><li><code>flex-wrap: wrap;</code> lets boxes move to the next line on small screens like phones.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each piece of code and the page it makes. Press <b>Try this</b> to put it in the code box below.</p><div class="cx wx"><div class="cx-h"><span>Three boxes in a row</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  .row { display: flex; gap: 10px; }
+  .box { background-color: skyblue; padding: 20px; border-radius: 8px; }
+&lt;/style&gt;
+&lt;div class=&quot;row&quot;&gt;
+  &lt;div class=&quot;box&quot;&gt;A&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;B&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;C&lt;/div&gt;
+&lt;/div&gt;</pre></div><div class="cx wx"><div class="cx-h"><span>Centred</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  .row { display: flex; gap: 10px; justify-content: center; }
+  .box { background-color: gold; padding: 20px; }
+&lt;/style&gt;
+&lt;div class=&quot;row&quot;&gt;
+  &lt;div class=&quot;box&quot;&gt;🍎&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;🍌&lt;/div&gt;
+&lt;/div&gt;</pre></div><p><code>display: flex;</code> goes on the <b>parent</b> (the outside box), not on the small boxes.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and watch your page change. You can't break anything, so try ideas.</p><div class="wbox" data-start="&lt;style&gt;
+  .box { background-color: pink; padding: 15px; }
+&lt;/style&gt;
+&lt;div class=&quot;row&quot;&gt;
+  &lt;div class=&quot;box&quot;&gt;1&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;2&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;3&lt;/div&gt;
+&lt;/div&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Show my page</b>, and we will check it for you.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Give the .row box &lt;code&gt;display: flex;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;.row&quot;, &quot;css&quot;: {&quot;display&quot;: &quot;flex&quot;}}, {&quot;h&quot;: &quot;Keep the 3 boxes inside the row.&quot;, &quot;s&quot;: &quot;.row &gt; .box&quot;, &quot;n&quot;: 3}]"><h3>1. In a row <i class="e">Easy</i></h3><p>Put the three boxes side by side. Give <code>.row</code> <code>display: flex;</code></p><p class="cc-hint"><code>.row { display: flex; }</code></p><div class="wbox" data-start="&lt;style&gt;
+  .box { background-color: pink; padding: 15px; }
+&lt;/style&gt;
+&lt;div class=&quot;row&quot;&gt;
+  &lt;div class=&quot;box&quot;&gt;1&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;2&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;3&lt;/div&gt;
+&lt;/div&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Give the .row &lt;code&gt;display: flex;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;.row&quot;, &quot;css&quot;: {&quot;display&quot;: &quot;flex&quot;}}, {&quot;h&quot;: &quot;Add &lt;code&gt;gap: 10px;&lt;/code&gt; to the .row.&quot;, &quot;s&quot;: &quot;.row&quot;, &quot;css&quot;: {&quot;column-gap&quot;: &quot;10px&quot;}}]"><h3>2. Mind the gap <i class="m">Medium</i></h3><p>Put the boxes in a row with a <code>10px</code> gap between them.</p><p class="cc-hint"><code>.row { display: flex; gap: 10px; }</code></p><div class="wbox" data-start="&lt;style&gt;
+  .box { background-color: lightgreen; padding: 15px; }
+&lt;/style&gt;
+&lt;div class=&quot;row&quot;&gt;
+  &lt;div class=&quot;box&quot;&gt;A&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;B&lt;/div&gt;
+  &lt;div class=&quot;box&quot;&gt;C&lt;/div&gt;
+&lt;/div&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make a parent box with &lt;code&gt;display: flex;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;*&quot;, &quot;css&quot;: {&quot;display&quot;: &quot;flex&quot;}}, {&quot;h&quot;: &quot;Centre the boxes with &lt;code&gt;justify-content: center;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;*&quot;, &quot;css&quot;: {&quot;display&quot;: &quot;flex&quot;, &quot;justify-content&quot;: &quot;center&quot;}}, {&quot;h&quot;: &quot;Put at least 3 boxes inside the centred flex box.&quot;, &quot;s&quot;: &quot;*&quot;, &quot;css&quot;: {&quot;display&quot;: &quot;flex&quot;, &quot;justify-content&quot;: &quot;center&quot;}, &quot;k&quot;: 3}]"><h3>3. Centre the row <i class="h">Hard</i></h3><p>Make your own row of <b>at least 3</b> boxes, side by side and in the <b>centre</b>.</p><p class="cc-hint">Parent: <code>display: flex; justify-content: center;</code></p><div class="wbox" data-start=""></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Where does <code>display: flex;</code> go?</p><div class="qo"><button>On each small box</button><button data-ok>On the parent box</button><button>On the body only</button></div><p class="qz-fb" hidden>Flex goes on the parent. Its children line up in a row.</p></div><div class="qz"><p>2. Which adds space between boxes in a flex row?</p><div class="qo"><button data-ok>gap</button><button>space</button><button>padding-between</button></div><p class="qz-fb" hidden><code>gap: 10px;</code></p></div><div class="qz"><p>3. Which moves the boxes to the middle?</p><div class="qo"><button>text-align: middle</button><button data-ok>justify-content: center</button><button>flex: center</button></div><p class="qz-fb" hidden><code>justify-content</code> controls where the boxes go in the row.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/web/classes-and-ids/">← 8. Classes and ids</a><a href="/coding/web/my-web-page/">10. Project: my own web page →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/web.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

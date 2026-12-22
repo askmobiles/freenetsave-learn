@@ -95,3 +95,14 @@
 .fh-course .soon{display:block;background:#f8fafc;border:1.5px dashed #cbd5e1;border-radius:14px;padding:14px;color:#64748b}
 .fh-course .soon b{display:block;font-size:18px;color:#475569}
 .fh-course .soon span{display:block;font-size:14px;margin-top:2px}
+/* HTML & CSS course (web.js) */
+.wbox{margin:8px 0}
+.wbox .cb-ed{display:block}
+.wbox .cb-run{margin:8px 0 4px}
+.cb-lab{font-weight:700;font-size:14px;color:#334155}
+.wb-lab{font:700 12px system-ui,sans-serif;color:#64748b;margin:8px 0 4px}
+.wx .wb-lab{margin:0;padding:8px 14px 2px;background:#fff;border-top:1px solid #e2e8f0}
+.wb-view,.wx-view{display:block;width:100%;height:120px;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff}
+.wx-view{border:0;border-radius:0}
+.wx pre.cx-code{max-height:none}
+.wbox .cb-bar{justify-content:space-between;align-items:center;margin:4px 0 6px}

@@ -1,0 +1,76 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>HTML &amp; CSS Lesson 10: Project: my own web page (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn HTML and CSS step by step: Put it all together and add buttons that react. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/web/my-web-page/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=4">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "HTML & CSS Lesson 10: Project: my own web page", "description": "Learn HTML and CSS step by step: Put it all together and add buttons that react. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/web/my-web-page/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Web design (HTML and CSS)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/web/">HTML &amp; CSS</a> › Lesson 10</p>
+<h1>HTML &amp; CSS Lesson 10: Project: my own web page</h1>
+<p class="lede">Put it all together and add buttons that react. Type the code right here and see your web page change.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>Now you know headings, text, lists, links, pictures, colours, boxes, classes and flexbox. Let's build a real page!</li><li>A link can look like a <b>button</b>: give it a class like <code>btn</code>, a background colour, padding and round corners.</li><li><code>:hover</code> styles something when the mouse is over it: <code>.btn:hover { background-color: navy; }</code></li><li><code>text-decoration: none;</code> takes away the line under a link.</li><li>Plan first: what goes at the top, the middle and the bottom? Then build it one part at a time.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each piece of code and the page it makes. Press <b>Try this</b> to put it in the code box below.</p><div class="cx wx"><div class="cx-h"><span>A button</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  .btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 999px;
+    text-decoration: none;
+  }
+  .btn:hover { background-color: navy; }
+&lt;/style&gt;
+&lt;p&gt;&lt;a class=&quot;btn&quot; href=&quot;https://learn.freenetsave.com/coding/&quot;&gt;More coding&lt;/a&gt;&lt;/p&gt;</pre></div><div class="cx wx"><div class="cx-h"><span>An about-me card</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  body { background-color: #eef2ff; }
+  .card {
+    background-color: white;
+    max-width: 320px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+  }
+  .card img { width: 100px; }
+&lt;/style&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;img src=&quot;/coding/web/fox.svg&quot; alt=&quot;Fox&quot;&gt;
+  &lt;h1&gt;Fox&lt;/h1&gt;
+  &lt;p&gt;I like carrots and coding.&lt;/p&gt;
+&lt;/div&gt;</pre></div><p><code>margin: auto;</code> on a box with a <code>max-width</code> puts the box in the middle of the page.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and watch your page change. You can't break anything, so try ideas.</p><div class="wbox" data-start="&lt;style&gt;
+  .card {
+    background-color: lightyellow;
+    padding: 20px;
+    border-radius: 16px;
+  }
+&lt;/style&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h1&gt;Your name&lt;/h1&gt;
+  &lt;p&gt;Write about you.&lt;/p&gt;
+&lt;/div&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Show my page</b>, and we will check it for you.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Make a link &lt;code&gt;&amp;lt;a class=\&quot;btn\&quot; href=\&quot;...\&quot;&amp;gt;&lt;/code&gt;.&quot;, &quot;s&quot;: &quot;a.btn&quot;, &quot;attr&quot;: {&quot;href&quot;: &quot;.&quot;}}, {&quot;h&quot;: &quot;Give the .btn a background-color.&quot;, &quot;s&quot;: &quot;a.btn&quot;, &quot;css&quot;: {&quot;background-color&quot;: &quot;!rgba(0, 0, 0, 0)&quot;}}, {&quot;h&quot;: &quot;Add a &lt;code&gt;.btn:hover { ... }&lt;/code&gt; rule.&quot;, &quot;src&quot;: &quot;\\.btn:hover\\s*\\{&quot;}]"><h3>1. A button that reacts <i class="e">Easy</i></h3><p>Make a link with <code>class="btn"</code> that looks like a button (a background colour), and changes colour when the mouse is over it with <code>:hover</code>.</p><p class="cc-hint">Copy the button example, then change the colours.</p><div class="wbox" data-start=""></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Put an &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt; inside the card.&quot;, &quot;s&quot;: &quot;.card h1&quot;, &quot;t&quot;: &quot;.&quot;}, {&quot;h&quot;: &quot;Put a picture with an alt inside the card.&quot;, &quot;s&quot;: &quot;.card img&quot;, &quot;attr&quot;: {&quot;alt&quot;: &quot;\\w&quot;}}, {&quot;h&quot;: &quot;Put a paragraph inside the card.&quot;, &quot;s&quot;: &quot;.card p&quot;, &quot;t&quot;: &quot;.&quot;}, {&quot;h&quot;: &quot;Round the card&#x27;s corners with border-radius.&quot;, &quot;s&quot;: &quot;.card&quot;, &quot;css&quot;: {&quot;border-top-left-radius&quot;: &quot;!0px&quot;}}]"><h3>2. About-me card <i class="m">Medium</i></h3><p>Make a <code>&lt;div class="card"&gt;</code> with a picture (with alt), an <code>&lt;h1&gt;</code> and a paragraph. Give the card round corners.</p><p class="cc-hint">Look at the about-me card example.</p><div class="wbox" data-start=""></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Add an &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt; title.&quot;, &quot;s&quot;: &quot;h1&quot;, &quot;t&quot;: &quot;.&quot;}, {&quot;h&quot;: &quot;Add a list with at least 3 items.&quot;, &quot;s&quot;: &quot;li&quot;, &quot;n&quot;: 3, &quot;t&quot;: &quot;.&quot;}, {&quot;h&quot;: &quot;Add a picture with an alt.&quot;, &quot;s&quot;: &quot;img&quot;, &quot;attr&quot;: {&quot;alt&quot;: &quot;\\w&quot;}}, {&quot;h&quot;: &quot;Add a link with an href.&quot;, &quot;s&quot;: &quot;a&quot;, &quot;attr&quot;: {&quot;href&quot;: &quot;.&quot;}}, {&quot;h&quot;: &quot;Add a flex row: a box with &lt;code&gt;display: flex;&lt;/code&gt; and at least 2 boxes inside.&quot;, &quot;s&quot;: &quot;*&quot;, &quot;css&quot;: {&quot;display&quot;: &quot;flex&quot;}, &quot;k&quot;: 2}]"><h3>3. My page <i class="h">Hard</i></h3><p>Build a page about you or your favourite thing. It needs: an <code>&lt;h1&gt;</code>, a list with 3 items, a picture with alt, a link, and a flex row with at least 2 boxes.</p><p class="cc-hint">Build it one part at a time and press <b>Show my page</b> after each part.</p><div class="wbox" data-start="&lt;style&gt;
+  body { background-color: #f0f9ff; }
+&lt;/style&gt;
+&lt;h1&gt;All about ...&lt;/h1&gt;
+"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does <code>:hover</code> do?</p><div class="qo"><button data-ok>Styles something when the mouse is over it</button><button>Hides it</button><button>Makes it a link</button></div><p class="qz-fb" hidden><code>.btn:hover</code> only works while the mouse is over the button.</p></div><div class="qz"><p>2. Which takes away the line under a link?</p><div class="qo"><button data-ok>text-decoration: none;</button><button>underline: off;</button><button>line: none;</button></div><p class="qz-fb" hidden><code>text-decoration: none;</code></p></div><div class="qz"><p>3. What should you do first when building a page?</p><div class="qo"><button>Pick colours</button><button data-ok>Plan what goes on it</button><button>Add hover effects</button></div><p class="qz-fb" hidden>Plan the parts first, then build and style them one at a time.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/web/flexbox/">← 9. Side by side with flexbox</a><a href="/coding/">More coding courses →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/web.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

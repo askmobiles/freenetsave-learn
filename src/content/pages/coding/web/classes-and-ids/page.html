@@ -1,0 +1,51 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>HTML &amp; CSS Lesson 8: Classes and ids (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn HTML and CSS step by step: Style some elements, not all of them. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/web/classes-and-ids/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=4">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "HTML & CSS Lesson 8: Classes and ids", "description": "Learn HTML and CSS step by step: Style some elements, not all of them. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/web/classes-and-ids/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Web design (HTML and CSS)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/web/">HTML &amp; CSS</a> › Lesson 8</p>
+<h1>HTML &amp; CSS Lesson 8: Classes and ids</h1>
+<p class="lede">Style some elements, not all of them. Type the code right here and see your web page change.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>p { ... }</code> styles <b>every</b> paragraph. To style only some, give them a <b>class</b>.</li><li>Add the class in HTML: <code>&lt;p class="note"&gt;</code>. Style it in CSS with a dot: <code>.note { ... }</code></li><li>Many elements can share one class. One element can have more than one class: <code>class="note big"</code>.</li><li>An <b>id</b> is for <b>one</b> element only: <code>&lt;h1 id="title"&gt;</code>. Style it with <code>#</code>: <code>#title { ... }</code></li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each piece of code and the page it makes. Press <b>Try this</b> to put it in the code box below.</p><div class="cx wx"><div class="cx-h"><span>A class</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  .note { background-color: yellow; }
+&lt;/style&gt;
+&lt;p class=&quot;note&quot;&gt;Remember your homework!&lt;/p&gt;
+&lt;p&gt;A normal paragraph.&lt;/p&gt;
+&lt;p class=&quot;note&quot;&gt;Bring a pencil.&lt;/p&gt;</pre></div><div class="cx wx"><div class="cx-h"><span>An id</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  #title { color: green; font-size: 40px; }
+&lt;/style&gt;
+&lt;h1 id=&quot;title&quot;&gt;Green title&lt;/h1&gt;
+&lt;h1&gt;Normal title&lt;/h1&gt;</pre></div><p>Class names can't have spaces. Use a dash: <code>class="big-note"</code>.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and watch your page change. You can't break anything, so try ideas.</p><div class="wbox" data-start="&lt;style&gt;
+  .happy { color: orange; }
+&lt;/style&gt;
+&lt;p class=&quot;happy&quot;&gt;I am happy&lt;/p&gt;
+&lt;p&gt;I am normal&lt;/p&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Show my page</b>, and we will check it for you.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Give two paragraphs &lt;code&gt;class=\&quot;note\&quot;&lt;/code&gt; with a yellow background.&quot;, &quot;s&quot;: &quot;p.note&quot;, &quot;n&quot;: 2, &quot;css&quot;: {&quot;background-color&quot;: &quot;rgb(255, 255, 0)&quot;}}, {&quot;h&quot;: &quot;Keep one paragraph without the class and without a background.&quot;, &quot;s&quot;: &quot;p:not(.note)&quot;, &quot;css&quot;: {&quot;background-color&quot;: &quot;rgba(0, 0, 0, 0)&quot;}}]"><h3>1. Yellow notes <i class="e">Easy</i></h3><p>Give the <b>first two</b> paragraphs the class <code>note</code> and a <b>yellow</b> background. The last one stays plain.</p><p class="cc-hint">Add <code>class="note"</code> to two paragraphs, and add <code>.note { background-color: yellow; }</code> in a <code>&lt;style&gt;</code>.</p><div class="wbox" data-start="&lt;p&gt;Homework is due Monday.&lt;/p&gt;
+&lt;p&gt;Bring a pencil.&lt;/p&gt;
+&lt;p&gt;Have a nice day.&lt;/p&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Write a &lt;code&gt;.big { ... }&lt;/code&gt; rule in your CSS.&quot;, &quot;src&quot;: &quot;\\.big\\s*\\{&quot;}, {&quot;h&quot;: &quot;Use class=\&quot;big\&quot; on an h2 and make it 30px.&quot;, &quot;s&quot;: &quot;h2.big&quot;, &quot;css&quot;: {&quot;font-size&quot;: &quot;30px&quot;}}]"><h3>2. A big class <i class="m">Medium</i></h3><p>Make a class called <code>big</code> with <code>font-size: 30px;</code> and use it on an <code>&lt;h2&gt;</code>.</p><p class="cc-hint">CSS: <code>.big { font-size: 30px; }</code> HTML: <code>&lt;h2 class="big"&gt;</code></p><div class="wbox" data-start="&lt;h2&gt;Make me big&lt;/h2&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Write a &lt;code&gt;#title { ... }&lt;/code&gt; rule in your CSS.&quot;, &quot;src&quot;: &quot;#title\\s*\\{&quot;}, {&quot;h&quot;: &quot;Give the h1 id=\&quot;title\&quot; and make it green.&quot;, &quot;s&quot;: &quot;h1#title&quot;, &quot;css&quot;: {&quot;color&quot;: &quot;rgb(0, 128, 0)&quot;}}]"><h3>3. Use an id <i class="h">Hard</i></h3><p>Give the <code>&lt;h1&gt;</code> the id <code>title</code> and make it <b>green</b> using <code>#title</code>.</p><p class="cc-hint">HTML: <code>&lt;h1 id="title"&gt;</code> CSS: <code>#title { color: green; }</code></p><div class="wbox" data-start="&lt;h1&gt;My page&lt;/h1&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. How do you style a class called note in CSS?</p><div class="qo"><button>#note</button><button data-ok>.note</button><button>note</button></div><p class="qz-fb" hidden>Classes use a dot. Ids use #.</p></div><div class="qz"><p>2. How many elements should have the same id?</p><div class="qo"><button data-ok>Only one</button><button>Up to 10</button><button>As many as you like</button></div><p class="qz-fb" hidden>An id is for one element. Use a class for many.</p></div><div class="qz"><p>3. Which HTML gives a paragraph two classes?</p><div class="qo"><button>&amp;lt;p class="a" class="b"&amp;gt;</button><button data-ok>&amp;lt;p class="a b"&amp;gt;</button><button>&amp;lt;p class="a,b"&amp;gt;</button></div><p class="qz-fb" hidden>Put both names in one class attribute, with a space between them.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/web/boxes/">← 7. Boxes: padding, border, margin</a><a href="/coding/web/flexbox/">9. Side by side with flexbox →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/web.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

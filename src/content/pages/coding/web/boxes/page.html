@@ -1,0 +1,60 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>HTML &amp; CSS Lesson 7: Boxes: padding, border, margin (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn HTML and CSS step by step: Put space and borders around things. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/web/boxes/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=4">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "HTML & CSS Lesson 7: Boxes: padding, border, margin", "description": "Learn HTML and CSS step by step: Put space and borders around things. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/web/boxes/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Web design (HTML and CSS)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/web/">HTML &amp; CSS</a> › Lesson 7</p>
+<h1>HTML &amp; CSS Lesson 7: Boxes: padding, border, margin</h1>
+<p class="lede">Put space and borders around things. Type the code right here and see your web page change.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>Every element on a page is a <b>box</b>. <code>&lt;div&gt;</code> is a plain box you can use to group things.</li><li><code>padding</code> is space <b>inside</b> the box, between the border and the content.</li><li><code>border</code> draws a line around the box: <code>border: 3px solid navy;</code> (size, style, colour).</li><li><code>margin</code> is space <b>outside</b> the box, between it and other boxes.</li><li><code>border-radius</code> rounds the corners: <code>border-radius: 12px;</code></li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each piece of code and the page it makes. Press <b>Try this</b> to put it in the code box below.</p><div class="cx wx"><div class="cx-h"><span>A box with a border</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  div { border: 3px solid navy; padding: 20px; }
+&lt;/style&gt;
+&lt;div&gt;I am inside a box.&lt;/div&gt;</pre></div><div class="cx wx"><div class="cx-h"><span>A rounded card</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  .card {
+    background-color: lightyellow;
+    border: 2px solid orange;
+    border-radius: 16px;
+    padding: 16px;
+    margin: 20px;
+  }
+&lt;/style&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;Card&lt;/h2&gt;
+  &lt;p&gt;Rounded corners!&lt;/p&gt;
+&lt;/div&gt;</pre></div><p>Border styles you can try: <code>solid</code>, <code>dashed</code>, <code>dotted</code> and <code>double</code>.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and watch your page change. You can't break anything, so try ideas.</p><div class="wbox" data-start="&lt;style&gt;
+  div {
+    border: 2px dashed green;
+    padding: 10px;
+  }
+&lt;/style&gt;
+&lt;div&gt;Play with my box!&lt;/div&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Show my page</b>, and we will check it for you.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Give the div a solid border, like &lt;code&gt;border: 2px solid black;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;div&quot;, &quot;css&quot;: {&quot;border-top-style&quot;: &quot;solid&quot;, &quot;border-top-width&quot;: &quot;!0px&quot;}}]"><h3>1. Draw a border <i class="e">Easy</i></h3><p>Give the <code>&lt;div&gt;</code> a <b>solid</b> border.</p><p class="cc-hint"><code>div { border: 2px solid black; }</code></p><div class="wbox" data-start="&lt;div&gt;Hello&lt;/div&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Give the div a border.&quot;, &quot;s&quot;: &quot;div&quot;, &quot;css&quot;: {&quot;border-top-style&quot;: &quot;!none&quot;, &quot;border-top-width&quot;: &quot;!0px&quot;}}, {&quot;h&quot;: &quot;Give the div &lt;code&gt;padding: 20px;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;div&quot;, &quot;css&quot;: {&quot;padding-top&quot;: &quot;20px&quot;, &quot;padding-left&quot;: &quot;20px&quot;}}]"><h3>2. Space inside <i class="m">Medium</i></h3><p>Give the <code>&lt;div&gt;</code> a border <b>and</b> <code>20px</code> of padding.</p><p class="cc-hint"><code>padding: 20px;</code> adds space inside, on all 4 sides.</p><div class="wbox" data-start="&lt;div&gt;Hello&lt;/div&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Give the div a background-color.&quot;, &quot;s&quot;: &quot;div&quot;, &quot;css&quot;: {&quot;background-color&quot;: &quot;!rgba(0, 0, 0, 0)&quot;}}, {&quot;h&quot;: &quot;Give the div some padding.&quot;, &quot;s&quot;: &quot;div&quot;, &quot;css&quot;: {&quot;padding-top&quot;: &quot;!0px&quot;}}, {&quot;h&quot;: &quot;Round the corners with border-radius.&quot;, &quot;s&quot;: &quot;div&quot;, &quot;css&quot;: {&quot;border-top-left-radius&quot;: &quot;!0px&quot;}}]"><h3>3. Make a card <i class="h">Hard</i></h3><p>Make the <code>&lt;div&gt;</code> look like a card: a background colour, some padding and rounded corners.</p><p class="cc-hint">Use <code>background-color</code>, <code>padding</code> and <code>border-radius</code>.</p><div class="wbox" data-start="&lt;div&gt;
+  &lt;h2&gt;My card&lt;/h2&gt;
+  &lt;p&gt;Make me look nice.&lt;/p&gt;
+&lt;/div&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which property adds space inside the border?</p><div class="qo"><button>margin</button><button data-ok>padding</button><button>border</button></div><p class="qz-fb" hidden>Padding is inside. Margin is outside.</p></div><div class="qz"><p>2. What do the 3 parts of <code>border: 3px solid navy;</code> mean?</p><div class="qo"><button data-ok>Size, style, colour</button><button>Colour, size, style</button><button>Width, height, colour</button></div><p class="qz-fb" hidden>3px is the size, solid is the style and navy is the colour.</p></div><div class="qz"><p>3. Which makes round corners?</p><div class="qo"><button>border-round</button><button>corner: round</button><button data-ok>border-radius</button></div><p class="qz-fb" hidden><code>border-radius</code>, for example <code>border-radius: 10px;</code></p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/web/fonts-and-text/">← 6. Fonts and text size</a><a href="/coding/web/classes-and-ids/">8. Classes and ids →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/web.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

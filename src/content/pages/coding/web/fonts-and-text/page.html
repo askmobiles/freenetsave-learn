@@ -1,0 +1,54 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>HTML &amp; CSS Lesson 6: Fonts and text size (free, try it online) | freenetsave</title>
+<meta name="description" content="Learn HTML and CSS step by step: Change the size, font and position of text. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/web/fonts-and-text/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=4">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "HTML & CSS Lesson 6: Fonts and text size", "description": "Learn HTML and CSS step by step: Change the size, font and position of text. Free lesson: type code and see your web page right away, 3 challenges that check your page, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/web/fonts-and-text/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Web design (HTML and CSS)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/web/">HTML &amp; CSS</a> › Lesson 6</p>
+<h1>HTML &amp; CSS Lesson 6: Fonts and text size</h1>
+<p class="lede">Change the size, font and position of text. Type the code right here and see your web page change.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>font-size</code> sets how big the text is: <code>font-size: 32px;</code> (px means pixels).</li><li><code>font-family</code> picks the font: <code>font-family: Georgia, serif;</code>. The second one is a backup.</li><li><code>text-align: center;</code> puts text in the middle. You can also use <code>left</code> or <code>right</code>.</li><li><code>font-weight: bold;</code> makes text bold with CSS.</li><li>One rule can have many properties. Put each one on its own line to keep it tidy.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Look at each piece of code and the page it makes. Press <b>Try this</b> to put it in the code box below.</p><div class="cx wx"><div class="cx-h"><span>Size and centre</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  h1 { font-size: 48px; text-align: center; }
+&lt;/style&gt;
+&lt;h1&gt;Big and centred&lt;/h1&gt;
+&lt;p&gt;Normal text&lt;/p&gt;</pre></div><div class="cx wx"><div class="cx-h"><span>Fonts</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;style&gt;
+  h1 { font-family: Georgia, serif; }
+  p { font-family: &quot;Courier New&quot;, monospace; }
+&lt;/style&gt;
+&lt;h1&gt;Georgia heading&lt;/h1&gt;
+&lt;p&gt;Typewriter text&lt;/p&gt;</pre></div><p>Common fonts that work almost everywhere: Arial, Georgia, Verdana, "Times New Roman" and "Courier New". Put names with spaces in quotes.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and watch your page change. You can't break anything, so try ideas.</p><div class="wbox" data-start="&lt;style&gt;
+  h1 {
+    font-size: 40px;
+    color: teal;
+  }
+&lt;/style&gt;
+&lt;h1&gt;Hello&lt;/h1&gt;
+&lt;p&gt;Make me bigger!&lt;/p&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Show my page</b>, and we will check it for you.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Set the h1 &lt;code&gt;font-size&lt;/code&gt; to 48px.&quot;, &quot;s&quot;: &quot;h1&quot;, &quot;css&quot;: {&quot;font-size&quot;: &quot;48px&quot;}}]"><h3>1. Giant heading <i class="e">Easy</i></h3><p>Make the <code>&lt;h1&gt;</code> text <b>48px</b> big.</p><p class="cc-hint"><code>h1 { font-size: 48px; }</code></p><div class="wbox" data-start="&lt;h1&gt;Giant&lt;/h1&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Centre the paragraphs with &lt;code&gt;text-align: center;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;p&quot;, &quot;n&quot;: 2, &quot;css&quot;: {&quot;text-align&quot;: &quot;center&quot;}}]"><h3>2. In the middle <i class="m">Medium</i></h3><p>Put every paragraph in the <b>centre</b> of the page.</p><p class="cc-hint"><code>p { text-align: center; }</code></p><div class="wbox" data-start="&lt;p&gt;One&lt;/p&gt;
+&lt;p&gt;Two&lt;/p&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Give the h1 &lt;code&gt;font-family: Georgia, serif;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;h1&quot;, &quot;css&quot;: {&quot;font-family&quot;: &quot;~georgia&quot;}}, {&quot;h&quot;: &quot;Make the paragraphs &lt;code&gt;font-size: 20px;&lt;/code&gt;&quot;, &quot;s&quot;: &quot;p&quot;, &quot;css&quot;: {&quot;font-size&quot;: &quot;20px&quot;}}]"><h3>3. Style a page <i class="h">Hard</i></h3><p>Make the <code>&lt;h1&gt;</code> use the <b>Georgia</b> font, and make all paragraphs <b>20px</b>.</p><p class="cc-hint">Two rules: one for <code>h1</code>, one for <code>p</code>.</p><div class="wbox" data-start="&lt;h1&gt;A story&lt;/h1&gt;
+&lt;p&gt;Once upon a time...&lt;/p&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which property makes text bigger?</p><div class="qo"><button data-ok>font-size</button><button>text-size</button><button>big</button></div><p class="qz-fb" hidden><code>font-size</code>, for example <code>font-size: 24px;</code></p></div><div class="qz"><p>2. What does <code>text-align: center;</code> do?</p><div class="qo"><button>Makes text bold</button><button data-ok>Puts text in the middle</button><button>Makes text bigger</button></div><p class="qz-fb" hidden>It centres the text.</p></div><div class="qz"><p>3. In <code>font-family: Georgia, serif;</code> what is serif for?</p><div class="qo"><button data-ok>A backup font</button><button>A colour</button><button>Nothing</button></div><p class="qz-fb" hidden>If Georgia is missing, the browser uses any serif font.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/web/css-colours/">← 5. CSS colours</a><a href="/coding/web/boxes/">7. Boxes: padding, border, margin →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/web.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

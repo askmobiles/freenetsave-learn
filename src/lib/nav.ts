@@ -29,7 +29,7 @@ export function searchIndex() {
     }
   }
   // coding lessons (by course, not by grade)
-  for (const [course, cname] of [['basics', 'Coding basics'], ['python', 'Python']]) {
+  for (const [course, cname] of [['basics', 'Coding basics'], ['python', 'Python'], ['web', 'HTML & CSS']]) {
     const s = page(`coding/${course}`);
     if (!s) continue;
     const re = new RegExp(`<a href="(/coding/${course}/[^"/]+/)"><span class="num">[^<]*</span><span><b>([^<]+)</b>`, 'g');
