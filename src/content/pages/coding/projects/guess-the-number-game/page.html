@@ -1,0 +1,70 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding Project 5: Build a Guess the number game (free, step by step) | freenetsave</title>
+<meta name="description" content="Build a guess the number game in JavaScript, step by step: Pick a secret number and give hints until it is found. 3 steps that check your work, run right on the page. Free, no sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/projects/guess-the-number-game/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding Project 5: Guess the number game", "description": "Build a guess the number game in JavaScript, step by step: Pick a secret number and give hints until it is found. 3 steps that check your work, run right on the page. Free, no sign-up.", "url": "https://learn.freenetsave.com/coding/projects/guess-the-number-game/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript projects)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/projects/">Projects</a> › Project 5</p>
+<h1>Project 5: Guess the number game</h1>
+<p class="lede">Pick a secret number and give hints until it is found. Build it step by step right here. The HTML is ready, so you write the JavaScript.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A secret from 1 to 100: <code>Math.floor(Math.random() * 100) + 1</code></li><li>Give hints with if / else if: <code>Too low</code>, <code>Too high</code>, or <code>Correct!</code></li><li>Count the tries in a <code>let</code> variable outside the click function.</li><li>To test a game, it helps to fix the secret for a moment: <code>let secret = 42;</code>, then change it back to random.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Hints</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const secret = 42;
+const g = 30;
+if (g &lt; secret) console.log(&quot;Too low&quot;);
+else if (g &gt; secret) console.log(&quot;Too high&quot;);
+else console.log(&quot;Correct!&quot;);
+&lt;/script&gt;</pre></div><p>Coders often use a fixed value while testing. That's a real trick, not cheating!</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;h2&gt;Guess my number (1 to 100)&lt;/h2&gt;
+&lt;input id=&quot;guess&quot; placeholder=&quot;Your guess&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Guess&lt;/button&gt;
+&lt;p id=&quot;hint&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Tries: &lt;span id=&quot;tries&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+let secret = 42;
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Build it</h2><p>Each step adds to your app. Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Guess 10 should say Too low.&quot;, &quot;s&quot;: &quot;#hint&quot;, &quot;t&quot;: &quot;too low&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#guess&quot;, &quot;10&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;Guess 90 should say Too high.&quot;, &quot;s&quot;: &quot;#hint&quot;, &quot;t&quot;: &quot;too high&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#guess&quot;, &quot;90&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;Guess 42 should say Correct!&quot;, &quot;s&quot;: &quot;#hint&quot;, &quot;t&quot;: &quot;correct&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#guess&quot;, &quot;42&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>1. Step 1: hints <i class="e">Easy</i></h3><p>Keep <code>let secret = 42;</code> for now. When <code>#go</code> is clicked, show <code>Too low</code>, <code>Too high</code> or <code>Correct!</code> in <code>#hint</code>.</p><p class="cc-hint">Compare <code>Number(box.value)</code> with secret.</p><div class="jbox" data-start="&lt;h2&gt;Guess my number (1 to 100)&lt;/h2&gt;
+&lt;input id=&quot;guess&quot; placeholder=&quot;Your guess&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Guess&lt;/button&gt;
+&lt;p id=&quot;hint&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Tries: &lt;span id=&quot;tries&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+let secret = 42;
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;After 2 guesses, #tries should show 2.&quot;, &quot;s&quot;: &quot;#tries&quot;, &quot;t&quot;: &quot;^2$&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#guess&quot;, &quot;10&quot;], [&quot;click&quot;, &quot;#go&quot;], [&quot;fill&quot;, &quot;#guess&quot;, &quot;90&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;The 3rd guess 42 should say Correct! You took 3 tries.&quot;, &quot;s&quot;: &quot;#hint&quot;, &quot;t&quot;: &quot;correct.*3 tr&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#guess&quot;, &quot;42&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>2. Step 2: count tries <i class="m">Medium</i></h3><p>Count each guess in <code>#tries</code>. When correct, show <code>Correct! You took 3 tries.</code> (with the real number).</p><p class="cc-hint"><code>tries++</code> at the start of the click, then use it in the message.</p><div class="jbox" data-start="&lt;h2&gt;Guess my number (1 to 100)&lt;/h2&gt;
+&lt;input id=&quot;guess&quot; placeholder=&quot;Your guess&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Guess&lt;/button&gt;
+&lt;p id=&quot;hint&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Tries: &lt;span id=&quot;tries&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+let secret = 42;
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make the secret with Math.random.&quot;, &quot;src&quot;: &quot;secret\\s*=\\s*Math\\.floor\\(\\s*Math\\.random\\(\\)\\s*\\*\\s*100\\s*\\)\\s*\\+\\s*1&quot;}, {&quot;h&quot;: &quot;Print the secret in the console (a number from 1 to 100).&quot;, &quot;log&quot;: &quot;(^|\\D)([1-9]|[1-9]\\d|100)(\\D|$)&quot;}, {&quot;h&quot;: &quot;Add a button with id=\&quot;again\&quot;.&quot;, &quot;s&quot;: &quot;button#again&quot;}, {&quot;h&quot;: &quot;After a guess, clicking #again should set #tries back to 0.&quot;, &quot;s&quot;: &quot;#tries&quot;, &quot;t&quot;: &quot;^0$&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#guess&quot;, &quot;5&quot;], [&quot;click&quot;, &quot;#go&quot;], [&quot;click&quot;, &quot;#again&quot;]]}]"><h3>3. Step 3: really random <i class="h">Hard</i></h3><p>Now make the secret random (1 to 100), and show it is working: also print the secret in the console while testing. Add a <code>&lt;button id="again"&gt;</code> that picks a new secret and sets tries back to 0.</p><p class="cc-hint"><code>secret = Math.floor(Math.random() * 100) + 1;</code> in a function you call at the start and from #again.</p><div class="jbox" data-start="&lt;h2&gt;Guess my number (1 to 100)&lt;/h2&gt;
+&lt;input id=&quot;guess&quot; placeholder=&quot;Your guess&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Guess&lt;/button&gt;
+&lt;p id=&quot;hint&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Tries: &lt;span id=&quot;tries&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+let secret = 42;
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which gives 1 to 100?</p><div class="qo"><button>Math.random() * 100</button><button data-ok>Math.floor(Math.random() * 100) + 1</button><button>Math.floor(100)</button></div><p class="qz-fb" hidden>Random 0–99, then +1.</p></div><div class="qz"><p>2. Where should tries be made?</p><div class="qo"><button data-ok>Outside the click function</button><button>Inside the click function</button><button>In the HTML</button></div><p class="qz-fb" hidden>Outside, so it isn't reset on each guess.</p></div><div class="qz"><p>3. Why fix the secret while testing?</p><div class="qo"><button data-ok>So you know the answer and can check the hints</button><button>To win</button><button>It's faster</button></div><p class="qz-fb" hidden>Then you can test Too low, Too high and Correct on purpose.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/projects/rock-paper-scissors/">← 4. Rock, paper, scissors</a><a href="/coding/projects/stopwatch/">6. Stopwatch →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

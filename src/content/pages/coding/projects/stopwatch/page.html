@@ -1,0 +1,75 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding Project 6: Build a Stopwatch (free, step by step) | freenetsave</title>
+<meta name="description" content="Build a stopwatch in JavaScript, step by step: Use a timer that ticks, and start, stop and reset it. 3 steps that check your work, run right on the page. Free, no sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/projects/stopwatch/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding Project 6: Stopwatch", "description": "Build a stopwatch in JavaScript, step by step: Use a timer that ticks, and start, stop and reset it. 3 steps that check your work, run right on the page. Free, no sign-up.", "url": "https://learn.freenetsave.com/coding/projects/stopwatch/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript projects)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/projects/">Projects</a> › Project 6</p>
+<h1>Project 6: Stopwatch</h1>
+<p class="lede">Use a timer that ticks, and start, stop and reset it. Build it step by step right here. The HTML is ready, so you write the JavaScript.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>setInterval(fn, 100)</code> runs <code>fn</code> every 100 milliseconds (10 times a second). It gives back an id.</li><li><code>clearInterval(id)</code> stops it.</li><li>Keep the time in tenths of a second: each tick does <code>tenths++</code>, and the page shows <code>(tenths / 10).toFixed(1)</code>.</li><li>Don't start two timers at once: <code>if (id) return;</code> before starting, and set <code>id = null</code> after stopping.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Count every second</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+let n = 0;
+const id = setInterval(function () {
+  n++;
+  console.log(n);
+  if (n === 3) clearInterval(id);
+}, 1000);
+&lt;/script&gt;</pre></div><p>1000 milliseconds = 1 second.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;h2&gt;Stopwatch&lt;/h2&gt;
+&lt;p id=&quot;time&quot;&gt;0.0&lt;/p&gt;
+&lt;button id=&quot;start&quot;&gt;Start&lt;/button&gt;
+&lt;button id=&quot;stop&quot;&gt;Stop&lt;/button&gt;
+&lt;button id=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;script&gt;
+let tenths = 0;
+let id = null;
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Build it</h2><p>Each step adds to your app. Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Use setInterval.&quot;, &quot;src&quot;: &quot;setInterval&quot;}, {&quot;h&quot;: &quot;After Start, #time should go up (not 0.0 after half a second).&quot;, &quot;s&quot;: &quot;#time&quot;, &quot;t&quot;: &quot;^(0\\.[1-9]|[1-9]\\d*\\.\\d)$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#start&quot;]], &quot;wait&quot;: 600}]"><h3>1. Step 1: start <i class="e">Easy</i></h3><p>When <code>#start</code> is clicked, start a timer that adds 1 to <code>tenths</code> every 100 ms and shows <code>(tenths / 10).toFixed(1)</code> in <code>#time</code>.</p><p class="cc-hint"><code>id = setInterval(function () { tenths++; time.textContent = (tenths / 10).toFixed(1); }, 100);</code></p><div class="jbox" data-start="&lt;h2&gt;Stopwatch&lt;/h2&gt;
+&lt;p id=&quot;time&quot;&gt;0.0&lt;/p&gt;
+&lt;button id=&quot;start&quot;&gt;Start&lt;/button&gt;
+&lt;button id=&quot;stop&quot;&gt;Stop&lt;/button&gt;
+&lt;button id=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;script&gt;
+let tenths = 0;
+let id = null;
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Use clearInterval.&quot;, &quot;src&quot;: &quot;clearInterval&quot;}, {&quot;h&quot;: &quot;Guard against starting twice with if (id) or similar.&quot;, &quot;src&quot;: &quot;if\\s*\\(\\s*!?\\s*id&quot;}, {&quot;h&quot;: &quot;Start, then Stop: #time should stop moving.&quot;, &quot;s&quot;: &quot;#time&quot;, &quot;t&quot;: &quot;^\\d+\\.\\d$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#start&quot;], [&quot;click&quot;, &quot;#start&quot;]], &quot;wait&quot;: 500}]"><h3>2. Step 2: stop <i class="m">Medium</i></h3><p>Make <code>#stop</code> stop the timer. Also stop a second Start click from making the clock go double speed.</p><p class="cc-hint"><code>clearInterval(id); id = null;</code> and at the top of start: <code>if (id) return;</code></p><div class="jbox" data-start="&lt;h2&gt;Stopwatch&lt;/h2&gt;
+&lt;p id=&quot;time&quot;&gt;0.0&lt;/p&gt;
+&lt;button id=&quot;start&quot;&gt;Start&lt;/button&gt;
+&lt;button id=&quot;stop&quot;&gt;Stop&lt;/button&gt;
+&lt;button id=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;script&gt;
+let tenths = 0;
+let id = null;
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Start should make the time go up.&quot;, &quot;s&quot;: &quot;#time&quot;, &quot;t&quot;: &quot;^(0\\.[1-9]|[1-9]\\d*\\.\\d)$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#start&quot;]], &quot;wait&quot;: 500}, {&quot;h&quot;: &quot;Reset should show 0.0.&quot;, &quot;s&quot;: &quot;#time&quot;, &quot;t&quot;: &quot;^0\\.0$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#reset&quot;]], &quot;wait&quot;: 300}, {&quot;h&quot;: &quot;…and keep showing 0.0 (the timer must be stopped).&quot;, &quot;s&quot;: &quot;#time&quot;, &quot;t&quot;: &quot;^0\\.0$&quot;, &quot;wait&quot;: 400}]"><h3>3. Step 3: reset <i class="h">Hard</i></h3><p>Make <code>#reset</code> stop the timer and set the time back to <code>0.0</code>.</p><p class="cc-hint">Stop it like #stop, then <code>tenths = 0;</code> and show it.</p><div class="jbox" data-start="&lt;h2&gt;Stopwatch&lt;/h2&gt;
+&lt;p id=&quot;time&quot;&gt;0.0&lt;/p&gt;
+&lt;button id=&quot;start&quot;&gt;Start&lt;/button&gt;
+&lt;button id=&quot;stop&quot;&gt;Stop&lt;/button&gt;
+&lt;button id=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;script&gt;
+let tenths = 0;
+let id = null;
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does setInterval do?</p><div class="qo"><button data-ok>Runs a function again and again</button><button>Runs it once</button><button>Stops the page</button></div><p class="qz-fb" hidden>Every so many milliseconds, until clearInterval.</p></div><div class="qz"><p>2. How many milliseconds are in a second?</p><div class="qo"><button>100</button><button data-ok>1000</button><button>60</button></div><p class="qz-fb" hidden>1000 ms = 1 s.</p></div><div class="qz"><p>3. Why check <code>if (id) return;</code> before starting?</p><div class="qo"><button data-ok>So two timers don't run at once</button><button>To reset</button><button>To print</button></div><p class="qz-fb" hidden>Two timers would make it count twice as fast.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/projects/guess-the-number-game/">← 5. Guess the number game</a><a href="/coding/">More coding courses →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

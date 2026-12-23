@@ -1,0 +1,84 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding Project 4: Build a Rock, paper, scissors (free, step by step) | freenetsave</title>
+<meta name="description" content="Build a rock, paper, scissors in JavaScript, step by step: Play against the computer and keep score. 3 steps that check your work, run right on the page. Free, no sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/projects/rock-paper-scissors/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding Project 4: Rock, paper, scissors", "description": "Build a rock, paper, scissors in JavaScript, step by step: Play against the computer and keep score. 3 steps that check your work, run right on the page. Free, no sign-up.", "url": "https://learn.freenetsave.com/coding/projects/rock-paper-scissors/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript projects)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/projects/">Projects</a> › Project 4</p>
+<h1>Project 4: Rock, paper, scissors</h1>
+<p class="lede">Play against the computer and keep score. Build it step by step right here. The HTML is ready, so you write the JavaScript.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>The computer picks at random from a list: <code>const opts = ["rock", "paper", "scissors"];</code></li><li>A <b>function</b> can decide the winner: <code>function winner(me, cpu) { ... return "win"; }</code></li><li>Rock beats scissors, scissors beats paper, paper beats rock. Same choice = draw.</li><li>One function for all 3 buttons keeps the code short: <code>play("rock")</code>, <code>play("paper")</code>…</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Random choice</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const opts = [&quot;rock&quot;, &quot;paper&quot;, &quot;scissors&quot;];
+const cpu = opts[Math.floor(Math.random() * 3)];
+console.log(&quot;Computer picked&quot;, cpu);
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Who wins?</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+function winner(me, cpu) {
+  if (me === cpu) return &quot;draw&quot;;
+  if ((me === &quot;rock&quot; &amp;&amp; cpu === &quot;scissors&quot;) || (me === &quot;scissors&quot; &amp;&amp; cpu === &quot;paper&quot;) || (me === &quot;paper&quot; &amp;&amp; cpu === &quot;rock&quot;)) return &quot;win&quot;;
+  return &quot;lose&quot;;
+}
+console.log(winner(&quot;rock&quot;, &quot;scissors&quot;));
+console.log(winner(&quot;rock&quot;, &quot;paper&quot;));
+&lt;/script&gt;</pre></div><p><code>||</code> means OR and <code>&amp;&amp;</code> means AND.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;h2&gt;Rock, paper, scissors&lt;/h2&gt;
+&lt;button id=&quot;rock&quot;&gt;✊ Rock&lt;/button&gt;
+&lt;button id=&quot;paper&quot;&gt;✋ Paper&lt;/button&gt;
+&lt;button id=&quot;scissors&quot;&gt;✌️ Scissors&lt;/button&gt;
+&lt;p id=&quot;cpu&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;result&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Wins: &lt;span id=&quot;wins&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Build it</h2><p>Each step adds to your app. Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Make function winner(me, cpu).&quot;, &quot;src&quot;: &quot;function\\s+winner\\s*\\(\\s*\\w+\\s*,\\s*\\w+\\s*\\)&quot;}, {&quot;h&quot;: &quot;winner(\&quot;paper\&quot;, \&quot;rock\&quot;) should print win.&quot;, &quot;log&quot;: &quot;(^|\\n)win($|\\n)&quot;}]"><h3>1. Step 1: who wins <i class="e">Easy</i></h3><p>Write <code>function winner(me, cpu)</code> that returns <code>"win"</code>, <code>"lose"</code> or <code>"draw"</code>. Print <code>winner("paper", "rock")</code>.</p><p class="cc-hint">Look at the second example. paper beats rock, so it prints win.</p><div class="jbox" data-start="&lt;h2&gt;Rock, paper, scissors&lt;/h2&gt;
+&lt;button id=&quot;rock&quot;&gt;✊ Rock&lt;/button&gt;
+&lt;button id=&quot;paper&quot;&gt;✋ Paper&lt;/button&gt;
+&lt;button id=&quot;scissors&quot;&gt;✌️ Scissors&lt;/button&gt;
+&lt;p id=&quot;cpu&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;result&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Wins: &lt;span id=&quot;wins&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;After clicking Rock, #cpu should show the computer&#x27;s pick.&quot;, &quot;s&quot;: &quot;#cpu&quot;, &quot;t&quot;: &quot;(rock|paper|scissors)&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#rock&quot;]]}, {&quot;h&quot;: &quot;…and #result should say You win!, You lose or Draw.&quot;, &quot;s&quot;: &quot;#result&quot;, &quot;t&quot;: &quot;(win|lose|draw)&quot;}, {&quot;h&quot;: &quot;Paper and Scissors buttons should work too.&quot;, &quot;s&quot;: &quot;#result&quot;, &quot;t&quot;: &quot;(win|lose|draw)&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#scissors&quot;], [&quot;click&quot;, &quot;#paper&quot;]]}, {&quot;h&quot;: &quot;The computer must pick at random.&quot;, &quot;src&quot;: &quot;Math\\.random&quot;}]"><h3>2. Step 2: play <i class="m">Medium</i></h3><p>Make the 3 buttons work: the computer picks at random, <code>#cpu</code> shows <code>Computer: rock</code> (or its pick), and <code>#result</code> shows <code>You win!</code>, <code>You lose</code> or <code>Draw</code>.</p><p class="cc-hint"><code>function play(me) { const cpu = ...; const r = winner(me, cpu); ... }</code> and call <code>play("rock")</code> in each button.</p><div class="jbox" data-start="&lt;h2&gt;Rock, paper, scissors&lt;/h2&gt;
+&lt;button id=&quot;rock&quot;&gt;✊ Rock&lt;/button&gt;
+&lt;button id=&quot;paper&quot;&gt;✋ Paper&lt;/button&gt;
+&lt;button id=&quot;scissors&quot;&gt;✌️ Scissors&lt;/button&gt;
+&lt;p id=&quot;cpu&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;result&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Wins: &lt;span id=&quot;wins&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make let cheat = true; for the test.&quot;, &quot;src&quot;: &quot;let\\s+cheat\\s*=\\s*true&quot;}, {&quot;h&quot;: &quot;With cheat on, 3 clicks should give 3 wins.&quot;, &quot;s&quot;: &quot;#wins&quot;, &quot;t&quot;: &quot;^3$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#rock&quot;], [&quot;click&quot;, &quot;#paper&quot;], [&quot;click&quot;, &quot;#scissors&quot;]]}]"><h3>3. Step 3: keep score <i class="h">Hard</i></h3><p>Count your wins in <code>#wins</code>. To test it, add <code>let cheat = true;</code> and, when cheat is true, make the computer always pick what loses to you. (After the challenge, set it to false to play fairly.)</p><p class="cc-hint">If cheat: rock → cpu scissors, paper → rock, scissors → paper. Use <code>wins++</code> when the result is win.</p><div class="jbox" data-start="&lt;h2&gt;Rock, paper, scissors&lt;/h2&gt;
+&lt;button id=&quot;rock&quot;&gt;✊ Rock&lt;/button&gt;
+&lt;button id=&quot;paper&quot;&gt;✋ Paper&lt;/button&gt;
+&lt;button id=&quot;scissors&quot;&gt;✌️ Scissors&lt;/button&gt;
+&lt;p id=&quot;cpu&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;result&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Wins: &lt;span id=&quot;wins&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does <code>||</code> mean?</p><div class="qo"><button>AND</button><button data-ok>OR</button><button>NOT</button></div><p class="qz-fb" hidden><code>a || b</code> is true if either is true.</p></div><div class="qz"><p>2. Why use one play() function for all buttons?</p><div class="qo"><button data-ok>Less code, and fixing it once fixes all 3</button><button>It's required</button><button>It runs faster</button></div><p class="qz-fb" hidden>Write the steps once and reuse them.</p></div><div class="qz"><p>3. Paper vs rock?</p><div class="qo"><button data-ok>Paper wins</button><button>Rock wins</button><button>Draw</button></div><p class="qz-fb" hidden>Paper covers rock.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/projects/to-do-list/">← 3. To-do list</a><a href="/coding/projects/guess-the-number-game/">5. Guess the number game →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding Project 3: Build a To-do list (free, step by step) | freenetsave</title>
+<meta name="description" content="Build a to-do list in JavaScript, step by step: Add items to a list, count them and remove them. 3 steps that check your work, run right on the page. Free, no sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/projects/to-do-list/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding Project 3: To-do list", "description": "Build a to-do list in JavaScript, step by step: Add items to a list, count them and remove them. 3 steps that check your work, run right on the page. Free, no sign-up.", "url": "https://learn.freenetsave.com/coding/projects/to-do-list/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript projects)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/projects/">Projects</a> › Project 3</p>
+<h1>Project 3: To-do list</h1>
+<p class="lede">Add items to a list, count them and remove them. Build it step by step right here. The HTML is ready, so you write the JavaScript.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>document.createElement("li")</code> makes a new list item. <code>list.appendChild(li)</code> puts it on the page.</li><li><code>.trim()</code> removes spaces at the start and end, so an empty task can be caught: <code>if (text.trim() === "") return;</code></li><li>Clear the box after adding: <code>box.value = "";</code></li><li><code>list.children.length</code> counts the items. <code>li.remove()</code> takes one away.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Add an item</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;input id=&quot;t&quot;&gt;
+&lt;button id=&quot;add&quot;&gt;Add&lt;/button&gt;
+&lt;ul id=&quot;list&quot;&gt;&lt;/ul&gt;
+&lt;script&gt;
+document.querySelector(&quot;#add&quot;).addEventListener(&quot;click&quot;, function () {
+  const li = document.createElement(&quot;li&quot;);
+  li.textContent = document.querySelector(&quot;#t&quot;).value;
+  document.querySelector(&quot;#list&quot;).appendChild(li);
+});
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Click to remove</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;ul&gt;&lt;li&gt;Click me to remove&lt;/li&gt;&lt;li&gt;Me too&lt;/li&gt;&lt;/ul&gt;
+&lt;script&gt;
+document.querySelectorAll(&quot;li&quot;).forEach(function (li) {
+  li.addEventListener(&quot;click&quot;, function () { li.remove(); });
+});
+&lt;/script&gt;</pre></div><p><code>return</code> inside a click function stops it early. That is an easy way to ignore bad input.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;h2&gt;My to-do list&lt;/h2&gt;
+&lt;input id=&quot;task&quot; placeholder=&quot;New task&quot;&gt;
+&lt;button id=&quot;add&quot;&gt;Add&lt;/button&gt;
+&lt;ul id=&quot;list&quot;&gt;&lt;/ul&gt;
+&lt;p id=&quot;count&quot;&gt;0 tasks&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Build it</h2><p>Each step adds to your app. Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Adding Homework should put an li saying Homework in #list.&quot;, &quot;s&quot;: &quot;#list &gt; li&quot;, &quot;t&quot;: &quot;^homework$&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#task&quot;, &quot;Homework&quot;], [&quot;click&quot;, &quot;#add&quot;]]}, {&quot;h&quot;: &quot;Adding Feed the cat should make 2 items.&quot;, &quot;s&quot;: &quot;#list &gt; li&quot;, &quot;n&quot;: 2, &quot;act&quot;: [[&quot;fill&quot;, &quot;#task&quot;, &quot;Feed the cat&quot;], [&quot;click&quot;, &quot;#add&quot;]]}]"><h3>1. Step 1: add tasks <i class="e">Easy</i></h3><p>When <code>#add</code> is clicked, add the text from <code>#task</code> as a new <code>&lt;li&gt;</code> in <code>#list</code>.</p><p class="cc-hint">createElement, set textContent, appendChild.</p><div class="jbox" data-start="&lt;h2&gt;My to-do list&lt;/h2&gt;
+&lt;input id=&quot;task&quot; placeholder=&quot;New task&quot;&gt;
+&lt;button id=&quot;add&quot;&gt;Add&lt;/button&gt;
+&lt;ul id=&quot;list&quot;&gt;&lt;/ul&gt;
+&lt;p id=&quot;count&quot;&gt;0 tasks&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;After adding Read, #task should be empty again.&quot;, &quot;s&quot;: &quot;#task&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#task&quot;, &quot;Read&quot;], [&quot;click&quot;, &quot;#add&quot;]], &quot;src&quot;: &quot;value\\s*=\\s*[\&quot;&#x27;`]{2}&quot;}, {&quot;h&quot;: &quot;An empty task should not be added (still 1 item).&quot;, &quot;s&quot;: &quot;#list&quot;, &quot;k&quot;: 1, &quot;act&quot;: [[&quot;fill&quot;, &quot;#task&quot;, &quot;   &quot;], [&quot;click&quot;, &quot;#add&quot;]]}, {&quot;h&quot;: &quot;With 2 tasks, #count should say 2 tasks.&quot;, &quot;s&quot;: &quot;#count&quot;, &quot;t&quot;: &quot;^2 tasks?$&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#task&quot;, &quot;Walk&quot;], [&quot;click&quot;, &quot;#add&quot;]]}]"><h3>2. Step 2: clear, skip empty, count <i class="m">Medium</i></h3><p>After adding, empty the box. Don't add empty tasks. Show the number of tasks in <code>#count</code>, like <code>2 tasks</code>.</p><p class="cc-hint"><code>if (text.trim() === "") return;</code> and <code>count.textContent = list.children.length + " tasks";</code></p><div class="jbox" data-start="&lt;h2&gt;My to-do list&lt;/h2&gt;
+&lt;input id=&quot;task&quot; placeholder=&quot;New task&quot;&gt;
+&lt;button id=&quot;add&quot;&gt;Add&lt;/button&gt;
+&lt;ul id=&quot;list&quot;&gt;&lt;/ul&gt;
+&lt;p id=&quot;count&quot;&gt;0 tasks&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Add two tasks: #count should say 2 tasks.&quot;, &quot;s&quot;: &quot;#count&quot;, &quot;t&quot;: &quot;^2 tasks?$&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#task&quot;, &quot;A&quot;], [&quot;click&quot;, &quot;#add&quot;], [&quot;fill&quot;, &quot;#task&quot;, &quot;B&quot;], [&quot;click&quot;, &quot;#add&quot;]]}, {&quot;h&quot;: &quot;Clicking the first task should remove it, leaving 1.&quot;, &quot;s&quot;: &quot;#list &gt; li&quot;, &quot;t&quot;: &quot;^b$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#list li&quot;]]}, {&quot;h&quot;: &quot;…and #count should now say 1 task (or 1 tasks).&quot;, &quot;s&quot;: &quot;#count&quot;, &quot;t&quot;: &quot;^1 tasks?$&quot;}]"><h3>3. Step 3: tick it off <i class="h">Hard</i></h3><p>When a task is clicked, remove it and update <code>#count</code>.</p><p class="cc-hint">When you make each li: <code>li.addEventListener("click", function () { li.remove(); update(); });</code></p><div class="jbox" data-start="&lt;h2&gt;My to-do list&lt;/h2&gt;
+&lt;input id=&quot;task&quot; placeholder=&quot;New task&quot;&gt;
+&lt;button id=&quot;add&quot;&gt;Add&lt;/button&gt;
+&lt;ul id=&quot;list&quot;&gt;&lt;/ul&gt;
+&lt;p id=&quot;count&quot;&gt;0 tasks&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which makes a new list item?</p><div class="qo"><button data-ok>document.createElement("li")</button><button>new li()</button><button>list.li()</button></div><p class="qz-fb" hidden>createElement makes it; appendChild puts it on the page.</p></div><div class="qz"><p>2. What does <code>"  hi  ".trim()</code> give?</p><div class="qo"><button data-ok>"hi"</button><button>"  hi"</button><button>"hi  "</button></div><p class="qz-fb" hidden>Spaces at both ends are removed.</p></div><div class="qz"><p>3. Which removes an element?</p><div class="qo"><button data-ok>el.remove()</button><button>el.delete()</button><button>el.hide()</button></div><p class="qz-fb" hidden><code>remove()</code> takes it off the page.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/projects/unit-converter/">← 2. Unit converter</a><a href="/coding/projects/rock-paper-scissors/">4. Rock, paper, scissors →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

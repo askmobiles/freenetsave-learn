@@ -1,0 +1,80 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding Project 1: Build a Tip calculator (free, step by step) | freenetsave</title>
+<meta name="description" content="Build a tip calculator in JavaScript, step by step: Read numbers from boxes, do maths and show the answer. 3 steps that check your work, run right on the page. Free, no sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/projects/tip-calculator/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding Project 1: Tip calculator", "description": "Build a tip calculator in JavaScript, step by step: Read numbers from boxes, do maths and show the answer. 3 steps that check your work, run right on the page. Free, no sign-up.", "url": "https://learn.freenetsave.com/coding/projects/tip-calculator/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript projects)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/projects/">Projects</a> › Project 1</p>
+<h1>Project 1: Tip calculator</h1>
+<p class="lede">Read numbers from boxes, do maths and show the answer. Build it step by step right here. The HTML is ready, so you write the JavaScript.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>Every app has 3 parts: <b>input</b> (boxes and buttons), <b>work</b> (the maths) and <b>output</b> (the answer on the page).</li><li><code>Number(box.value)</code> turns what was typed into a number.</li><li><code>x.toFixed(2)</code> shows a number with 2 decimals, like money: <code>(12.5).toFixed(2)</code> is <code>"12.50"</code>.</li><li>Build it in steps: first make the button work, then the maths, then make it look good.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Read a box and show the answer</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;input id=&quot;n&quot; placeholder=&quot;A number&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Double it&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+document.querySelector(&quot;#go&quot;).addEventListener(&quot;click&quot;, function () {
+  const n = Number(document.querySelector(&quot;#n&quot;).value);
+  document.querySelector(&quot;#out&quot;).textContent = n + &quot; doubled is &quot; + n * 2;
+});
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Money with 2 decimals</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const price = 19.5;
+console.log(&quot;$&quot; + price.toFixed(2));
+console.log(&quot;$&quot; + (price * 1.13).toFixed(2), &quot;with 13% tax&quot;);
+&lt;/script&gt;</pre></div><p>Every project here starts with the HTML already made, so you can focus on the JavaScript.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;h2&gt;Tip calculator&lt;/h2&gt;
+&lt;input id=&quot;bill&quot; placeholder=&quot;Bill $&quot;&gt;
+&lt;input id=&quot;pct&quot; placeholder=&quot;Tip %&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Work it out&lt;/button&gt;
+&lt;p id=&quot;tip&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;total&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Build it</h2><p>Each step adds to your app. Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;A $50 bill with 15% should show Tip: $7.50 in #tip.&quot;, &quot;s&quot;: &quot;#tip&quot;, &quot;t&quot;: &quot;7\\.50&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#bill&quot;, &quot;50&quot;], [&quot;fill&quot;, &quot;#pct&quot;, &quot;15&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>1. Step 1: the tip <i class="e">Easy</i></h3><p>When <code>#go</code> is clicked, work out the tip (bill × percent ÷ 100) and show it in <code>#tip</code> like <code>Tip: $7.50</code>.</p><p class="cc-hint"><code>const tip = bill * pct / 100;</code> then <code>"Tip: $" + tip.toFixed(2)</code></p><div class="jbox" data-start="&lt;h2&gt;Tip calculator&lt;/h2&gt;
+&lt;input id=&quot;bill&quot; placeholder=&quot;Bill $&quot;&gt;
+&lt;input id=&quot;pct&quot; placeholder=&quot;Tip %&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Work it out&lt;/button&gt;
+&lt;p id=&quot;tip&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;total&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;A $50 bill with 15% should show 7.50 in #tip.&quot;, &quot;s&quot;: &quot;#tip&quot;, &quot;t&quot;: &quot;7\\.50&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#bill&quot;, &quot;50&quot;], [&quot;fill&quot;, &quot;#pct&quot;, &quot;15&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;…and Total: $57.50 in #total. Use Number(...) so the bill isn&#x27;t text.&quot;, &quot;s&quot;: &quot;#total&quot;, &quot;t&quot;: &quot;57\\.50&quot;}, {&quot;h&quot;: &quot;A $80 bill with 20% should give a total of 96.00.&quot;, &quot;s&quot;: &quot;#total&quot;, &quot;t&quot;: &quot;96\\.00&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#bill&quot;, &quot;80&quot;], [&quot;fill&quot;, &quot;#pct&quot;, &quot;20&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>2. Step 2: the total <i class="m">Medium</i></h3><p>Also show the total (bill + tip) in <code>#total</code>, like <code>Total: $57.50</code>.</p><p class="cc-hint"><code>const total = bill + tip;</code>. Make sure bill is a Number, or + will join text.</p><div class="jbox" data-start="&lt;h2&gt;Tip calculator&lt;/h2&gt;
+&lt;input id=&quot;bill&quot; placeholder=&quot;Bill $&quot;&gt;
+&lt;input id=&quot;pct&quot; placeholder=&quot;Tip %&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Work it out&lt;/button&gt;
+&lt;p id=&quot;tip&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;total&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Add an input with id=\&quot;people\&quot;.&quot;, &quot;s&quot;: &quot;input#people&quot;}, {&quot;h&quot;: &quot;Add a p with id=\&quot;each\&quot;.&quot;, &quot;s&quot;: &quot;p#each&quot;}, {&quot;h&quot;: &quot;$90 with 20% for 4 people: each pays 27.00.&quot;, &quot;s&quot;: &quot;#each&quot;, &quot;t&quot;: &quot;27\\.00&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#bill&quot;, &quot;90&quot;], [&quot;fill&quot;, &quot;#pct&quot;, &quot;20&quot;], [&quot;fill&quot;, &quot;#people&quot;, &quot;4&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>3. Step 3: share the bill <i class="h">Hard</i></h3><p>Add an <code>&lt;input id="people"&gt;</code> to the HTML. Show <code>Each pays: $X</code> in a new <code>&lt;p id="each"&gt;</code> (total ÷ people).</p><p class="cc-hint">Add the two HTML tags above the script, then <code>(total / people).toFixed(2)</code>.</p><div class="jbox" data-start="&lt;h2&gt;Tip calculator&lt;/h2&gt;
+&lt;input id=&quot;bill&quot; placeholder=&quot;Bill $&quot;&gt;
+&lt;input id=&quot;pct&quot; placeholder=&quot;Tip %&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Work it out&lt;/button&gt;
+&lt;p id=&quot;tip&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;total&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What are the 3 parts of most apps?</p><div class="qo"><button data-ok>Input, work, output</button><button>Red, green, blue</button><button>HTML, PDF, Word</button></div><p class="qz-fb" hidden>Read what the person gives, do the work, show the answer.</p></div><div class="qz"><p>2. What does <code>(3.5).toFixed(2)</code> give?</p><div class="qo"><button>3.5</button><button data-ok>"3.50"</button><button>4</button></div><p class="qz-fb" hidden>Exactly 2 decimals, good for money.</p></div><div class="qz"><p>3. Why use <code>Number(box.value)</code>?</p><div class="qo"><button data-ok>Boxes give text, and we need a number to do maths</button><button>To make it bold</button><button>To clear the box</button></div><p class="qz-fb" hidden>"50" + 7.5 joins text. Number("50") + 7.5 adds.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/projects/">← All project lessons</a><a href="/coding/projects/unit-converter/">2. Unit converter →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

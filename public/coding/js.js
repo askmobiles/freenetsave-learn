@@ -24,7 +24,7 @@
     "function A(a){var e=document.querySelector(a[1]);if(!e)return;if(a[0]==='click')e.click();else if(a[0]==='fill'){e.value=a[2];e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}))}}" +
     "window.addEventListener('message',function(ev){var d=ev.data;if(!d||!d.fnscheck)return;var cs=d.fnscheck,i=0;" +
     "(function nx(){if(i>=cs.length){S({t:'res',ok:true});return}var c=cs[i];(c.act||[]).forEach(A);" +
-    "setTimeout(function(){if(!T(c)){S({t:'res',ok:false,h:c.h});return}i++;nx()},c.act?120:0)})()});" +
+    "setTimeout(function(){if(!T(c)){S({t:'res',ok:false,h:c.h});return}i++;nx()},c.wait||(c.act?120:0))})()});" +
     "})()<\/script>";
 
   /* stops loops that never end: each loop may repeat a lot, but not forever */

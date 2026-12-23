@@ -1,0 +1,72 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Coding Project 2: Build a Unit converter (free, step by step) | freenetsave</title>
+<meta name="description" content="Build a unit converter in JavaScript, step by step: Turn centimetres into inches and feet, and check the input. 3 steps that check your work, run right on the page. Free, no sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/projects/unit-converter/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Coding Project 2: Unit converter", "description": "Build a unit converter in JavaScript, step by step: Turn centimetres into inches and feet, and check the input. 3 steps that check your work, run right on the page. Free, no sign-up.", "url": "https://learn.freenetsave.com/coding/projects/unit-converter/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript projects)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/projects/">Projects</a> › Project 2</p>
+<h1>Project 2: Unit converter</h1>
+<p class="lede">Turn centimetres into inches and feet, and check the input. Build it step by step right here. The HTML is ready, so you write the JavaScript.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>1 inch = 2.54 cm, so inches = cm ÷ 2.54. 1 foot = 12 inches.</li><li><code>Math.floor</code> keeps the whole part: 70 inches is <code>Math.floor(70 / 12)</code> = 5 feet.</li><li><code>%</code> gives what is left over: <code>70 % 12</code> = 10 inches left.</li><li>Check the input first: <code>isNaN(n)</code> is true when it is not a number, like an empty box or letters.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Feet and inches</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const inches = 70;
+const feet = Math.floor(inches / 12);
+const left = inches % 12;
+console.log(feet + &quot; ft &quot; + left + &quot; in&quot;);
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Check the input</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const n = Number(&quot;abc&quot;);
+if (isNaN(n) || n &lt;= 0) {
+  console.log(&quot;Please type a number bigger than 0&quot;);
+} else {
+  console.log(n);
+}
+&lt;/script&gt;</pre></div><p>Good apps never break on a bad input. They say what to fix.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;h2&gt;Unit converter&lt;/h2&gt;
+&lt;input id=&quot;cm&quot; placeholder=&quot;Centimetres&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Convert&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Build it</h2><p>Each step adds to your app. Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;100 cm should show 39.4 in #out.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;39\\.4&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#cm&quot;, &quot;100&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>1. Step 1: cm to inches <i class="e">Easy</i></h3><p>When <code>#go</code> is clicked, show the inches with 1 decimal in <code>#out</code>, like <code>100 cm = 39.4 in</code>.</p><p class="cc-hint"><code>(cm / 2.54).toFixed(1)</code></p><div class="jbox" data-start="&lt;h2&gt;Unit converter&lt;/h2&gt;
+&lt;input id=&quot;cm&quot; placeholder=&quot;Centimetres&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Convert&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;178 cm should show 5 ft 10 in.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;5 ft 10 in&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#cm&quot;, &quot;178&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;150 cm should show 4 ft 11 in.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;4 ft 11 in&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#cm&quot;, &quot;150&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>2. Step 2: feet and inches <i class="m">Medium</i></h3><p>Show feet and inches instead, rounding the inches to a whole number first: <code>178 cm = 5 ft 10 in</code>.</p><p class="cc-hint"><code>const total = Math.round(cm / 2.54);</code> then <code>Math.floor(total / 12)</code> and <code>total % 12</code>.</p><div class="jbox" data-start="&lt;h2&gt;Unit converter&lt;/h2&gt;
+&lt;input id=&quot;cm&quot; placeholder=&quot;Centimetres&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Convert&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;178 cm should still show 5 ft 10 in.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;5 ft 10 in&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#cm&quot;, &quot;178&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;Letters (abc) should show Please type a number bigger than 0.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;bigger than 0&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#cm&quot;, &quot;abc&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;An empty box should show the same message.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;bigger than 0&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#cm&quot;, &quot;&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>3. Step 3: bad input <i class="h">Hard</i></h3><p>If the box is empty, not a number, or 0 or less, show <code>Please type a number bigger than 0</code> instead.</p><p class="cc-hint"><code>if (isNaN(cm) || cm &lt;= 0) { ... return; }</code> Note: <code>Number("")</code> is 0.</p><div class="jbox" data-start="&lt;h2&gt;Unit converter&lt;/h2&gt;
+&lt;input id=&quot;cm&quot; placeholder=&quot;Centimetres&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Convert&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What is <code>17 % 5</code>?</p><div class="qo"><button data-ok>2</button><button>3</button><button>3.4</button></div><p class="qz-fb" hidden>17 = 3 × 5 + 2, so 2 is left over.</p></div><div class="qz"><p>2. What does <code>isNaN(Number("hi"))</code> give?</p><div class="qo"><button data-ok>true</button><button>false</button><button>hi</button></div><p class="qz-fb" hidden>"hi" is Not a Number.</p></div><div class="qz"><p>3. Why check the input?</p><div class="qo"><button data-ok>So the app gives a helpful message instead of nonsense</button><button>To make it slower</button><button>Apps never need it</button></div><p class="qz-fb" hidden>People make typing mistakes. Good apps help them.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/projects/tip-calculator/">← 1. Tip calculator</a><a href="/coding/projects/to-do-list/">3. To-do list →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=2" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>
