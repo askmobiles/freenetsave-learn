@@ -1,0 +1,79 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 10: Project: make a quiz game (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Use everything to build a quiz game with a score. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/quiz-game-project/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 10: Project: make a quiz game", "description": "Learn JavaScript step by step: Use everything to build a quiz game with a score. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/quiz-game-project/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 10</p>
+<h1>JavaScript Lesson 10: Project: make a quiz game</h1>
+<p class="lede">Use everything to build a quiz game with a score. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>Now you know variables, the page, clicks, if/else, loops, arrays, functions and random numbers. Let's make a game!</li><li>Plan: keep the <b>score</b> in a variable, keep the <b>questions</b> in an array, and use a <b>function</b> to show the next one.</li><li>An array can hold objects: <code>{ q: "2 + 2?", a: "4" }</code>. Read them with <code>item.q</code> and <code>item.a</code>.</li><li>Build it one step at a time, and press Run after each step.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>A tiny quiz</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;p id=&quot;q&quot;&gt;&lt;/p&gt;
+&lt;input id=&quot;a&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Answer&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+const qs = [
+  { q: &quot;2 + 2?&quot;, a: &quot;4&quot; },
+  { q: &quot;Capital of Canada?&quot;, a: &quot;Ottawa&quot; }
+];
+let i = 0, score = 0;
+const q = document.querySelector(&quot;#q&quot;), box = document.querySelector(&quot;#a&quot;), out = document.querySelector(&quot;#out&quot;);
+function show() {
+  if (i &lt; qs.length) q.textContent = qs[i].q;
+  else q.textContent = &quot;Done! Score: &quot; + score + &quot; / &quot; + qs.length;
+}
+document.querySelector(&quot;#go&quot;).addEventListener(&quot;click&quot;, function () {
+  if (i &gt;= qs.length) return;
+  if (box.value.trim().toLowerCase() === qs[i].a.toLowerCase()) { score++; out.textContent = &quot;✅ Right!&quot;; }
+  else out.textContent = &quot;❌ It was &quot; + qs[i].a;
+  i++; box.value = &quot;&quot;; show();
+});
+show();
+&lt;/script&gt;</pre></div><p><code>.trim().toLowerCase()</code> ignores extra spaces and capitals, so "ottawa " still counts.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;p&gt;Score: &lt;span id=&quot;score&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+let score = 0;
+const out = document.querySelector(&quot;#score&quot;);
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;After 2 clicks, #score should show 2.&quot;, &quot;s&quot;: &quot;#score&quot;, &quot;t&quot;: &quot;^2$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#point&quot;], [&quot;click&quot;, &quot;#point&quot;]]}]"><h3>1. Score button <i class="e">Easy</i></h3><p>Make a <code>#point</code> button. Each click adds 1 to <code>score</code> and shows it in <code>#score</code>.</p><p class="cc-hint">Like the click counter: <code>score = score + 1; out.textContent = score;</code></p><div class="jbox" data-start="&lt;button id=&quot;point&quot;&gt;+1 point&lt;/button&gt;
+&lt;p&gt;Score: &lt;span id=&quot;score&quot;&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;script&gt;
+let score = 0;
+const out = document.querySelector(&quot;#score&quot;);
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Show the question What is 6 x 7? in #q.&quot;, &quot;s&quot;: &quot;#q&quot;, &quot;t&quot;: &quot;6 x 7&quot;}, {&quot;h&quot;: &quot;Answer 42 should show Right!&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;right&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#a&quot;, &quot;42&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;Answer 40 should show Try again.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;try again&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#a&quot;, &quot;40&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>2. One question <i class="m">Medium</i></h3><p>Show a question in <code>#q</code>. When <code>#go</code> is clicked, if <code>#a</code> is right, show <code>Right!</code> in <code>#out</code>, else <code>Try again</code>. Use the question: <code>What is 6 x 7?</code> (answer 42).</p><p class="cc-hint">Compare <code>box.value.trim()</code> with <code>"42"</code>.</p><div class="jbox" data-start="&lt;p id=&quot;q&quot;&gt;&lt;/p&gt;
+&lt;input id=&quot;a&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Answer&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Keep your questions in an array.&quot;, &quot;src&quot;: &quot;\\[\\s*\\{|\\[\\s*\\[&quot;}, {&quot;h&quot;: &quot;The first question should show in #q.&quot;, &quot;s&quot;: &quot;#q&quot;, &quot;t&quot;: &quot;1 \\+ 1&quot;}, {&quot;h&quot;: &quot;Answer all 3 right: at the end #q should show Score: 3 / 3.&quot;, &quot;s&quot;: &quot;#q&quot;, &quot;t&quot;: &quot;score:? ?3 ?/ ?3&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#a&quot;, &quot;2&quot;], [&quot;click&quot;, &quot;#go&quot;], [&quot;fill&quot;, &quot;#a&quot;, &quot;9&quot;], [&quot;click&quot;, &quot;#go&quot;], [&quot;fill&quot;, &quot;#a&quot;, &quot;6&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>3. Full quiz game <i class="h">Hard</i></h3><p>Make a quiz with at least <b>3 questions</b> in an array. Answer each with <code>#a</code> and <code>#go</code>. At the end, <code>#q</code> shows <code>Score: X / 3</code> (or your total). Use our questions so we can check: <code>1 + 1?</code> → 2, <code>3 x 3?</code> → 9, <code>10 - 4?</code> → 6.</p><p class="cc-hint">Start from the tiny quiz example and change the questions.</p><div class="jbox" data-start="&lt;p id=&quot;q&quot;&gt;&lt;/p&gt;
+&lt;input id=&quot;a&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Answer&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Where should the score live?</p><div class="qo"><button data-ok>In a let variable outside the click function</button><button>Inside the click function</button><button>In the HTML only</button></div><p class="qz-fb" hidden>Outside, so it keeps its value between clicks.</p></div><div class="qz"><p>2. How do you read the q part of <code>{ q: "Hi?", a: "Yes" }</code> stored in item?</p><div class="qo"><button data-ok>item.q</button><button>item[q]</button><button>q.item</button></div><p class="qz-fb" hidden>Use a dot and the name.</p></div><div class="qz"><p>3. What is the best way to build a big program?</p><div class="qo"><button>All at once</button><button data-ok>One small step at a time, running it often</button><button>Copy it all from somewhere</button></div><p class="qz-fb" hidden>Small steps make mistakes easy to find.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/random-and-games/">← 9. Random numbers and games</a><a href="/coding/">More coding courses →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

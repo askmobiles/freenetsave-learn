@@ -1,0 +1,62 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 8: Functions: your own commands (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Name a group of steps and reuse it. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/functions/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 8: Functions: your own commands", "description": "Learn JavaScript step by step: Name a group of steps and reuse it. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/functions/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 8</p>
+<h1>JavaScript Lesson 8: Functions: your own commands</h1>
+<p class="lede">Name a group of steps and reuse it. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A <b>function</b> is a named group of steps: <code>function sayHi() { console.log("Hi!"); }</code></li><li>Call it with brackets to run it: <code>sayHi();</code></li><li>Functions can take <b>inputs</b> (parameters): <code>function greet(name) { ... }</code> then <code>greet("Ana");</code></li><li><code>return</code> sends an answer back: <code>function double(n) { return n * 2; }</code></li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>A simple function</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+function sayHi() {
+  console.log(&quot;Hi!&quot;);
+}
+sayHi();
+sayHi();
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Inputs and return</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+function area(w, h) {
+  return w * h;
+}
+console.log(area(3, 4));
+console.log(area(10, 5));
+&lt;/script&gt;</pre></div><p>Make a function when you'd otherwise copy the same steps many times.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;script&gt;
+function cheer() {
+  console.log(&quot;Go team!&quot;);
+}
+cheer();
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Make function hello.&quot;, &quot;src&quot;: &quot;function\\s+hello\\s*\\(&quot;}, {&quot;h&quot;: &quot;Print Hello! 3 times by calling hello().&quot;, &quot;log&quot;: &quot;hello!?\\n+hello!?\\n+hello!?&quot;, &quot;logn&quot;: 3}]"><h3>1. Call it 3 times <i class="e">Easy</i></h3><p>Make a function <code>hello</code> that prints <code>Hello!</code>, and call it 3 times.</p><p class="cc-hint">Write the function once, then <code>hello();</code> three times.</p><div class="jbox" data-start="&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Make function square(n).&quot;, &quot;src&quot;: &quot;function\\s+square\\s*\\(\\s*\\w+\\s*\\)&quot;}, {&quot;h&quot;: &quot;Use return inside it.&quot;, &quot;src&quot;: &quot;return&quot;}, {&quot;h&quot;: &quot;Print square(9), which is 81.&quot;, &quot;log&quot;: &quot;(^|\\n)81($|\\n)&quot;}]"><h3>2. Square it <i class="m">Medium</i></h3><p>Make <code>function square(n)</code> that <b>returns</b> n × n. Print <code>square(9)</code>.</p><p class="cc-hint"><code>return n * n;</code> then <code>console.log(square(9));</code></p><div class="jbox" data-start="&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make function toF(c) with return.&quot;, &quot;src&quot;: &quot;function\\s+toF\\s*\\([\\s\\S]*return&quot;}, {&quot;h&quot;: &quot;100 °C should show 212.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;212&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#c&quot;, &quot;100&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;0 °C should show 32.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;(^|\\D)32(\\D|$)&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#c&quot;, &quot;0&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>3. Temperature changer <i class="h">Hard</i></h3><p>Make <code>function toF(c)</code> that returns <code>c * 9 / 5 + 32</code>. When <code>#go</code> is clicked, change the number in <code>#c</code> and show the answer in <code>#out</code>.</p><p class="cc-hint">In the click: <code>out.textContent = toF(Number(box.value));</code></p><div class="jbox" data-start="&lt;input id=&quot;c&quot; placeholder=&quot;°C&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;To °F&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. How do you run a function called jump?</p><div class="qo"><button>jump</button><button data-ok>jump()</button><button>run jump</button></div><p class="qz-fb" hidden>Brackets call (run) it.</p></div><div class="qz"><p>2. What does return do?</p><div class="qo"><button>Prints the answer</button><button data-ok>Sends an answer back</button><button>Stops the page</button></div><p class="qz-fb" hidden>The answer goes back to where the function was called.</p></div><div class="qz"><p>3. In <code>function greet(name)</code>, what is name?</p><div class="qo"><button data-ok>A parameter (input)</button><button>A loop</button><button>An array</button></div><p class="qz-fb" hidden>It's the input the function gets.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/arrays/">← 7. Arrays: lists of things</a><a href="/coding/js/random-and-games/">9. Random numbers and games →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

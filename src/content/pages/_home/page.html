@@ -5,8 +5,8 @@
 <meta name="author" content="freenetsave.com">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Free Lessons &amp; Worksheets, Grades 1–12: Math, English, Science, French, Geography &amp; History</title>
-<meta name="description" content="Free practice for school subjects: math for Grades 1 to 12, plus English, science, French, geography and history, with lessons, questions, timed challenges and printable worksheets. No sign-up.">
+<title>Free School Lessons &amp; Coding, Grades 1–12 | freenetsave</title>
+<meta name="description" content="Free lessons in math, English, science, French, geography, history and coding (Python, HTML &amp; CSS, JavaScript). Interactive lessons, quizzes and printable worksheets. No sign-up.">
 <link rel="canonical" href="https://learn.freenetsave.com/">
 <meta name="theme-color" content="#2563eb">
 <link rel="stylesheet" href="/assets/learn.css?v=16">
@@ -73,7 +73,7 @@ var SUBJ=[{n:"Math",i:"➗",u:"https://math.freenetsave.com/",g:"https://math.fr
 (function(){var g=0,gp=document.getElementById("gp"),sc=document.getElementById("sc"),L=document.getElementById("subL");
 function draw(){[].forEach.call(gp.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",String(+b.dataset.g===g));});
  L.textContent=g?"Grade "+g+": tap a subject to open its lessons.":"Pick a grade first, or open a subject to see all grades.";
- sc.innerHTML="";SUBJ.forEach(function(s){var a=document.createElement("a");a.href=g&&s.g?s.g+g+"/":s.u;var b=document.createElement("b");b.textContent=s.i+" "+s.n;var sp=document.createElement("span");sp.textContent=!s.g?"Python and coding games, all ages":g?"Grade "+g+" lessons":"Grades 1 to 12";a.appendChild(b);a.appendChild(sp);sc.appendChild(a);});}
+ sc.innerHTML="";SUBJ.forEach(function(s){var a=document.createElement("a");a.href=g&&s.g?s.g+g+"/":s.u;var b=document.createElement("b");b.textContent=s.i+" "+s.n;var sp=document.createElement("span");sp.textContent=!s.g?"Coding games, Python, HTML & CSS and JavaScript":g?"Grade "+g+" lessons":"Grades 1 to 12";a.appendChild(b);a.appendChild(sp);sc.appendChild(a);});}
 gp.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var v=+b.dataset.g;g=g===v?0:v;draw();if(g)document.getElementById("subjects").scrollIntoView({behavior:"smooth",block:"start"});});
 draw();})();
 </script>

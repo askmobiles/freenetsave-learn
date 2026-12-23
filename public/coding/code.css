@@ -106,3 +106,15 @@
 .wx-view{border:0;border-radius:0}
 .wx pre.cx-code{max-height:none}
 .wbox .cb-bar{justify-content:space-between;align-items:center;margin:4px 0 6px}
+/* JavaScript course (js.js) */
+.jbox{margin:8px 0}
+.jbox .cb-ed{display:block}
+.jbox .cb-run{margin:8px 0 4px}
+.jbox .cb-bar{justify-content:space-between;align-items:center;margin:4px 0 6px}
+.js-con{min-height:44px;max-height:260px;overflow:auto;white-space:pre-wrap}
+.js-con .js-empty{opacity:.55}
+.js-con .js-err{color:#b91c1c}
+.js-con .js-warn{color:#a16207}
+.js-con .js-tip{color:#075985;background:#f0f9ff;border-radius:8px;padding:6px 8px;white-space:normal;margin-top:4px;font-family:system-ui,sans-serif}
+.js-con::before{content:"Console"}
+.jbox .wb-view{height:200px;resize:vertical;overflow:auto}

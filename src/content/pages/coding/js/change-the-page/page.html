@@ -1,0 +1,58 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 3: Change the page (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Find things on the page and change their words and colours. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/change-the-page/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 3: Change the page", "description": "Learn JavaScript step by step: Find things on the page and change their words and colours. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/change-the-page/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 3</p>
+<h1>JavaScript Lesson 3: Change the page</h1>
+<p class="lede">Find things on the page and change their words and colours. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>document.querySelector("#title")</code> finds the element with <code>id="title"</code>. It works like a CSS selector.</li><li>Keep it in a variable: <code>const title = document.querySelector("#title");</code></li><li><code>title.textContent = "New words";</code> changes its words.</li><li><code>title.style.color = "red";</code> changes its style. CSS names with a dash become one word with a capital: <code>background-color</code> → <code>backgroundColor</code>.</li><li>Put the <code>&lt;script&gt;</code> <b>after</b> the HTML, so the elements exist when the code runs.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Change words</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;h1 id=&quot;title&quot;&gt;Old title&lt;/h1&gt;
+&lt;script&gt;
+const title = document.querySelector(&quot;#title&quot;);
+title.textContent = &quot;Changed by JavaScript!&quot;;
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Change colours</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;p id=&quot;box&quot;&gt;Look at me&lt;/p&gt;
+&lt;script&gt;
+const box = document.querySelector(&quot;#box&quot;);
+box.style.backgroundColor = &quot;gold&quot;;
+box.style.padding = &quot;20px&quot;;
+&lt;/script&gt;</pre></div><p>If you get an error about <b>null</b>, querySelector didn't find anything. Check the id and the #.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;p id=&quot;msg&quot;&gt;...&lt;/p&gt;
+&lt;script&gt;
+const msg = document.querySelector(&quot;#msg&quot;);
+msg.textContent = &quot;Hello!&quot;;
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Change the h1 text to I can code! with JavaScript.&quot;, &quot;s&quot;: &quot;#title&quot;, &quot;t&quot;: &quot;^i can code!?$&quot;}, {&quot;h&quot;: &quot;Use textContent in your script.&quot;, &quot;src&quot;: &quot;textContent&quot;}]"><h3>1. New title <i class="e">Easy</i></h3><p>Use JavaScript to change the heading's words to <code>I can code!</code></p><p class="cc-hint">Find it with <code>document.querySelector("#title")</code>, then set <code>.textContent</code>.</p><div class="jbox" data-start="&lt;h1 id=&quot;title&quot;&gt;Old title&lt;/h1&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Make #note text white with .style.color.&quot;, &quot;s&quot;: &quot;#note&quot;, &quot;css&quot;: {&quot;color&quot;: &quot;rgb(255, 255, 255)&quot;}}, {&quot;h&quot;: &quot;Make #note background green with .style.backgroundColor.&quot;, &quot;s&quot;: &quot;#note&quot;, &quot;css&quot;: {&quot;background-color&quot;: &quot;rgb(0, 128, 0)&quot;}}, {&quot;h&quot;: &quot;Do it in JavaScript, not in the HTML.&quot;, &quot;src&quot;: &quot;\\.style\\.&quot;}]"><h3>2. Paint it <i class="m">Medium</i></h3><p>Use JavaScript to make the paragraph's text <b>white</b> and its background <b>green</b>.</p><p class="cc-hint"><code>p.style.color = "white";</code> and <code>p.style.backgroundColor = "green";</code></p><div class="jbox" data-start="&lt;p id=&quot;note&quot;&gt;Go team!&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make const name.&quot;, &quot;src&quot;: &quot;const\\s+name\\s*=&quot;}, {&quot;h&quot;: &quot;Put Hello, (your name)! into #hello.&quot;, &quot;s&quot;: &quot;#hello&quot;, &quot;t&quot;: &quot;^hello, \\S.*!$&quot;}, {&quot;h&quot;: &quot;Use the name variable, not typed words.&quot;, &quot;src&quot;: &quot;\\$\\{\\s*name\\s*\\}|\\+\\s*name&quot;}]"><h3>3. Name tag <i class="h">Hard</i></h3><p>Make <code>const name</code> with your name, then put <code>Hello, NAME!</code> into the <code>#hello</code> paragraph.</p><p class="cc-hint"><code>document.querySelector("#hello").textContent = `Hello, ${name}!`;</code></p><div class="jbox" data-start="&lt;p id=&quot;hello&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does <code>document.querySelector("#score")</code> find?</p><div class="qo"><button data-ok>The element with id="score"</button><button>All paragraphs</button><button>A CSS file</button></div><p class="qz-fb" hidden><code>#</code> means id, just like in CSS.</p></div><div class="qz"><p>2. How do you write background-color in JavaScript?</p><div class="qo"><button>background-color</button><button data-ok>backgroundColor</button><button>background_color</button></div><p class="qz-fb" hidden>Drop the dash and use a capital C.</p></div><div class="qz"><p>3. Why put the script after the HTML?</p><div class="qo"><button>It looks nicer</button><button data-ok>So the elements already exist</button><button>It runs faster</button></div><p class="qz-fb" hidden>The code can only find elements that are already on the page.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/variables/">← 2. Variables: let and const</a><a href="/coding/js/buttons-and-clicks/">4. Buttons and clicks →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

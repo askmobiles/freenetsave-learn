@@ -1,0 +1,53 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 2: Variables: let and const (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Store numbers and text in named boxes. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/variables/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 2: Variables: let and const", "description": "Learn JavaScript step by step: Store numbers and text in named boxes. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/variables/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 2</p>
+<h1>JavaScript Lesson 2: Variables: let and const</h1>
+<p class="lede">Store numbers and text in named boxes. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A <b>variable</b> is a named box that holds a value: <code>let score = 0;</code></li><li>Use <code>let</code> for things that change, and <code>const</code> for things that stay the same: <code>const name = "Mira";</code></li><li>Change a <code>let</code> variable with <code>=</code>: <code>score = score + 10;</code></li><li>Join text with <code>+</code>, or use backticks and <code>${ }</code>: <code>`Hi ${name}`</code>.</li><li>Names can't have spaces. Use capitals in the middle: <code>highScore</code>.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Make and change</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+let score = 0;
+score = score + 10;
+console.log(score);
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Text with variables</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const name = &quot;Mira&quot;;
+const age = 11;
+console.log(`${name} is ${age} years old.`);
+&lt;/script&gt;</pre></div><p><code>=</code> means <b>put into the box</b>. It does not mean equals in maths.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;script&gt;
+let coins = 5;
+console.log(coins);
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Make a variable called pet with let or const.&quot;, &quot;src&quot;: &quot;(let|const)\\s+pet\\s*=&quot;}, {&quot;h&quot;: &quot;Print the pet with console.log(pet).&quot;, &quot;src&quot;: &quot;console\\.log\\(\\s*pet\\s*\\)&quot;, &quot;logn&quot;: 1}]"><h3>1. Your pet <i class="e">Easy</i></h3><p>Make a variable <code>pet</code> with your pet's name (or a pet you'd like), and print it.</p><p class="cc-hint"><code>const pet = "Max";</code> then <code>console.log(pet);</code></p><div class="jbox" data-start="&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;At the end, coins should be 17. Print it.&quot;, &quot;log&quot;: &quot;(^|\\n)17($|\\n)&quot;}, {&quot;h&quot;: &quot;Change the variable with coins = coins + 20 and coins = coins - 8.&quot;, &quot;src&quot;: &quot;coins\\s*=\\s*coins\\s*\\+\\s*20[\\s\\S]*coins\\s*=\\s*coins\\s*-\\s*8&quot;}]"><h3>2. Collect coins <i class="m">Medium</i></h3><p>Start with <code>let coins = 5;</code> Add 20, then take away 8, using the variable each time. Print <code>coins</code> at the end.</p><p class="cc-hint"><code>coins = coins + 20;</code> then <code>coins = coins - 8;</code></p><div class="jbox" data-start="&lt;script&gt;
+let coins = 5;
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make const name and const city.&quot;, &quot;src&quot;: &quot;const\\s+name[\\s\\S]*const\\s+city|const\\s+city[\\s\\S]*const\\s+name&quot;}, {&quot;h&quot;: &quot;Use backticks with ${name} and ${city}.&quot;, &quot;src&quot;: &quot;`[^`]*\\$\\{\\s*name\\s*\\}[^`]*\\$\\{\\s*city\\s*\\}[^`]*`&quot;}, {&quot;h&quot;: &quot;Print a sentence with \&quot;lives in\&quot;.&quot;, &quot;log&quot;: &quot;\\S+ lives in \\S+&quot;}]"><h3>3. Make a sentence <i class="h">Hard</i></h3><p>Make <code>const name</code> and <code>const city</code>, then print <code>Name lives in City.</code> using backticks and <code>${ }</code>.</p><p class="cc-hint"><code>console.log(`${name} lives in ${city}.`);</code></p><div class="jbox" data-start="&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which word is for a value that will change?</p><div class="qo"><button>const</button><button data-ok>let</button><button>var-change</button></div><p class="qz-fb" hidden>Use <code>let</code> when the value changes.</p></div><div class="qz"><p>2. <code>let x = 4; x = x + 1;</code> What is x now?</p><div class="qo"><button>4</button><button data-ok>5</button><button>x + 1</button></div><p class="qz-fb" hidden>x was 4, and then we put 4 + 1 into it.</p></div><div class="qz"><p>3. Which is a good variable name?</p><div class="qo"><button>high score</button><button data-ok>highScore</button><button>high-score</button></div><p class="qz-fb" hidden>No spaces or dashes. Use capitals in the middle.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/hello-javascript/">← 1. Hello, JavaScript</a><a href="/coding/js/change-the-page/">3. Change the page →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

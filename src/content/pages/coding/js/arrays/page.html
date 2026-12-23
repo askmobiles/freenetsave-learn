@@ -1,0 +1,59 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 7: Arrays: lists of things (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Keep many values in one list and loop over them. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/arrays/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 7: Arrays: lists of things", "description": "Learn JavaScript step by step: Keep many values in one list and loop over them. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/arrays/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 7</p>
+<h1>JavaScript Lesson 7: Arrays: lists of things</h1>
+<p class="lede">Keep many values in one list and loop over them. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>An <b>array</b> is a list in square brackets: <code>const fruits = ["apple", "mango", "kiwi"];</code></li><li>Items are numbered from <b>0</b>: <code>fruits[0]</code> is "apple".</li><li><code>fruits.length</code> tells how many items. <code>fruits.push("pear")</code> adds one at the end.</li><li><code>for (const f of fruits) { ... }</code> goes through every item.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Make and use a list</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const fruits = [&quot;apple&quot;, &quot;mango&quot;, &quot;kiwi&quot;];
+console.log(fruits[0]);
+console.log(fruits.length);
+fruits.push(&quot;pear&quot;);
+console.log(fruits);
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Show a list on the page</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;ul id=&quot;pets&quot;&gt;&lt;/ul&gt;
+&lt;script&gt;
+const pets = [&quot;cat&quot;, &quot;dog&quot;, &quot;fish&quot;];
+const ul = document.querySelector(&quot;#pets&quot;);
+for (const p of pets) {
+  ul.innerHTML += &quot;&lt;li&gt;&quot; + p + &quot;&lt;/li&gt;&quot;;
+}
+&lt;/script&gt;</pre></div><p>A list can hold numbers too: <code>[90, 75, 88]</code>.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;script&gt;
+const colours = [&quot;red&quot;, &quot;green&quot;, &quot;blue&quot;];
+console.log(colours[1]);
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Make an array called friends.&quot;, &quot;src&quot;: &quot;friends\\s*=\\s*\\[&quot;}, {&quot;h&quot;: &quot;Print friends[1].&quot;, &quot;src&quot;: &quot;console\\.log\\(\\s*friends\\[\\s*1\\s*\\]\\s*\\)&quot;, &quot;logn&quot;: 1}]"><h3>1. Second friend <i class="e">Easy</i></h3><p>Make an array <code>friends</code> with 3 names, and print the <b>second</b> name.</p><p class="cc-hint">The second item is <code>friends[1]</code>, because counting starts at 0.</p><div class="jbox" data-start="&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Use push to add bread.&quot;, &quot;src&quot;: &quot;shop\\.push\\(\\s*[\&quot;&#x27;]bread[\&quot;&#x27;]\\s*\\)&quot;}, {&quot;h&quot;: &quot;Print shop.length (it should be 3).&quot;, &quot;log&quot;: &quot;(^|\\n)3($|\\n)&quot;}]"><h3>2. Shopping list <i class="m">Medium</i></h3><p>Start with <code>const shop = ["milk", "eggs"];</code> Add <code>bread</code> with <code>push</code>, then print how many items there are.</p><p class="cc-hint"><code>shop.push("bread");</code> then <code>console.log(shop.length);</code></p><div class="jbox" data-start="&lt;script&gt;
+const shop = [&quot;milk&quot;, &quot;eggs&quot;];
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make an array with [ ].&quot;, &quot;src&quot;: &quot;=\\s*\\[&quot;}, {&quot;h&quot;: &quot;Show at least 4 list items in #likes.&quot;, &quot;s&quot;: &quot;#likes &gt; li&quot;, &quot;n&quot;: 4, &quot;t&quot;: &quot;.&quot;}, {&quot;h&quot;: &quot;Use a loop.&quot;, &quot;src&quot;: &quot;(for|while)\\s*\\(|forEach&quot;}]"><h3>3. Show my list <i class="h">Hard</i></h3><p>Make an array of at least 4 things you like, and use a loop to show each one as an <code>&lt;li&gt;</code> in <code>#likes</code>.</p><p class="cc-hint"><code>for (const x of things) { likes.innerHTML += "&lt;li&gt;" + x + "&lt;/li&gt;"; }</code></p><div class="jbox" data-start="&lt;ul id=&quot;likes&quot;&gt;&lt;/ul&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What number is the first item of an array?</p><div class="qo"><button data-ok>0</button><button>1</button><button>-1</button></div><p class="qz-fb" hidden>Arrays count from 0.</p></div><div class="qz"><p>2. What does <code>.length</code> give?</p><div class="qo"><button>The last item</button><button data-ok>How many items there are</button><button>The longest word</button></div><p class="qz-fb" hidden>It tells how many items are in the array.</p></div><div class="qz"><p>3. Which adds an item at the end?</p><div class="qo"><button>add()</button><button data-ok>push()</button><button>end()</button></div><p class="qz-fb" hidden><code>push</code> adds to the end.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/loops/">← 6. Loops: repeat things</a><a href="/coding/js/functions/">8. Functions: your own commands →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

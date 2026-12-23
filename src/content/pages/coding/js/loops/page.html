@@ -1,0 +1,64 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 6: Loops: repeat things (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Make your code repeat with for and while. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/loops/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 6: Loops: repeat things", "description": "Learn JavaScript step by step: Make your code repeat with for and while. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/loops/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 6</p>
+<h1>JavaScript Lesson 6: Loops: repeat things</h1>
+<p class="lede">Make your code repeat with for and while. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>A <b>loop</b> repeats code, so you don't have to write it many times.</li><li><code>for (let i = 1; i &lt;= 5; i++) { ... }</code> starts i at 1, keeps going while i ≤ 5, and adds 1 each time (<code>i++</code>).</li><li><code>while (condition) { ... }</code> repeats while the condition is true. Make sure something changes, or it never stops!</li><li>Loops can build the page: <code>list.innerHTML += "&lt;li&gt;" + i + "&lt;/li&gt;";</code> adds a list item each time.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Count to 5</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+for (let i = 1; i &lt;= 5; i++) {
+  console.log(i);
+}
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Build a list</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;ul id=&quot;list&quot;&gt;&lt;/ul&gt;
+&lt;script&gt;
+const list = document.querySelector(&quot;#list&quot;);
+for (let i = 1; i &lt;= 5; i++) {
+  list.innerHTML += &quot;&lt;li&gt;Step &quot; + i + &quot;&lt;/li&gt;&quot;;
+}
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Countdown with while</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+let n = 3;
+while (n &gt; 0) {
+  console.log(n);
+  n = n - 1;
+}
+console.log(&quot;Blast off!&quot;);
+&lt;/script&gt;</pre></div><p>If a loop never ends, we stop it for you and say so in the console.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;script&gt;
+for (let i = 1; i &lt;= 3; i++) {
+  console.log(&quot;Hello &quot; + i);
+}
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Print 1 to 10, one per line.&quot;, &quot;log&quot;: &quot;^1\\n2\\n3\\n4\\n5\\n6\\n7\\n8\\n9\\n10$&quot;}, {&quot;h&quot;: &quot;Use a for loop.&quot;, &quot;src&quot;: &quot;for\\s*\\(&quot;}]"><h3>1. Count to 10 <i class="e">Easy</i></h3><p>Use a <code>for</code> loop to print the numbers 1 to 10.</p><p class="cc-hint"><code>for (let i = 1; i &lt;= 10; i++) { console.log(i); }</code></p><div class="jbox" data-start="&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Print 7 x 1 = 7 first.&quot;, &quot;log&quot;: &quot;(^|\\n)7 x 1 = 7($|\\n)&quot;}, {&quot;h&quot;: &quot;Print all 10 lines, up to 7 x 10 = 70.&quot;, &quot;log&quot;: &quot;(^|\\n)7 x 10 = 70($|\\n)&quot;, &quot;logn&quot;: 10}, {&quot;h&quot;: &quot;Use a loop.&quot;, &quot;src&quot;: &quot;(for|while)\\s*\\(&quot;}]"><h3>2. Times table <i class="m">Medium</i></h3><p>Print the 7 times table: <code>7 x 1 = 7</code> up to <code>7 x 10 = 70</code>.</p><p class="cc-hint">Inside the loop: <code>console.log("7 x " + i + " = " + 7 * i);</code></p><div class="jbox" data-start="&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;#stars should have 8 list items.&quot;, &quot;s&quot;: &quot;#stars &gt; li&quot;, &quot;n&quot;: 8}, {&quot;h&quot;: &quot;The last one should say ⭐ Star 8.&quot;, &quot;s&quot;: &quot;#stars &gt; li&quot;, &quot;t&quot;: &quot;star 8$&quot;}, {&quot;h&quot;: &quot;Use a loop, not 8 lines.&quot;, &quot;src&quot;: &quot;(for|while)\\s*\\(&quot;}]"><h3>3. Star list <i class="h">Hard</i></h3><p>Use a loop to add <b>8</b> list items to <code>#stars</code>, each saying <code>⭐ Star 1</code>, <code>⭐ Star 2</code> and so on.</p><p class="cc-hint"><code>stars.innerHTML += "&lt;li&gt;⭐ Star " + i + "&lt;/li&gt;";</code></p><div class="jbox" data-start="&lt;ul id=&quot;stars&quot;&gt;&lt;/ul&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What does <code>i++</code> do?</p><div class="qo"><button data-ok>Adds 1 to i</button><button>Doubles i</button><button>Prints i</button></div><p class="qz-fb" hidden><code>i++</code> is short for <code>i = i + 1</code>.</p></div><div class="qz"><p>2. <code>for (let i = 0; i &lt; 3; i++)</code> runs how many times?</p><div class="qo"><button>2</button><button data-ok>3</button><button>4</button></div><p class="qz-fb" hidden>i is 0, 1 and 2: three times.</p></div><div class="qz"><p>3. Why can a while loop run forever?</p><div class="qo"><button data-ok>If nothing changes the condition</button><button>If you use numbers</button><button>It can't</button></div><p class="qz-fb" hidden>Something inside must change so the condition becomes false.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/if-else/">← 5. Decisions: if and else</a><a href="/coding/js/arrays/">7. Arrays: lists of things →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

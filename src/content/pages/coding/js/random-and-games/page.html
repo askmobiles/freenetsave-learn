@@ -1,0 +1,58 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 9: Random numbers and games (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Roll dice and pick at random. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/random-and-games/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 9: Random numbers and games", "description": "Learn JavaScript step by step: Roll dice and pick at random. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/random-and-games/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 9</p>
+<h1>JavaScript Lesson 9: Random numbers and games</h1>
+<p class="lede">Roll dice and pick at random. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>Math.random()</code> gives a random number from 0 up to (but not) 1, like 0.4815.</li><li><code>Math.floor(x)</code> rounds down to a whole number.</li><li>A dice roll from 1 to 6: <code>Math.floor(Math.random() * 6) + 1</code></li><li>Pick a random item from a list: <code>list[Math.floor(Math.random() * list.length)]</code></li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Roll a dice</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const roll = Math.floor(Math.random() * 6) + 1;
+console.log(&quot;You rolled&quot;, roll);
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Random message</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;p id=&quot;tip&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+const tips = [&quot;Drink water&quot;, &quot;Take a walk&quot;, &quot;Read a page&quot;];
+const pick = tips[Math.floor(Math.random() * tips.length)];
+document.querySelector(&quot;#tip&quot;).textContent = pick;
+&lt;/script&gt;</pre></div><p>Press Run a few times: the answer changes each time.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;script&gt;
+console.log(Math.random());
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;After a click, #out should show a number from 1 to 6.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;^[1-6]$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#roll&quot;]]}, {&quot;h&quot;: &quot;Clicking again should still give 1 to 6.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;^[1-6]$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#roll&quot;], [&quot;click&quot;, &quot;#roll&quot;], [&quot;click&quot;, &quot;#roll&quot;]]}, {&quot;h&quot;: &quot;Use Math.random and Math.floor.&quot;, &quot;src&quot;: &quot;Math\\.random[\\s\\S]*|Math\\.floor&quot;}]"><h3>1. Dice button <i class="e">Easy</i></h3><p>When <code>#roll</code> is clicked, show a random whole number from 1 to 6 in <code>#out</code>.</p><p class="cc-hint"><code>out.textContent = Math.floor(Math.random() * 6) + 1;</code></p><div class="jbox" data-start="&lt;button id=&quot;roll&quot;&gt;Roll&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;After a click, #out should show Heads or Tails.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;^(heads|tails)$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#flip&quot;]]}, {&quot;h&quot;: &quot;Use Math.random.&quot;, &quot;src&quot;: &quot;Math\\.random&quot;}]"><h3>2. Coin flip <i class="m">Medium</i></h3><p>When <code>#flip</code> is clicked, show <code>Heads</code> or <code>Tails</code> at random in <code>#out</code>.</p><p class="cc-hint"><code>if (Math.random() &lt; 0.5) { ... } else { ... }</code></p><div class="jbox" data-start="&lt;button id=&quot;flip&quot;&gt;Flip&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;Make an array with at least 4 answers.&quot;, &quot;src&quot;: &quot;=\\s*\\[\\s*[\&quot;&#x27;`][^\\]]*,[^\\]]*,[^\\]]*,[^\\]]*\\]&quot;}, {&quot;h&quot;: &quot;After a click, #out should show an answer.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;.&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#ask&quot;]]}, {&quot;h&quot;: &quot;Pick with .length so every answer can come up.&quot;, &quot;src&quot;: &quot;\\.length&quot;}]"><h3>3. Magic 8 ball <i class="h">Hard</i></h3><p>Make an array of at least 4 answers (like <code>Yes</code>, <code>No</code>, <code>Maybe</code>, <code>Ask again</code>). When <code>#ask</code> is clicked, show one at random in <code>#out</code>.</p><p class="cc-hint">Pick with <code>answers[Math.floor(Math.random() * answers.length)]</code>.</p><div class="jbox" data-start="&lt;button id=&quot;ask&quot;&gt;Ask&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. What can Math.random() give?</p><div class="qo"><button data-ok>A number from 0 up to 1</button><button>A number from 1 to 6</button><button>A random word</button></div><p class="qz-fb" hidden>Always 0 or more, and less than 1.</p></div><div class="qz"><p>2. What does <code>Math.floor(4.9)</code> give?</p><div class="qo"><button>5</button><button data-ok>4</button><button>4.9</button></div><p class="qz-fb" hidden>floor always rounds down.</p></div><div class="qz"><p>3. Which gives 1 to 6?</p><div class="qo"><button>Math.random() * 6</button><button data-ok>Math.floor(Math.random() * 6) + 1</button><button>Math.floor(6)</button></div><p class="qz-fb" hidden>Random 0–5, then add 1.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/functions/">← 8. Functions: your own commands</a><a href="/coding/js/quiz-game-project/">10. Project: make a quiz game →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

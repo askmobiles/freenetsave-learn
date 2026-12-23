@@ -1,0 +1,75 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 5: Decisions: if and else (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Make your code choose what to do. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/if-else/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 5: Decisions: if and else", "description": "Learn JavaScript step by step: Make your code choose what to do. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/if-else/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 5</p>
+<h1>JavaScript Lesson 5: Decisions: if and else</h1>
+<p class="lede">Make your code choose what to do. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li><code>if (condition) { ... }</code> runs the code only when the condition is true.</li><li><code>else { ... }</code> runs when it is false. <code>else if</code> checks another condition.</li><li>Compare with <code>===</code> (is the same), <code>!==</code> (not the same), <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, <code>&lt;=</code>.</li><li><code>input.value</code> gives the text someone typed in a box. <code>Number(input.value)</code> turns it into a number.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Too hot?</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;script&gt;
+const temp = 31;
+if (temp &gt; 30) {
+  console.log(&quot;Too hot! Drink water.&quot;);
+} else {
+  console.log(&quot;Nice day.&quot;);
+}
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Check a password</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;input id=&quot;pw&quot; placeholder=&quot;Password&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Enter&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+const box = document.querySelector(&quot;#pw&quot;);
+const out = document.querySelector(&quot;#out&quot;);
+document.querySelector(&quot;#go&quot;).addEventListener(&quot;click&quot;, function () {
+  if (box.value === &quot;fox123&quot;) {
+    out.textContent = &quot;Welcome!&quot;;
+  } else {
+    out.textContent = &quot;Wrong password&quot;;
+  }
+});
+&lt;/script&gt;</pre></div><p>One <code>=</code> puts a value in a box. Three <code>===</code> compares two values.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;script&gt;
+const age = 12;
+if (age &gt;= 13) {
+  console.log(&quot;Teen&quot;);
+} else {
+  console.log(&quot;Not a teen yet&quot;);
+}
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;For 14, print Even.&quot;, &quot;log&quot;: &quot;(^|\\n)even($|\\n)&quot;}, {&quot;h&quot;: &quot;Use if and else.&quot;, &quot;src&quot;: &quot;if\\s*\\([\\s\\S]*else&quot;}]"><h3>1. Even or odd <i class="e">Easy</i></h3><p><code>const n = 14;</code> Print <code>Even</code> if n is even, or <code>Odd</code> if not. (<code>n % 2 === 0</code> means even.)</p><p class="cc-hint"><code>if (n % 2 === 0) { console.log("Even"); } else { console.log("Odd"); }</code></p><div class="jbox" data-start="&lt;script&gt;
+const n = 14;
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Height 150 should show You can ride!&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;you can ride&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#h&quot;, &quot;150&quot;], [&quot;click&quot;, &quot;#check&quot;]]}, {&quot;h&quot;: &quot;Height 100 should show Too short.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;too short&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#h&quot;, &quot;100&quot;], [&quot;click&quot;, &quot;#check&quot;]]}, {&quot;h&quot;: &quot;Height 120 exactly should show You can ride! (use &gt;=).&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;you can ride&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#h&quot;, &quot;120&quot;], [&quot;click&quot;, &quot;#check&quot;]]}]"><h3>2. Can I ride? <i class="m">Medium</i></h3><p>When <code>#check</code> is clicked: if the height in <code>#h</code> is 120 or more, show <code>You can ride!</code> in <code>#out</code>, else show <code>Too short</code>.</p><p class="cc-hint"><code>const h = Number(box.value);</code> then <code>if (h >= 120)</code>.</p><div class="jbox" data-start="&lt;input id=&quot;h&quot; placeholder=&quot;Height in cm&quot;&gt;
+&lt;button id=&quot;check&quot;&gt;Check&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;A mark of 85 should show A.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;^a$&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#mark&quot;, &quot;85&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;A mark of 72 should show B.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;^b$&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#mark&quot;, &quot;72&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;A mark of 60 should show C.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;^c$&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#mark&quot;, &quot;60&quot;], [&quot;click&quot;, &quot;#go&quot;]]}, {&quot;h&quot;: &quot;A mark of 40 should show Keep trying.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;keep trying&quot;, &quot;act&quot;: [[&quot;fill&quot;, &quot;#mark&quot;, &quot;40&quot;], [&quot;click&quot;, &quot;#go&quot;]]}]"><h3>3. Grade maker <i class="h">Hard</i></h3><p>When <code>#go</code> is clicked, read the mark in <code>#mark</code> and show a letter in <code>#out</code>: 80 or more <code>A</code>, 70 or more <code>B</code>, 60 or more <code>C</code>, else <code>Keep trying</code>.</p><p class="cc-hint">Use <code>if</code>, then <code>else if</code> twice, then <code>else</code>. Check the biggest number first.</p><div class="jbox" data-start="&lt;input id=&quot;mark&quot; placeholder=&quot;Mark out of 100&quot;&gt;
+&lt;button id=&quot;go&quot;&gt;Grade&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which compares two values?</p><div class="qo"><button>=</button><button data-ok>===</button><button>=&gt;</button></div><p class="qz-fb" hidden><code>===</code> checks if they are the same.</p></div><div class="qz"><p>2. When does the else part run?</p><div class="qo"><button data-ok>When the if condition is false</button><button>Always</button><button>When it is true</button></div><p class="qz-fb" hidden>else is the "otherwise" part.</p></div><div class="qz"><p>3. What does <code>Number("42")</code> give?</p><div class="qo"><button>The text "42"</button><button data-ok>The number 42</button><button>An error</button></div><p class="qz-fb" hidden>It turns typed text into a number you can compare and add.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/buttons-and-clicks/">← 4. Buttons and clicks</a><a href="/coding/js/loops/">6. Loops: repeat things →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>

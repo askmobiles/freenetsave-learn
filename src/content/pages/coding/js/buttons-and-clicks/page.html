@@ -1,0 +1,71 @@
+<!--FNS:top-->meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JavaScript Lesson 4: Buttons and clicks (free, run it online) | freenetsave</title>
+<meta name="description" content="Learn JavaScript step by step: Make things happen when someone clicks. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.">
+<link rel="canonical" href="https://learn.freenetsave.com/coding/js/buttons-and-clicks/">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="/assets/learn.css?v=16">
+<link rel="stylesheet" href="/assets/lesson.css?v=8">
+<link rel="stylesheet" href="/coding/code.css?v=5">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<style>.fns-lang{font:inherit;font-size:15px;font-weight:650;color:#172033;background:#fff;border:2px solid #dde5f2;border-radius:10px;padding:8px 10px;max-width:160px;cursor:pointer}main.ls{max-width:1240px}</style>
+<script type="application/ld+json" id="fns-lr">{"@context": "https://schema.org", "@type": "LearningResource", "name": "JavaScript Lesson 4: Buttons and clicks", "description": "Learn JavaScript step by step: Make things happen when someone clicks. Free lesson: run your code right here, 3 challenges that check your work, and a quick quiz. No sign-up.", "url": "https://learn.freenetsave.com/coding/js/buttons-and-clicks/", "learningResourceType": "Lesson", "educationalLevel": "Beginner", "about": "Computer programming (JavaScript)", "inLanguage": "en", "isAccessibleForFree": true, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "provider": {"@type": "Organization", "name": "freenetsave.com", "url": "https://freenetsave.com/"}}</script>
+</head>
+<body>
+<!--FNS:header--><main class="ls">
+<p class="crumb"><a href="/">Learn</a> › <a href="/coding/">Coding</a> › <a href="/coding/js/">JavaScript</a> › Lesson 4</p>
+<h1>JavaScript Lesson 4: Buttons and clicks</h1>
+<p class="lede">Make things happen when someone clicks. Write the code right here, press Run, and see what it does.</p>
+<nav class="ls-steps" aria-label="Parts of this lesson"><a href="#learn">1 Learn</a><a href="#see">2 See</a><a href="#try">3 Try</a><a href="#challenge">4 Challenge</a><a href="#quiz">5 Quiz</a></nav>
+<section class="code-sec" id="learn"><h2>Learn</h2><ul><li>An <b>event</b> is something that happens, like a click.</li><li><code>button.addEventListener("click", function () { ... });</code> runs the code inside <code>{ }</code> every time the button is clicked.</li><li>The code inside is a <b>function</b>: a group of steps that waits until it is called.</li><li>Inside the click, you can change the page, change variables or print in the console.</li></ul></section>
+<section class="code-sec" id="see"><h2>See</h2><p>Read each piece of code. Press <b>Try this</b> to put it in the code box below and run it.</p><div class="cx jx"><div class="cx-h"><span>Click to change</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;button id=&quot;btn&quot;&gt;Click me&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;Waiting...&lt;/p&gt;
+&lt;script&gt;
+const btn = document.querySelector(&quot;#btn&quot;);
+const out = document.querySelector(&quot;#out&quot;);
+btn.addEventListener(&quot;click&quot;, function () {
+  out.textContent = &quot;You clicked!&quot;;
+});
+&lt;/script&gt;</pre></div><div class="cx jx"><div class="cx-h"><span>Count the clicks</span><button data-try>Try this ✏️</button></div><pre class="cx-code">&lt;button id=&quot;btn&quot;&gt;Click me&lt;/button&gt;
+&lt;script&gt;
+let count = 0;
+const btn = document.querySelector(&quot;#btn&quot;);
+btn.addEventListener(&quot;click&quot;, function () {
+  count = count + 1;
+  btn.textContent = &quot;Clicked &quot; + count + &quot; times&quot;;
+});
+&lt;/script&gt;</pre></div><p>Click the buttons in <b>Your page</b> to try your code.</p></section>
+<section class="code-sec" id="try"><h2>Try it</h2><p>Change the code and press <b>Run</b>. Printed things show in the Console. You can't break anything, so try ideas.</p><div class="jbox" data-start="&lt;button id=&quot;btn&quot;&gt;Click me&lt;/button&gt;
+&lt;script&gt;
+const btn = document.querySelector(&quot;#btn&quot;);
+btn.addEventListener(&quot;click&quot;, function () {
+  console.log(&quot;Click!&quot;);
+});
+&lt;/script&gt;"></div></section>
+<section class="code-sec" id="challenge"><h2>Challenge</h2><p>Write the code, press <b>Run</b>, and we will check it for you. We may click your buttons and type in your boxes to test them.</p><div class="cc" id="c1" data-checks="[{&quot;h&quot;: &quot;Before the click, #out should still be empty. Change it inside the click function.&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;^$&quot;}, {&quot;h&quot;: &quot;After a click, #out should say Hi there!&quot;, &quot;s&quot;: &quot;#out&quot;, &quot;t&quot;: &quot;^hi there!?$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#btn&quot;]]}]"><h3>1. Say hi <i class="e">Easy</i></h3><p>When the button is clicked, put <code>Hi there!</code> in <code>#out</code>.</p><p class="cc-hint">Inside the click function: <code>out.textContent = "Hi there!";</code></p><div class="jbox" data-start="&lt;button id=&quot;btn&quot;&gt;Say hi&lt;/button&gt;
+&lt;p id=&quot;out&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+const btn = document.querySelector(&quot;#btn&quot;);
+const out = document.querySelector(&quot;#out&quot;);
+&lt;/script&gt;"></div></div><div class="cc" id="c2" data-checks="[{&quot;h&quot;: &quot;Clicking #on should make the body yellow.&quot;, &quot;s&quot;: &quot;body&quot;, &quot;css&quot;: {&quot;background-color&quot;: &quot;rgb(255, 255, 0)&quot;}, &quot;act&quot;: [[&quot;click&quot;, &quot;#on&quot;]]}, {&quot;h&quot;: &quot;Clicking #off should make the body black.&quot;, &quot;s&quot;: &quot;body&quot;, &quot;css&quot;: {&quot;background-color&quot;: &quot;rgb(0, 0, 0)&quot;}, &quot;act&quot;: [[&quot;click&quot;, &quot;#off&quot;]]}]"><h3>2. Light switch <i class="m">Medium</i></h3><p>When <code>#on</code> is clicked, make the page background <code>yellow</code>. When <code>#off</code> is clicked, make it <code>black</code>.</p><p class="cc-hint">Two addEventListener calls. Use <code>document.body.style.backgroundColor</code>.</p><div class="jbox" data-start="&lt;button id=&quot;on&quot;&gt;On&lt;/button&gt;
+&lt;button id=&quot;off&quot;&gt;Off&lt;/button&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div><div class="cc" id="c3" data-checks="[{&quot;h&quot;: &quot;After 1 click, #count should show 1.&quot;, &quot;s&quot;: &quot;#count&quot;, &quot;t&quot;: &quot;^1$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#add&quot;]]}, {&quot;h&quot;: &quot;After 3 clicks, #count should show 3. Keep the number in a let variable outside the function.&quot;, &quot;s&quot;: &quot;#count&quot;, &quot;t&quot;: &quot;^3$&quot;, &quot;act&quot;: [[&quot;click&quot;, &quot;#add&quot;], [&quot;click&quot;, &quot;#add&quot;]]}]"><h3>3. Click counter <i class="h">Hard</i></h3><p>Make a counter: each click on <code>#add</code> adds 1, and <code>#count</code> shows the number.</p><p class="cc-hint"><code>let n = 0;</code> outside the function, and <code>n = n + 1;</code> inside it.</p><div class="jbox" data-start="&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt;
+&lt;p id=&quot;count&quot;&gt;0&lt;/p&gt;
+&lt;script&gt;
+
+&lt;/script&gt;"></div></div></section>
+<section class="code-sec" id="quiz"><h2>Quick quiz</h2><div class="qz"><p>1. Which word listens for clicks?</p><div class="qo"><button>listen</button><button data-ok>addEventListener</button><button>onClickNow</button></div><p class="qz-fb" hidden><code>addEventListener("click", ...)</code></p></div><div class="qz"><p>2. When does the code inside the click function run?</p><div class="qo"><button>Once, when the page opens</button><button data-ok>Every time the button is clicked</button><button>Never</button></div><p class="qz-fb" hidden>It waits for each click.</p></div><div class="qz"><p>3. Why put <code>let count = 0;</code> outside the click function?</p><div class="qo"><button data-ok>So it isn't reset to 0 on every click</button><button>It looks tidy</button><button>It must be first</button></div><p class="qz-fb" hidden>Inside the function, it would start again at 0 on every click.</p></div><p id="qz-score" hidden></p></section>
+<div class="code-next"><a href="/coding/js/change-the-page/">← 3. Change the page</a><a href="/coding/js/if-else/">5. Decisions: if and else →</a></div>
+<p class="fh-more">Your code runs on your own device. Nothing you type is saved or sent.</p>
+</main>
+<!--FNS:footer-->
+<script src="/coding/js.js?v=1" defer></script>
+<script src="/sitenav.js?v=13"></script>
+<script>(function(){function orig(){var h=location.hostname,m=h.match(/^(.*)\.translate\.goog$/);if(!m)return location.href.split("#")[0];var host=m[1].replace(/--/g,"\u0000").replace(/-/g,".").replace(/\u0000/g,"-");return "https://"+host+location.pathname;}document.addEventListener("change",function(e){var s=e.target;if(!s.classList||!s.classList.contains("fns-lang")||!s.value)return;var u=orig();top.location.href=s.value==="en"?u:"https://translate.google.com/translate?sl=en&tl="+s.value+"&u="+encodeURIComponent(u);});})();</script>
+<script src="/pwa.js?v=1" defer></script>
+</body>
+</html>
